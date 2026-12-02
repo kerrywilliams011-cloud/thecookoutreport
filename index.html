@@ -88,8 +88,23 @@
   var lead = live.filter(function (s) { return s.size === 'lead'; })[0];
   var top5 = (D.top5 || []).map(function (id) { return byId[id]; }).filter(Boolean);
   h += '<section class="hero"><div>';
-  if (lead) {
-    h += photo(lead, 'big') + '<span class="pill">' + esc(lead.section) + '</span> ' + pill(lead) + '<h1 class="hd" id="s-' + esc(lead.id) + '">' + esc(lead.headline) + '</h1><p>' + esc(lead.dek) + '</p><div class="src">Source: ' + src(lead) + credit(lead) + '</div>';
+  // The top of the page is a slideshow of the day's top stories ("slides" in stories.js, in order).
+  // Each slide has its small picture, the summary, and a button that opens the full article at its source.
+  var slides = (D.slides || []).map(function (id) { return byId[id]; }).filter(Boolean);
+  if (!slides.length && lead) slides = [lead];
+  if (slides.length) {
+    h += '<div class="show" id="show"><div class="show-top"><span class="pill k">Top stories</span><span class="count" id="show-count">1 of ' + slides.length + '</span></div><div class="track" id="show-track">' + slides.map(function (s, i) {
+      var outlet = String(s.source || '').split(',')[0];
+      return '<article class="slide" aria-label="Top story ' + (i + 1) + ' of ' + slides.length + '">' + photo(s, 'big') + '<span class="pill">' + esc(s.section) + '</span> ' + pill(s) +
+             '<h1 class="hd"' + (s.size === 'lead' ? ' id="s-' + esc(s.id) + '"' : '') + '>' + esc(s.headline) + '</h1><p>' + esc(s.dek) + '</p><div class="src">Source: ' + src(s) + credit(s) + '</div>' +
+             '<a class="read" href="' + esc(s.url) + '" target="_blank" rel="noopener">Read the full story at ' + esc(outlet) + ' →</a></article>';
+    }).join('') + '</div>';
+    if (slides.length > 1) {
+      h += '<div class="ctl"><button type="button" id="show-prev" aria-label="Previous story">‹</button><span class="dots" id="show-dots">' + slides.map(function (s, i) {
+        return '<button type="button" data-i="' + i + '" aria-label="Story ' + (i + 1) + '"' + (i === 0 ? ' class="on"' : '') + '></button>';
+      }).join('') + '</span><button type="button" id="show-next" aria-label="Next story">›</button></div>';
+    }
+    h += '</div>';
   }
   h += '</div><aside class="top5"><h3 class="hd"><em>Hot off</em> the grill<span class="sp">✦</span></h3><ol>' + top5.map(function (s) {
     return '<li><span><a href="#s-' + esc(s.id) + '">' + esc(s.short || s.headline) + '</a><small>' + esc(s.section) + ' · ' + esc(s.source) + '</small></span></li>';
@@ -126,6 +141,36 @@
        '<div><h5>Our word</h5>Every story names its source.<br>A rumor is labeled a rumor.<br>If we get it wrong, we say so.</div></div></footer>';
 
   document.getElementById('app').innerHTML = h;
+  // Slideshow: arrows, dots, swipe on a phone, and it moves by itself every 7 seconds until the reader touches it.
+  (function () {
+    var track = document.getElementById('show-track');
+    if (!track || track.children.length < 2) return;
+    var n = track.children.length, at = 0, timer = null;
+    var dots = document.getElementById('show-dots').children, count = document.getElementById('show-count');
+    var go = function (i) {
+      at = (i + n) % n;
+      track.style.transform = 'translateX(' + (-100 * at) + '%)';
+      for (var d = 0; d < dots.length; d++) dots[d].className = d === at ? 'on' : '';
+      count.textContent = (at + 1) + ' of ' + n;
+    };
+    var stop = function () { if (timer) { clearInterval(timer); timer = null; } };
+    document.getElementById('show-prev').onclick = function () { stop(); go(at - 1); };
+    document.getElementById('show-next').onclick = function () { stop(); go(at + 1); };
+    for (var d = 0; d < dots.length; d++) dots[d].onclick = function () { stop(); go(+this.getAttribute('data-i')); };
+    var x0 = null, y0 = null;
+    track.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    track.addEventListener('touchend', function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      x0 = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) { stop(); go(at + (dx < 0 ? 1 : -1)); }
+    }, { passive: true });
+    // thecookoutreport.com/?slide=2 opens on that slide (handy for sharing and for checking the page).
+    var m = /[?&]slide=(\d+)/.exec(location.search);
+    if (m) { track.style.transition = 'none'; go(Math.min(n, Math.max(1, +m[1])) - 1); return; }
+    var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!calm) timer = setInterval(function () { if (!document.hidden) go(at + 1); }, 7000);
+  })();
   // A link straight to a section or story (thecookoutreport.com/#tea) lands on it, even though the page draws itself.
   if (location.hash.length > 1) {
     var target = document.getElementById(location.hash.slice(1));

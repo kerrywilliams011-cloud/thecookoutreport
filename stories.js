@@ -3,11 +3,13 @@
 // "status" is the small line at the very top of the PUBLIC site. On Kerry's Mac the page shows PREVIEW by itself.
 // size: "lead" (one per edition), "card" (headline + summary) or "brief" (one-liner).
 // label: "Confirmed" (the person, team, school or agency said it) or "Reported" (a named outlet says so).
+// "slides": the story ids in the slideshow at the top of the page, in order (the lead first; pick stories with a photo).
 // Photos: small thumbnails only (330px files from Wikimedia Commons, free to publish, credit on the source line).
 window.TCR = {
   "edition": "Wednesday, December 2, 2026",
-  "updated": "Dec 2, 2026 · 1:35 AM PT",
+  "updated": "Dec 2, 2026 · 2:05 AM PT",
   "status": "Every story names its source",
+  "slides": ["alicia-keys-sb", "snowfall-drop-s2", "wssu-women", "questlove-record-room", "ee-just"],
   "ticker": ["alicia-keys-sb", "bennett-painting", "swac-awards"],
   "top5": ["alicia-keys-sb", "ashley-darby", "bennett-painting", "wssu-women", "savannah-reframe"],
   "stories": [
