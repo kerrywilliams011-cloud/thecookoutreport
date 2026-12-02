@@ -141,7 +141,7 @@
        '<div><h5>Our word</h5>Every story names its source.<br>A rumor is labeled a rumor.<br>If we get it wrong, we say so.</div></div></footer>';
 
   document.getElementById('app').innerHTML = h;
-  // Slideshow: arrows, dots, swipe on a phone, and it moves by itself every 7 seconds until the reader touches it.
+  // Slideshow: arrows, dots, swipe on a phone, and it moves by itself every 4 seconds (Kerry's pick, Dec 2: short attention spans) until the reader touches it.
   (function () {
     var track = document.getElementById('show-track');
     if (!track || track.children.length < 2) return;
@@ -169,7 +169,7 @@
     var m = /[?&]slide=(\d+)/.exec(location.search);
     if (m) { track.style.transition = 'none'; go(Math.min(n, Math.max(1, +m[1])) - 1); return; }
     var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!calm) timer = setInterval(function () { if (!document.hidden) go(at + 1); }, 7000);
+    if (!calm) timer = setInterval(function () { if (!document.hidden) go(at + 1); }, 4000);
   })();
   // A link straight to a section or story (thecookoutreport.com/#tea) lands on it, even though the page draws itself.
   if (location.hash.length > 1) {
