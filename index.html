@@ -187,7 +187,7 @@
   h += '<footer class="foot"><div class="inner"><div><div class="logo hd"><em>The</em> Cookout Report<span class="sp">✦</span></div>News, culture and the tea for indigenous Black Americans: the people whose lineage runs through American slavery and who built this country from the ground up.</div>' +
        '<div><h5>Sections</h5>' + LINKS.map(function (s) { return '<a href="#' + s.a + '">' + esc(s.name) + '</a>'; }).join(' · ') + '</div>' +
        '<div><h5>Our word</h5>Every story names its source.<br>A rumor is labeled a rumor.<br>If we get it wrong, we say so.</div>' +
-       '<div class="free"><h5>How we stay free</h5>The Cookout Report is free to read. We earn from advertisers, sponsors and paid links, and each one is labeled. Sponsors buy space, never coverage. Every story names its source.' +
+       '<div class="free"><h5>How we stay free</h5>The Cookout Report is free to read. We earn from advertisers, sponsors and paid links, and each one is labeled. Sponsors buy space, never coverage. Every story names its source. <a href="about.html" style="text-decoration:underline">About us</a> · <a href="privacy.html" style="text-decoration:underline">Privacy</a>' +
        // Amazon's required sentence, word for word, only once paid links are on and one points to Amazon.
        (paidOn && live.some(function (s) { return s.shop && /amazon\.|amzn\./i.test(s.shop.url || ''); }) ? '<br>As an Amazon Associate I earn from qualifying purchases.' : '') +
        '</div></div></footer>';
