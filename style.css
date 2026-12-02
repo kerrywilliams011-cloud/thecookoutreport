@@ -40,7 +40,8 @@ a { color: inherit; text-decoration: none; }
 /* Photos are small thumbnails beside the words (Kerry, Dec 1: the text is the focus, the picture is the hook). */
 .thumb { float: right; width: 84px; height: 84px; object-fit: cover; border-radius: 10px; background: var(--warm); margin: 2px 0 8px 14px; }
 .thumb.big { width: 128px; height: 128px; border-radius: 12px; margin: 4px 0 10px 20px; }
-.card, .hero > div { display: flow-root; }
+.thumb.sm { width: 58px; height: 58px; border-radius: 8px; margin: 2px 0 4px 12px; }
+.card, .hero > div, .briefs div, .films li { display: flow-root; }
 .src .ph { white-space: nowrap; }
 /* Top-of-page slideshow (Kerry, Dec 2): top stories, one at a time, each with a button to the full article. */
 .hero > div { min-width: 0; }
@@ -76,10 +77,12 @@ a { color: inherit; text-decoration: none; }
 .tile { border-radius: 12px; padding: 12px 6px; text-align: center; font-size: 13.5px; font-weight: 700; line-height: 1.2; display: flex; flex-direction: column; justify-content: center; min-height: 64px; transition: transform .12s; }
 .tile:hover { transform: translateY(-3px); }
 .tile small { display: block; font-weight: 400; font-size: 10.5px; margin-top: 3px; }
+.tiles.n8 { grid-template-columns: repeat(8, 1fr); }
 .t1 { background: var(--red); color: #fff; } .t2 { background: var(--ink); color: var(--cream); } .t3 { background: #fff; border: 1.5px solid var(--ink); } .t4 { background: #fff; color: var(--red); border: 1.5px solid var(--red); }
 
-.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
-.grid.two { grid-template-columns: repeat(2, 1fr); }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; }
+.grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid .src .ph { white-space: normal; }
 .card h4 { font-family: Georgia, serif; font-size: 20px; line-height: 1.22; margin: 9px 0 6px; }
 .card p { font-family: Georgia, serif; font-size: 15px; line-height: 1.5; margin: 0; color: #333; }
 .card.box { background: #fff; border: 1px solid var(--ink); border-radius: 14px; padding: 18px; }
@@ -90,6 +93,27 @@ a { color: inherit; text-decoration: none; }
 .briefs div:first-child { border-top: 0; }
 .briefs span { font-family: "Helvetica Neue", sans-serif; font-size: 12px; color: var(--gray); }
 .briefs span a { text-decoration: underline; }
+
+/* Movie Night (Kerry, Dec 2): a column on the right, beside the sections. On a phone it becomes its own section. */
+.cols.rail-on { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 36px; align-items: start; }
+.cols.rail-on .col-main .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.col-main { min-width: 0; }
+.rail { align-self: stretch; margin-top: 34px; scroll-margin-top: 60px; }
+.rail-in { position: sticky; top: 64px; background: #fff; border: 1px solid var(--ink); border-radius: 14px; padding: 18px 20px 14px; }
+.rail h2 { font-size: 32px; line-height: 1; margin: 0; }
+.rail-sub { font-family: Georgia, serif; font-style: italic; font-size: 14px; line-height: 1.4; color: #333; margin: 6px 0 4px; }
+.films { list-style: none; margin: 0; padding: 0; counter-reset: f; }
+.films li { counter-increment: f; padding: 13px 0; border-top: 1px solid var(--line); }
+.films .f-t { font-family: Georgia, serif; font-weight: 700; font-size: 17px; line-height: 1.22; }
+.films .f-t::before { content: counter(f) ". "; color: var(--red); }
+.films .f-t:hover { color: var(--red); }
+.films small { display: block; font-size: 11.5px; color: var(--gray); margin-top: 3px; }
+.films p { font-family: Georgia, serif; font-size: 14px; line-height: 1.45; color: #333; margin: 5px 0 6px; }
+.films .f-w { display: inline-block; font-size: 12px; font-weight: 700; color: var(--red); padding: 3px 0; }
+.films .f-w:hover { text-decoration: underline; }
+.films .f-ph { font-size: 10.5px; }
+.films .f-ph a { text-decoration: underline; }
+.rail-note { font-size: 11.5px; line-height: 1.5; color: var(--gray); border-top: 1px solid var(--line); margin: 0; padding-top: 10px; }
 
 .rep { background: var(--ink); color: var(--cream); margin-top: 40px; padding: 30px 0 34px; scroll-margin-top: 50px; }
 .rep h2 { font-size: 42px; margin: 10px 0 18px; line-height: 1; }
@@ -106,7 +130,25 @@ a { color: inherit; text-decoration: none; }
 .foot .inner { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 26px; }
 .foot .logo { font-size: 30px; color: var(--cream); line-height: 1; margin-bottom: 8px; }
 .foot h5 { margin: 0 0 6px; color: #fff; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; }
+.foot .free { grid-column: 1 / -1; border-top: 1px solid #444; padding-top: 16px; }
 .empty { font-family: Georgia, serif; font-style: italic; color: var(--gray); }
+
+/* ---------- money: house ads, section sponsor line, paid links. Each one is labeled. ---------- */
+.ad { margin: 34px 0 0; }
+.ad-tag { font-size: 10px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--gray); margin-bottom: 6px; }
+.ad-box { display: flex; align-items: center; justify-content: space-between; gap: 22px; background: #fff; border: 1px solid var(--ink); border-radius: 14px; padding: 18px 22px; }
+.ad-words { display: block; min-width: 0; }
+.ad-box b { display: block; font-size: 28px; line-height: 1.08; }
+.ad-line { display: block; font-family: Georgia, serif; font-size: 16px; line-height: 1.45; color: #333; margin: 6px 0 5px; }
+.ad-box small { display: block; font-size: 11.5px; color: var(--gray); }
+.ad-btn { flex: 0 0 auto; background: var(--ink); color: var(--cream); font-size: 13.5px; font-weight: 700; padding: 11px 18px; border-radius: 24px; white-space: nowrap; }
+.ad-box:hover .ad-btn { background: var(--red); color: #fff; }
+.spon { margin: -8px 0 16px; font-size: 12px; color: var(--gray); }
+.spon span { font-size: 10px; letter-spacing: 1.6px; text-transform: uppercase; }
+.spon a { color: var(--ink); font-weight: 700; text-decoration: underline; }
+.shop { font-size: 12.5px; color: var(--gray); margin-top: 6px; }
+.shop a { color: var(--ink); font-weight: 700; text-decoration: underline; }
+.shop a:hover, .spon a:hover { color: var(--red); }
 
 /* ---------- phone (most readers). One column, big readable type, everything that is a row swipes sideways. ---------- */
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
@@ -163,6 +205,16 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .briefs { padding: 2px 16px; margin-top: 16px; }
   .briefs div { font-size: 16px; line-height: 1.5; padding: 13px 0; }
 
+  /* Movie Night: its own section, full width, after The Stream */
+  .cols.rail-on { display: block; }
+  .cols.rail-on .col-main .grid { grid-template-columns: 1fr; }
+  .rail { margin-top: 30px; scroll-margin-top: 52px; }
+  .rail-in { position: static; padding: 16px 16px 12px; }
+  .films .f-t { font-size: 19px; }
+  .films p { font-size: 16px; line-height: 1.5; }
+  .films .f-w { font-size: 14px; padding: 6px 0; }
+  .thumb.sm { width: 64px; height: 64px; }
+
   /* reparations, email, footer */
   .rep { margin-top: 32px; padding: 24px 0 26px; }
   .rep h2 { font-size: 34px; margin: 10px 0 14px; }
@@ -171,6 +223,12 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .news { margin-top: 34px; padding: 22px 0; }
   .news h2 { font-size: 32px; }
   .foot .inner { gap: 18px; }
+
+  /* house ads: words on top, a full-width button under them */
+  .ad { margin-top: 28px; }
+  .ad-box { flex-direction: column; align-items: stretch; gap: 14px; padding: 16px; }
+  .ad-box b { font-size: 25px; }
+  .ad-btn { text-align: center; font-size: 14.5px; padding: 13px 16px; }
 }
 
 /* ---------- control room ---------- */

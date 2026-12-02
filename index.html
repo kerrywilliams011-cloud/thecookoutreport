@@ -44,6 +44,10 @@
     { name: 'The Scholars', a: 'scholars', sub: 'Our brilliance', t: 't2' },
     { name: 'Reparations Watch', a: 'reparations', sub: 'Bills and votes', t: 't1' }
   ];
+  // Movie Night (Kerry, Dec 2): independent films by Black American filmmakers, in a column on the right.
+  // It is a watch list, not news: the films live in "films" in stories.js.
+  var films = (D.films || []).filter(function (f) { return f && f.title && f.url && !f.removed; });
+  var LINKS = SECTIONS.concat(films.length ? [{ name: 'Movie Night', a: 'movies', sub: 'Indie films', t: 't2' }] : []);
   var title = function (name) { var p = name.split(' '); return '<em>' + esc(p.shift()) + '</em> ' + esc(p.join(' ')) + '<span class="sp">✦</span>'; };
   var pill = function (s) { return '<span class="pill ' + (/^Reported/.test(s.label) ? '' : 'o') + '">' + esc(s.label) + '</span>'; };
   var src = function (s) { return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.source) + '</a>'; };
@@ -58,13 +62,41 @@
     return ' · <span class="ph">Photo: ' + (s.creditUrl ? '<a href="' + esc(s.creditUrl) + '" target="_blank" rel="noopener">' + esc(s.credit) + '</a>' : esc(s.credit)) + '</span>';
   };
   var withPhotosFirst = function (list) { return list.filter(function (s) { return s.img; }).concat(list.filter(function (s) { return !s.img; })); };
+
+  // ---- Money. Everything paid is labeled. All of it is set in stories.js ("ads", "sponsors", "paidLinks"). ----
+  // Paid link on a story ("shop"): shows only when "paidLinks" is true, always marked "(paid link)".
+  var paidOn = D.paidLinks === true;
+  var shop = function (s) {
+    if (!paidOn || !s.shop || !s.shop.url) return '';
+    return '<div class="shop"><a href="' + esc(s.shop.url) + '" target="_blank" rel="sponsored noopener">' + esc(s.shop.label || 'Buy it') + '</a> (paid link)</div>';
+  };
+  // House ad boxes: one ad each, changing by day. The two boxes never show the same ad when there is more than one.
+  var ads = (D.ads || []).filter(function (a) { return a && a.url && a.headline && !a.off; });
+  var now = new Date();
+  var dayNo = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(now.getFullYear(), 0, 0)) / 86400000);
+  var pick = /[?&]ad=(\d+)/.exec(location.search); // ?ad=2 starts the rotation on ad 2 (for checking the page)
+  if (pick) dayNo = +pick[1] - 1;
+  var adSlot = function (slot) {
+    if (!ads.length || (slot > 0 && ads.length < 2)) return '';
+    var a = ads[(dayNo + slot) % ads.length];
+    return '<aside class="ad" aria-label="Advertisement"><div class="ad-tag">Advertisement</div><a class="ad-box" href="' + esc(a.url) + '" target="_blank" rel="noopener">' +
+           '<span class="ad-words"><b class="hd">' + esc(a.headline) + '</b><span class="ad-line">' + esc(a.line || '') + '</span>' + (a.by ? '<small>' + esc(a.by) + '</small>' : '') + '</span>' +
+           '<span class="ad-btn">' + esc(a.button || 'Learn more') + ' →</span></a></aside>';
+  };
+  // Section sponsor: a labeled line under the section title, only when stories.js names one. Never on Reparations Watch.
+  var sponsorLine = function (name) {
+    var sp = (D.sponsors || {})[name];
+    if (name === 'Reparations Watch' || !sp || !sp.name || !sp.url) return '';
+    return '<p class="spon"><span>Advertisement</span> · ' + esc(name) + ' is presented with <a href="' + esc(sp.url) + '" target="_blank" rel="sponsored noopener">' + esc(sp.name) + '</a>' + (sp.line ? ' · ' + esc(sp.line) : '') + '</p>';
+  };
+
   var card = function (s, cls, pillHtml) {
-    return '<article class="card ' + (cls || '') + '" id="s-' + esc(s.id) + '">' + photo(s) + (pillHtml || pill(s)) + '<h4>' + esc(s.headline) + '</h4><p>' + esc(s.dek) + '</p><div class="src">Source: ' + src(s) + credit(s) + '</div></article>';
+    return '<article class="card ' + (cls || '') + '" id="s-' + esc(s.id) + '">' + photo(s) + (pillHtml || pill(s)) + '<h4>' + esc(s.headline) + '</h4><p>' + esc(s.dek) + '</p><div class="src">Source: ' + src(s) + credit(s) + '</div>' + shop(s) + '</article>';
   };
   var briefs = function (list) {
     if (!list.length) return '';
     return '<div class="briefs">' + list.map(function (s) {
-      return '<div id="s-' + esc(s.id) + '"><b>' + esc(s.headline) + '</b> ' + esc(s.dek) + ' <span>' + esc(s.label) + ' · ' + src(s) + '</span></div>';
+      return '<div id="s-' + esc(s.id) + '">' + photo(s, 'sm') + '<b>' + esc(s.headline) + '</b> ' + esc(s.dek) + ' <span>' + esc(s.label) + ' · ' + src(s) + credit(s) + '</span></div>';
     }).join('') + '</div>';
   };
 
@@ -81,7 +113,7 @@
   }
 
   h += '<header class="mast"><div class="crop"><img src="masthead.png" alt="The Cookout Report"></div><p class="tag">News, culture and the tea for indigenous Black Americans.</p></header>';
-  h += '<nav class="nav"><div class="inner"><a class="hot" href="#top">● Breaking</a>' + SECTIONS.map(function (s) { return '<a href="#' + s.a + '">' + esc(s.name) + '</a>'; }).join('') + '</div></nav>';
+  h += '<nav class="nav"><div class="inner"><a class="hot" href="#top">● Breaking</a>' + LINKS.map(function (s) { return '<a href="#' + s.a + '">' + esc(s.name) + '</a>'; }).join('') + '</div></nav>';
   h += '<div class="dateline" id="top">' + esc(D.edition || '') + '</div>';
 
   h += '<main><div class="inner">';
@@ -96,7 +128,7 @@
     h += '<div class="show" id="show"><div class="show-top"><span class="pill k">Top stories</span><span class="count" id="show-count">1 of ' + slides.length + '</span></div><div class="track" id="show-track">' + slides.map(function (s, i) {
       var outlet = String(s.source || '').split(',')[0];
       return '<article class="slide" aria-label="Top story ' + (i + 1) + ' of ' + slides.length + '">' + photo(s, 'big') + '<span class="pill">' + esc(s.section) + '</span> ' + pill(s) +
-             '<h1 class="hd"' + (s.size === 'lead' ? ' id="s-' + esc(s.id) + '"' : '') + '>' + esc(s.headline) + '</h1><p>' + esc(s.dek) + '</p><div class="src">Source: ' + src(s) + credit(s) + '</div>' +
+             '<h1 class="hd"' + (s.size === 'lead' ? ' id="s-' + esc(s.id) + '"' : '') + '>' + esc(s.headline) + '</h1><p>' + esc(s.dek) + '</p><div class="src">Source: ' + src(s) + credit(s) + '</div>' + shop(s) +
              '<a class="read" href="' + esc(s.url) + '" target="_blank" rel="noopener">Read the full story at ' + esc(outlet) + ' →</a></article>';
     }).join('') + '</div>';
     if (slides.length > 1) {
@@ -110,14 +142,14 @@
     return '<li><span><a href="#s-' + esc(s.id) + '">' + esc(s.short || s.headline) + '</a><small>' + esc(s.section) + ' · ' + esc(s.source) + '</small></span></li>';
   }).join('') + '</ol></aside></section>';
 
-  h += '<div class="rule"><h2 class="hd"><em>Pick your</em> plate<span class="sp">✦</span></h2><i></i></div><div class="tiles">' + SECTIONS.map(function (s) {
+  h += '<div class="rule"><h2 class="hd"><em>Pick your</em> plate<span class="sp">✦</span></h2><i></i></div><div class="tiles n' + LINKS.length + '">' + LINKS.map(function (s) {
     return '<a class="tile ' + s.t + '" href="#' + s.a + '">' + esc(s.name) + '<small>' + esc(s.sub) + '</small></a>';
   }).join('') + '</div>';
 
   var sectionHtml = function (sec) {
     // Stories show in the order they sit in stories.js: newest first.
     var cards = inSec(sec.name, 'card'), br = inSec(sec.name, 'brief');
-    var out = '<div class="rule" id="' + sec.a + '"><h2 class="hd">' + title(sec.name) + '</h2><i></i></div>';
+    var out = '<div class="rule" id="' + sec.a + '"><h2 class="hd">' + title(sec.name) + '</h2><i></i></div>' + sponsorLine(sec.name);
     if (!cards.length && !br.length) return out + '<p class="empty">Fresh plates coming soon.</p>';
     if (sec.name === 'The Bag' || sec.name === 'The Scholars') {
       out += cards.map(function (s) { return card(s, 'box', '<span class="pill k">' + esc(s.label) + '</span>'); }).join('');
@@ -126,19 +158,39 @@
     }
     return out + briefs(br);
   };
-  ['The Tea', 'The Game', 'The Culture', 'The Stream'].forEach(function (n) { h += sectionHtml(SECTIONS.filter(function (s) { return s.name === n; })[0]); });
+  h += '<div class="cols' + (films.length ? ' rail-on' : '') + '"><div class="col-main">';
+  ['The Tea', 'The Game', 'The Culture', 'The Stream'].forEach(function (n) {
+    h += sectionHtml(SECTIONS.filter(function (s) { return s.name === n; })[0]);
+    if (n === 'The Tea') h += adSlot(0); // house ad box 1: after The Tea
+  });
   h += '</div>';
+  if (films.length) {
+    var M = D.movieNight || {};
+    h += '<aside class="rail" id="movies"><div class="rail-in" id="rail-in"><h2 class="hd"><em>Movie</em> Night<span class="sp">✦</span></h2>' +
+         '<p class="rail-sub">' + esc(M.sub || 'Independent films by Black American filmmakers.') + '</p><ol class="films">' + films.map(function (f) {
+      return '<li>' + photo(f, 'sm') + '<a class="f-t" href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.title) + '</a>' +
+             '<small class="f-by">' + esc(f.by || '') + (f.year ? ' · ' + esc(f.year) : '') + '</small>' +
+             (f.line ? '<p>' + esc(f.line) + '</p>' : '') +
+             '<a class="f-w" href="' + esc(f.url) + '" target="_blank" rel="noopener">Watch on ' + esc(f.where || 'Tubi') + (f.free ? ' · free' : '') + ' →</a>' +
+             (f.img && f.credit ? '<small class="f-ph">Photo: ' + (f.creditUrl ? '<a href="' + esc(f.creditUrl) + '" target="_blank" rel="noopener">' + esc(f.credit) + '</a>' : esc(f.credit)) + '</small>' : '') + '</li>';
+    }).join('') + '</ol>' + (M.note ? '<p class="rail-note">' + esc(M.note) + '</p>' : '') + '</div></aside>';
+  }
+  h += '</div></div>';
 
   var rep = inSec('Reparations Watch', 'card');
   h += '<section class="rep" id="reparations"><div class="inner"><span class="pill">Every week</span><h2 class="hd">' + title('Reparations Watch') + '</h2>' +
        (rep.length ? '<div class="grid">' + rep.map(function (s) { return card(s, '', '<span class="pill w">' + esc(s.label) + '</span>'); }).join('') + '</div>' : '<p class="empty">Fresh plates coming soon.</p>') + '</div></section>';
 
-  h += '<div class="inner"><div class="grid two" style="align-items:start"><div>' + sectionHtml(SECTIONS[4]) + '</div><div>' + sectionHtml(SECTIONS[5]) + '</div></div></div></main>';
+  h += '<div class="inner"><div class="grid two" style="align-items:start"><div>' + sectionHtml(SECTIONS[4]) + '</div><div>' + sectionHtml(SECTIONS[5]) + '</div></div>' + adSlot(1) + '</div></main>'; // house ad box 2: above the red email band
 
   h += '<section class="news"><div class="inner"><div><h2 class="hd"><em>Pull up</em> a chair.</h2><p>The day\'s plate in one email: the tea, the game, the bag.</p></div><span class="soon">Daily email coming soon</span></div></section>';
   h += '<footer class="foot"><div class="inner"><div><div class="logo hd"><em>The</em> Cookout Report<span class="sp">✦</span></div>News, culture and the tea for indigenous Black Americans: the people whose lineage runs through American slavery and who built this country from the ground up.</div>' +
-       '<div><h5>Sections</h5>' + SECTIONS.map(function (s) { return '<a href="#' + s.a + '">' + esc(s.name) + '</a>'; }).join(' · ') + '</div>' +
-       '<div><h5>Our word</h5>Every story names its source.<br>A rumor is labeled a rumor.<br>If we get it wrong, we say so.</div></div></footer>';
+       '<div><h5>Sections</h5>' + LINKS.map(function (s) { return '<a href="#' + s.a + '">' + esc(s.name) + '</a>'; }).join(' · ') + '</div>' +
+       '<div><h5>Our word</h5>Every story names its source.<br>A rumor is labeled a rumor.<br>If we get it wrong, we say so.</div>' +
+       '<div class="free"><h5>How we stay free</h5>The Cookout Report is free to read. We earn from advertisers, sponsors and paid links, and each one is labeled. Sponsors buy space, never coverage. Every story names its source.' +
+       // Amazon's required sentence, word for word, only once paid links are on and one points to Amazon.
+       (paidOn && live.some(function (s) { return s.shop && /amazon\.|amzn\./i.test(s.shop.url || ''); }) ? '<br>As an Amazon Associate I earn from qualifying purchases.' : '') +
+       '</div></div></footer>';
 
   document.getElementById('app').innerHTML = h;
   // Slideshow: arrows, dots, swipe on a phone, and it moves by itself every 4 seconds (Kerry's pick, Dec 2: short attention spans) until the reader touches it.
@@ -170,6 +222,13 @@
     if (m) { track.style.transition = 'none'; go(Math.min(n, Math.max(1, +m[1])) - 1); return; }
     var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!calm) timer = setInterval(function () { if (!document.hidden) go(at + 1); }, 4000);
+  })();
+  // Movie Night column (desktop): it scrolls with the page, then stays put once its last film is on screen.
+  (function () {
+    var r = document.getElementById('rail-in');
+    if (!r) return;
+    var fit = function () { r.style.top = Math.min(64, window.innerHeight - r.offsetHeight - 16) + 'px'; };
+    fit(); window.addEventListener('resize', fit); window.addEventListener('load', fit);
   })();
   // A link straight to a section or story (thecookoutreport.com/#tea) lands on it, even though the page draws itself.
   if (location.hash.length > 1) {
