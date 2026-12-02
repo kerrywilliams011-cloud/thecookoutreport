@@ -37,6 +37,11 @@ a { color: inherit; text-decoration: none; }
 .hero { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; padding-top: 22px; }
 .hero h1 { font-size: 44px; line-height: 1.03; margin: 12px 0 10px; }
 .hero p { font-family: Georgia, serif; font-size: 17px; line-height: 1.5; margin: 0; color: #333; }
+/* Photos are small thumbnails beside the words (Kerry, Dec 1: the text is the focus, the picture is the hook). */
+.thumb { float: right; width: 84px; height: 84px; object-fit: cover; border-radius: 10px; background: var(--warm); margin: 2px 0 8px 14px; }
+.thumb.big { width: 128px; height: 128px; border-radius: 12px; margin: 4px 0 10px 20px; }
+.card, .hero > div { display: flow-root; }
+.src .ph { white-space: nowrap; }
 .top5 { background: #fff; border: 1px solid var(--ink); border-radius: 14px; padding: 18px 22px 8px; align-self: start; }
 .top5 h3 { font-size: 28px; margin: 0 0 4px; }
 .top5 ol { margin: 0; padding: 0; list-style: none; counter-reset: n; }
@@ -61,6 +66,7 @@ a { color: inherit; text-decoration: none; }
 .card h4 { font-family: Georgia, serif; font-size: 20px; line-height: 1.22; margin: 9px 0 6px; }
 .card p { font-family: Georgia, serif; font-size: 15px; line-height: 1.5; margin: 0; color: #333; }
 .card.box { background: #fff; border: 1px solid var(--ink); border-radius: 14px; padding: 18px; }
+.card.box + .card.box { margin-top: 18px; }
 .card.box h4 { font-family: "Bodoni 72", Didot, Georgia, serif; font-size: 27px; line-height: 1.08; }
 .briefs { background: #fff; border: 1px solid var(--ink); border-radius: 14px; padding: 4px 20px; margin-top: 20px; }
 .briefs div { padding: 12px 0; border-top: 1px solid var(--line); font-family: Georgia, serif; font-size: 15px; line-height: 1.45; }
@@ -85,12 +91,66 @@ a { color: inherit; text-decoration: none; }
 .foot h5 { margin: 0 0 6px; color: #fff; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; }
 .empty { font-family: Georgia, serif; font-style: italic; color: var(--gray); }
 
+/* ---------- phone (most readers). One column, big readable type, everything that is a row swipes sideways. ---------- */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+.nav .inner, .ticker .inner, .tiles { scrollbar-width: none; }
+.nav .inner::-webkit-scrollbar, .ticker .inner::-webkit-scrollbar, .tiles::-webkit-scrollbar { display: none; }
 @media (max-width: 760px) {
+  .inner { padding: 0 16px; }
   .hero, .grid, .grid.two, .foot .inner { grid-template-columns: 1fr; }
-  .tiles { grid-template-columns: repeat(2, 1fr); }
-  .hero h1 { font-size: 32px; }
-  .rule h2 { font-size: 30px; }
-  .inner { padding: 0 18px; }
+
+  /* top strip: one line each, never a wall of red */
+  .status { font-size: 9.5px; letter-spacing: .8px; padding: 5px 0; }
+  .status .inner { flex-wrap: nowrap; white-space: nowrap; }
+  .status .inner span:first-child { overflow: hidden; text-overflow: ellipsis; }
+  .ticker { font-size: 13.5px; padding: 8px 0; }
+  .ticker .inner { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch; }
+  .mast .tag { font-size: 13.5px; padding: 2px 14px 10px; }
+  .nav .inner { justify-content: flex-start; gap: 20px; font-size: 12.5px; padding-top: 11px; padding-bottom: 11px; -webkit-overflow-scrolling: touch; }
+  .nav a { padding: 4px 0; }
+  .dateline { font-size: 10.5px; padding-top: 10px; }
+
+  /* top story */
+  .hero { gap: 22px; padding-top: 14px; }
+  .hero h1 { font-size: 29px; line-height: 1.06; margin: 10px 0 8px; }
+  .hero p { font-size: 17px; line-height: 1.5; }
+  .thumb.big { width: 96px; height: 96px; margin: 2px 0 8px 14px; }
+  .top5 { padding: 14px 16px 4px; }
+  .top5 h3 { font-size: 25px; }
+  .top5 li { font-size: 16px; padding: 12px 0; }
+
+  /* section buttons become one swipe row */
+  .tiles { display: flex; overflow-x: auto; gap: 8px; margin: 0 -16px; padding: 0 16px 2px; -webkit-overflow-scrolling: touch; }
+  .tile { flex: 0 0 auto; min-height: 0; padding: 10px 16px; border-radius: 24px; flex-direction: row; align-items: center; white-space: nowrap; font-size: 13.5px; }
+  .tile small { display: none; }
+
+  /* stories: one per row, a thin line between them */
+  .rule { margin: 30px 0 12px; scroll-margin-top: 52px; }
+  .rule h2 { font-size: 31px; }
+  .grid { gap: 0; }
+  .grid > .card { padding: 16px 0; border-top: 1px solid var(--line); }
+  .grid > .card:first-child { padding-top: 2px; border-top: 0; }
+  .grid.two > div + div { margin-top: 0; }
+  .thumb { width: 78px; height: 78px; margin: 2px 0 6px 12px; }
+  .card h4 { font-size: 20px; line-height: 1.2; margin: 8px 0 6px; }
+  .card p { font-size: 16px; line-height: 1.5; }
+  .card.box { padding: 16px; }
+  .card.box h4 { font-size: 24px; }
+  .card.box + .card.box { margin-top: 14px; }
+  .src { font-size: 12px; line-height: 1.5; }
+  .src .ph { white-space: normal; }
+  .src a, .briefs span a { padding: 3px 0; }
+  .briefs { padding: 2px 16px; margin-top: 16px; }
+  .briefs div { font-size: 16px; line-height: 1.5; padding: 13px 0; }
+
+  /* reparations, email, footer */
+  .rep { margin-top: 32px; padding: 24px 0 26px; }
+  .rep h2 { font-size: 34px; margin: 10px 0 14px; }
+  .rep .grid { gap: 12px; }
+  .rep .grid > .card, .rep .grid > .card:first-child { padding: 16px; border: 1px solid #555; }
+  .news { margin-top: 34px; padding: 22px 0; }
+  .news h2 { font-size: 32px; }
+  .foot .inner { gap: 18px; }
 }
 
 /* ---------- control room ---------- */

@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
 <title>The Cookout Report · News, culture and the tea for indigenous Black Americans</title>
 <meta name="description" content="Daily news, culture, sports and business for indigenous Black Americans. Every story names its source.">
-<!-- Link previews (Facebook, X, iMessage). These addresses work once thecookoutreport.com is connected. -->
+<!-- Link previews (Facebook, X, iMessage). -->
 <link rel="canonical" href="https://thecookoutreport.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Cookout Report">
@@ -46,8 +47,19 @@
   var title = function (name) { var p = name.split(' '); return '<em>' + esc(p.shift()) + '</em> ' + esc(p.join(' ')) + '<span class="sp">✦</span>'; };
   var pill = function (s) { return '<span class="pill ' + (/^Reported/.test(s.label) ? '' : 'o') + '">' + esc(s.label) + '</span>'; };
   var src = function (s) { return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.source) + '</a>'; };
+  // A story's photo: a small square thumbnail beside the words, so the text stays the focus.
+  // Only free-to-publish photos go in stories.js. If a photo fails to load, it hides itself. Its credit sits on the source line.
+  var photo = function (s, cls) {
+    if (!s.img) return '';
+    return '<img class="thumb ' + (cls || '') + '" src="' + esc(s.img) + '" alt="' + esc(s.alt || '') + '" loading="lazy"' + (s.pos ? ' style="object-position:' + esc(s.pos) + '"' : '') + ' onerror="this.style.display=\'none\'">';
+  };
+  var credit = function (s) {
+    if (!s.img || !s.credit) return '';
+    return ' · <span class="ph">Photo: ' + (s.creditUrl ? '<a href="' + esc(s.creditUrl) + '" target="_blank" rel="noopener">' + esc(s.credit) + '</a>' : esc(s.credit)) + '</span>';
+  };
+  var withPhotosFirst = function (list) { return list.filter(function (s) { return s.img; }).concat(list.filter(function (s) { return !s.img; })); };
   var card = function (s, cls, pillHtml) {
-    return '<article class="card ' + (cls || '') + '" id="s-' + esc(s.id) + '">' + (pillHtml || pill(s)) + '<h4>' + esc(s.headline) + '</h4><p>' + esc(s.dek) + '</p><div class="src">Source: ' + src(s) + '</div></article>';
+    return '<article class="card ' + (cls || '') + '" id="s-' + esc(s.id) + '">' + photo(s) + (pillHtml || pill(s)) + '<h4>' + esc(s.headline) + '</h4><p>' + esc(s.dek) + '</p><div class="src">Source: ' + src(s) + credit(s) + '</div></article>';
   };
   var briefs = function (list) {
     if (!list.length) return '';
@@ -77,7 +89,7 @@
   var top5 = (D.top5 || []).map(function (id) { return byId[id]; }).filter(Boolean);
   h += '<section class="hero"><div>';
   if (lead) {
-    h += '<span class="pill">' + esc(lead.section) + '</span> ' + pill(lead) + '<h1 class="hd" id="s-' + esc(lead.id) + '">' + esc(lead.headline) + '</h1><p>' + esc(lead.dek) + '</p><div class="src">Source: ' + src(lead) + '</div>';
+    h += photo(lead, 'big') + '<span class="pill">' + esc(lead.section) + '</span> ' + pill(lead) + '<h1 class="hd" id="s-' + esc(lead.id) + '">' + esc(lead.headline) + '</h1><p>' + esc(lead.dek) + '</p><div class="src">Source: ' + src(lead) + credit(lead) + '</div>';
   }
   h += '</div><aside class="top5"><h3 class="hd"><em>Hot off</em> the grill<span class="sp">✦</span></h3><ol>' + top5.map(function (s) {
     return '<li><span><a href="#s-' + esc(s.id) + '">' + esc(s.short || s.headline) + '</a><small>' + esc(s.section) + ' · ' + esc(s.source) + '</small></span></li>';
@@ -88,6 +100,7 @@
   }).join('') + '</div>';
 
   var sectionHtml = function (sec) {
+    // Stories show in the order they sit in stories.js: newest first.
     var cards = inSec(sec.name, 'card'), br = inSec(sec.name, 'brief');
     var out = '<div class="rule" id="' + sec.a + '"><h2 class="hd">' + title(sec.name) + '</h2><i></i></div>';
     if (!cards.length && !br.length) return out + '<p class="empty">Fresh plates coming soon.</p>';
@@ -107,12 +120,17 @@
 
   h += '<div class="inner"><div class="grid two" style="align-items:start"><div>' + sectionHtml(SECTIONS[4]) + '</div><div>' + sectionHtml(SECTIONS[5]) + '</div></div></div></main>';
 
-  h += '<section class="news"><div class="inner"><div><h2 class="hd"><em>Pull up</em> a chair.</h2><p>The day\'s plate in one email: the tea, the game, the bag.</p></div><span class="soon">Email sign-up opens at launch</span></div></section>';
+  h += '<section class="news"><div class="inner"><div><h2 class="hd"><em>Pull up</em> a chair.</h2><p>The day\'s plate in one email: the tea, the game, the bag.</p></div><span class="soon">Daily email coming soon</span></div></section>';
   h += '<footer class="foot"><div class="inner"><div><div class="logo hd"><em>The</em> Cookout Report<span class="sp">✦</span></div>News, culture and the tea for indigenous Black Americans: the people whose lineage runs through American slavery and who built this country from the ground up.</div>' +
        '<div><h5>Sections</h5>' + SECTIONS.map(function (s) { return '<a href="#' + s.a + '">' + esc(s.name) + '</a>'; }).join(' · ') + '</div>' +
        '<div><h5>Our word</h5>Every story names its source.<br>A rumor is labeled a rumor.<br>If we get it wrong, we say so.</div></div></footer>';
 
   document.getElementById('app').innerHTML = h;
+  // A link straight to a section or story (thecookoutreport.com/#tea) lands on it, even though the page draws itself.
+  if (location.hash.length > 1) {
+    var target = document.getElementById(location.hash.slice(1));
+    if (target) target.scrollIntoView();
+  }
 })();
 </script>
 <noscript>The Cookout Report needs JavaScript turned on to show today's stories.</noscript>
