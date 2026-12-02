@@ -168,10 +168,14 @@
     var M = D.movieNight || {};
     h += '<aside class="rail" id="movies"><div class="rail-in" id="rail-in"><h2 class="hd"><em>Movie</em> Night<span class="sp">✦</span></h2>' +
          '<p class="rail-sub">' + esc(M.sub || 'Independent films by Black American filmmakers.') + '</p><ol class="films">' + films.map(function (f) {
-      return '<li>' + photo(f, 'sm') + '<a class="f-t" href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.title) + '</a>' +
+      // Where to watch (Kerry, Dec 2): the service, how it's offered, and rent/buy options. A featured film gets a highlighted box.
+      return '<li' + (f.featured ? ' class="feat"' : '') + '>' + (f.featured && f.badge ? '<span class="pill f-badge">' + esc(f.badge) + '</span>' : '') +
+             photo(f, f.featured ? '' : 'sm') + '<a class="f-t" href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.title) + '</a>' +
              '<small class="f-by">' + esc(f.by || '') + (f.year ? ' · ' + esc(f.year) : '') + '</small>' +
              (f.line ? '<p>' + esc(f.line) + '</p>' : '') +
-             '<a class="f-w" href="' + esc(f.url) + '" target="_blank" rel="noopener">Watch on ' + esc(f.where || 'Tubi') + (f.free ? ' · free' : '') + ' →</a>' +
+             '<div class="f-where"><b>Where to watch:</b> ' + esc(f.where || '') + (f.whereNote ? ' <span>(' + esc(f.whereNote) + ')</span>' : '') +
+             (f.also ? '<br><span>' + esc(f.also) + '</span>' : '') + '</div>' +
+             '<a class="f-w" href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.button || 'See every way to watch') + ' →</a>' +
              (f.img && f.credit ? '<small class="f-ph">Photo: ' + (f.creditUrl ? '<a href="' + esc(f.creditUrl) + '" target="_blank" rel="noopener">' + esc(f.credit) + '</a>' : esc(f.credit)) + '</small>' : '') + '</li>';
     }).join('') + '</ol>' + (M.note ? '<p class="rail-note">' + esc(M.note) + '</p>' : '') + '</div></aside>';
   }

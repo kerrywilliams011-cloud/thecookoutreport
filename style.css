@@ -113,6 +113,14 @@ a { color: inherit; text-decoration: none; }
 .films .f-w:hover { text-decoration: underline; }
 .films .f-ph { font-size: 10.5px; }
 .films .f-ph a { text-decoration: underline; }
+.films .f-where { font-size: 12.5px; line-height: 1.45; color: var(--ink); margin: 0 0 2px; }
+.films .f-where span { color: var(--gray); }
+/* Featured film (Kerry, Dec 2: highlight Search Party with Tichina Arnold): a red-bordered box at the top, no number. */
+.films li.feat { counter-increment: none; background: #FFF6DA; border: 2px solid var(--red); border-radius: 12px; padding: 12px 14px; margin: 12px 0 4px; }
+.films li.feat .f-t { font-size: 20px; }
+.films li.feat .f-t::before { content: none; }
+.films li.feat + li { border-top: 0; }
+.films .f-badge { display: table; margin-bottom: 8px; }
 .rail-note { font-size: 11.5px; line-height: 1.5; color: var(--gray); border-top: 1px solid var(--line); margin: 0; padding-top: 10px; }
 
 .rep { background: var(--ink); color: var(--cream); margin-top: 40px; padding: 30px 0 34px; scroll-margin-top: 50px; }

@@ -7,9 +7,12 @@
 // Photos: EVERY story has one (Kerry, Dec 2). Small thumbnails only (330px files from Wikimedia Commons,
 //        free to publish, credit on the source line). No free photo of the person = a related place.
 //
-// MOVIE NIGHT (added Dec 2): the column on the right. "films" is the watch list: independent films by
-//        Black American filmmakers, each checked as watchable on Tubi the day it was added.
-//        { id, title, year, by, line, where, free, url } plus optional img, alt, credit, creditUrl, pos.
+// MOVIE NIGHT (added Dec 2; Kerry, Dec 2: films made in the last five years, each with where to watch).
+//        "films" is the watch list: independent films by Black American filmmakers from the last five years.
+//        { id, title, year, by, line, where, whereNote, also, url } plus optional img, alt, credit, creditUrl, pos.
+//        where = the service or "In select theaters"; whereNote = "subscription", "free with ads" and so on;
+//        also = rent/buy options; url = the JustWatch page (all options) or the theater page.
+//        "featured": true (with "badge" and "button") puts a film in a highlighted box at the top of the column.
 //        "removed": true takes a film off. An empty list hides the column and its menu link.
 //        "movieNight": { "sub": the line under the title, "note": the small print at the bottom }.
 //
@@ -39,34 +42,35 @@ window.TCR = {
   "top5": ["tupac-tapes", "shedeur-starter", "berkeley-schools", "budden-meek", "optus-mf"],
 
   "movieNight": {
-    "sub": "Independent films by Black American filmmakers. Every one is free on Tubi.",
-    "note": "A watch list, not a ranking. Each film was checked on Tubi on Dec 2; titles come and go. We are not paid for these links."
+    "sub": "Independent films by Black American filmmakers, all made in the last five years, and where to watch each one.",
+    "note": "A watch list, not a ranking. Where to watch was checked on JustWatch and AMC on Dec 2, 2026; services change often. We are not paid for these links."
   },
   "films": [
-    { "id": "meet-the-blacks", "title": "Meet the Blacks", "year": "2016", "by": "Directed by Deon Taylor", "where": "Tubi", "free": true,
-      "line": "A Chicago family moves to Beverly Hills just as a 12-hour night of legal crime begins. Taylor made it for $900,000 through his own Hidden Empire Film Group.",
-      "url": "https://tubitv.com/movies/641488/meet-the-blacks",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Film_Director%2C_Deon_Taylor_2016.jpg/330px-Film_Director%2C_Deon_Taylor_2016.jpg", "alt": "Director Deon Taylor in 2016", "credit": "Darrick Angelone / Wikimedia Commons · CC BY-SA 4.0", "creditUrl": "https://commons.wikimedia.org/wiki/File:Film_Director,_Deon_Taylor_2016.jpg" },
-    { "id": "miss-juneteenth", "title": "Miss Juneteenth", "year": "2020", "by": "Directed by Channing Godfrey Peoples", "where": "Tubi", "free": true,
-      "line": "A former pageant winner, now a hard-working single mother in Fort Worth, gets her teenage daughter ready for the Miss Juneteenth pageant.",
-      "url": "https://tubitv.com/movies/100064224/miss-juneteenth" },
-    { "id": "to-sleep-with-anger", "title": "To Sleep with Anger", "year": "1990", "by": "Directed by Charles Burnett", "where": "Tubi", "free": true,
-      "line": "A charming drifter from the South turns up at an old friend's Los Angeles home, and the household slowly comes undone.",
-      "url": "https://tubitv.com/movies/695598/to-sleep-with-anger",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/BURNETT_Charles-24x30-2008b.jpg/330px-BURNETT_Charles-24x30-2008b.jpg", "pos": "center 20%", "alt": "Director Charles Burnett in 2008", "credit": "Studio Harcourt / Wikimedia Commons · CC BY 3.0", "creditUrl": "https://commons.wikimedia.org/wiki/File:BURNETT_Charles-24x30-2008b.jpg" },
-    { "id": "daughters-of-the-dust", "title": "Daughters of the Dust", "year": "1991", "by": "Directed by Julie Dash", "where": "Tubi", "free": true,
-      "line": "In 1902, a Gullah family on a Sea Island gathers as some of its members get ready to leave for the mainland and the North.",
-      "url": "https://tubitv.com/movies/604303/daughters-of-the-dust" },
-    { "id": "straight-out-of-brooklyn", "title": "Straight Out of Brooklyn", "year": "1991", "by": "Directed by Matty Rich", "where": "Tubi", "free": true,
-      "line": "A teenager desperate to get his family out of a Brooklyn housing project talks two friends into a robbery.",
-      "url": "https://tubitv.com/movies/100066901/straight-out-of-brooklyn" },
-    { "id": "penitentiary", "title": "Penitentiary", "year": "1979", "by": "Directed by Jamaa Fanaka", "where": "Tubi", "free": true,
-      "line": "A wrongly convicted man takes up boxing to survive prison.",
-      "url": "https://tubitv.com/movies/674405/penitentiary" },
-    { "id": "dolemite", "title": "Dolemite", "year": "1975", "by": "Directed by D'Urville Martin · starring Rudy Ray Moore", "where": "Tubi", "free": true,
-      "line": "A nightclub comic, out of prison after being framed, goes after the people who set him up. Moore paid for most of it out of his own pocket.",
-      "url": "https://tubitv.com/movies/496328/dolemite",
-      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/RudyRayMoore_12062007.JPG/330px-RudyRayMoore_12062007.JPG", "alt": "Rudy Ray Moore in 2007", "credit": "Rohurley / Wikimedia Commons · CC BY-SA 3.0", "creditUrl": "https://commons.wikimedia.org/wiki/File:RudyRayMoore_12062007.JPG" }
+    { "id": "search-party", "featured": true, "badge": "Now in theaters", "title": "Search Party: Where's PawPaw?", "year": "2026", "by": "Directed by Victoria Monai Richards · starring Tichina Arnold and Tommy Davidson",
+      "line": "Tichina Arnold plays Aunt Meek Meek, the chaotic hood-auntie who joins her niece's frantic search when PawPaw (Tommy Davidson) goes missing from his nursing home. A family comedy written by Victoria Monai Richards and Sherrie Richards; Victoria also plays the niece.",
+      "where": "In select theaters", "whereNote": "since Nov. 13 · not streaming yet", "button": "Find showtimes at AMC",
+      "url": "https://www.amctheatres.com/movies/search-party-where-s-pawpaw-85213",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Tichina_arnold_2008.jpg/330px-Tichina_arnold_2008.jpg", "pos": "center 20%", "alt": "Tichina Arnold in 2008", "credit": "U.S. Air Force / Wikimedia Commons · Public domain", "creditUrl": "https://commons.wikimedia.org/wiki/File:Tichina_arnold_2008.jpg" },
+    { "id": "exhibiting-forgiveness", "title": "Exhibiting Forgiveness", "year": "2024", "by": "Directed by Titus Kaphar · starring André Holland",
+      "line": "A painter on the rise has to face his father, a recovering addict who shows up wanting to make amends. The first feature from the visual artist Titus Kaphar.",
+      "where": "Hulu", "whereNote": "subscription", "also": "Rent or buy on Amazon, Apple TV or Fandango at Home.",
+      "url": "https://www.justwatch.com/us/movie/exhibiting-forgiveness" },
+    { "id": "a-thousand-and-one", "title": "A Thousand and One", "year": "2023", "by": "Written and directed by A.V. Rockwell · starring Teyana Taylor",
+      "line": "In 1990s Harlem, a young mother takes her six-year-old son out of foster care and raises him as her own, keeping a secret for years. It won the top drama prize at Sundance.",
+      "where": "Netflix", "whereNote": "subscription", "also": "Rent or buy on Amazon, Apple TV or Fandango at Home.",
+      "url": "https://www.justwatch.com/us/movie/a-thousand-and-one-2023" },
+    { "id": "origin", "title": "Origin", "year": "2023", "by": "Written and directed by Ava DuVernay · starring Aunjanue Ellis-Taylor",
+      "line": "Writer Isabel Wilkerson travels from Germany to India to the American South, tracing the roots of caste for the book that became \"Caste.\"",
+      "where": "Kanopy", "whereNote": "free with a library card",
+      "url": "https://www.justwatch.com/us/movie/origin-2023" },
+    { "id": "the-inspection", "title": "The Inspection", "year": "2022", "by": "Written and directed by Elegance Bratton · starring Jeremy Pope and Gabrielle Union",
+      "line": "A young gay Black man, turned away by his mother, joins the Marines and fights to make it through boot camp. Bratton based it on his own life.",
+      "where": "The Roku Channel", "whereNote": "free with ads", "also": "Rent or buy on Amazon, Apple TV or Fandango at Home.",
+      "url": "https://www.justwatch.com/us/movie/the-inspection" },
+    { "id": "emergency", "title": "Emergency", "year": "2022", "by": "Directed by Carey Williams · starring RJ Cyler and Donald Elise Watkins",
+      "line": "Three college students set for a legendary night of partying have to decide whether to call the police when they find an unexpected guest passed out in their home.",
+      "where": "Prime Video", "whereNote": "included with Prime, or free with ads",
+      "url": "https://www.justwatch.com/us/movie/emergency-2022" }
   ],
 
   "stories": [
