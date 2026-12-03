@@ -32,6 +32,11 @@ window.TCR = {
     { "id": "h2", "headline": "Flyers that fill the room.", "line": "Custom flyers and graphics for your business or event.", "button": "See it on Fiverr", "url": "https://www.fiverr.com/kerrywilliam262", "by": "A Kerry Williams Worldwide LLC service." },
     { "id": "h3", "headline": "Open your channel like a pro.", "line": "Custom intro and outro videos for YouTube.", "button": "See it on Fiverr", "url": "https://www.fiverr.com/kerrywilliam262", "by": "A Kerry Williams Worldwide LLC service." }
   ],
+  "adLine": { "text": "It's never too early to teach your kids about financial wellness.", "button": "Get a Money Making Coloring Book on Amazon", "url": "https://www.amazon.com/dp/B0GX2X77FK",
+    "covers": [
+      { "img": "zuri-book-1.jpg", "alt": "Cover of Zuri's Sold-Out Stand, a Money Making Coloring Book" },
+      { "img": "zuri-book-2.jpg", "alt": "Cover of Zuri's Paint-a-Tee Shop, a Money Making Coloring Book" }
+    ] },
   "sponsors": {},
   "paidLinks": false,
   "edition": "Wednesday, December 2, 2026",
