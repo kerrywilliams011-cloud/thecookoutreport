@@ -109,6 +109,19 @@ window.TCRdraw = function (ARCH) {
            '<span class="ad-words"><b class="hd">' + esc(a.headline) + '</b><span class="ad-line">' + esc(a.line || '') + '</span>' + (a.by ? '<small>' + esc(a.by) + '</small>' : '') + '</span>' +
            '<span class="ad-btn">' + esc(a.button || 'Learn more') + ' →</span></a></aside>';
   };
+  // The quiet one-line ad (Kerry, Dec 3: the coloring book, "subtle"): one labeled line at the end of The Bag (away from the ad boxes).
+  // Set in stories.js as "adLine": { "text", "button", "url" }. "off": true or no adLine = nothing shows.
+  var adLine = function () {
+    var a = D.adLine;
+    if (!a || !a.url || !a.text || a.off) return '';
+    var line = '<span>Advertisement</span> · ' + esc(a.text) + ' <a href="' + esc(a.url) + '" target="_blank" rel="noopener">' + esc(a.button || 'See it on Amazon') + ' →</a>';
+    var covers = (a.covers || []).filter(function (c) { return c && c.img; });
+    if (!covers.length) return '<p class="spon adline">' + line + '</p>';
+    // Small book covers beside the line: "covers": [{ "img": "file.jpg", "alt": "Title" }]
+    return '<div class="spon adline has-covers"><a class="adcovers" href="' + esc(a.url) + '" target="_blank" rel="noopener">' +
+      covers.map(function (c) { return '<img src="' + esc(c.img) + '" alt="' + esc(c.alt || 'Book cover') + '" loading="lazy" width="62" height="81">'; }).join('') +
+      '</a><p>' + line + '</p></div>';
+  };
   // Section sponsor: a labeled line under the section title, only when stories.js names one. Never on Reparations Watch.
   var sponsorLine = function (name) {
     var sp = (D.sponsors || {})[name];
@@ -216,7 +229,7 @@ window.TCRdraw = function (ARCH) {
   h += '<section class="rep" id="reparations"><div class="inner"><span class="pill">Every week</span><h2 class="hd">' + title('Reparations Watch') + '</h2>' +
        (rep.length ? '<div class="grid">' + rep.map(function (s) { return card(s, '', '<span class="pill w">' + esc(s.label) + '</span>'); }).join('') + '</div>' : '<p class="empty">Fresh plates coming soon.</p>') + '</div></section>';
 
-  h += '<div class="inner"><div class="grid two" style="align-items:start"><div>' + sectionHtml(SECTIONS[4]) + '</div><div>' + sectionHtml(SECTIONS[5]) + '</div></div>' + adSlot(1) + pager('end') + '</div></main>'; // house ad box 2: above the red email band
+  h += '<div class="inner"><div class="grid two" style="align-items:start"><div>' + sectionHtml(SECTIONS[4]) + adLine() + '</div><div>' + sectionHtml(SECTIONS[5]) + '</div></div>' + adSlot(1) + pager('end') + '</div></main>'; // house ad box 2: above the red email band
 
   h += '<section class="news"><div class="inner"><div><h2 class="hd"><em>Pull up</em> a chair.</h2><p>The day\'s plate in one email: the tea, the game, the bag.</p></div><span class="soon">Daily email coming soon</span></div></section>';
   h += '<footer class="foot"><div class="inner"><div><div class="logo hd"><em>The</em> Cookout Report<span class="sp">✦</span></div>News, culture and the tea for indigenous Black Americans: the people whose lineage runs through American slavery and who built this country from the ground up.</div>' +
