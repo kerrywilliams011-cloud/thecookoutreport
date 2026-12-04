@@ -40,10 +40,10 @@ window.TCR = {
   "sponsors": {},
   "paidLinks": false,
   "edition": "Friday, December 4, 2026",
-  "updated": "Dec 4, 2026 · 11:30 AM PT",
+  "updated": "Dec 4, 2026 · 12:45 PM PT",
   "status": "Every story names its source",
-  "slides": ["sauce-walka", "senate-leadership", "jobs-november", "blueface-arrest", "cardi-lawsuit", "howard-bet", "scstate-freewoods"],
-  "ticker": ["sauce-walka", "jobs-november", "senate-leadership", "cardi-lawsuit"],
+  "slides": ["sauce-walka", "essence-fest-exit", "senate-leadership", "jobs-november", "blueface-arrest", "cardi-lawsuit", "howard-bet", "scstate-freewoods"],
+  "ticker": ["sauce-walka", "essence-fest-exit", "jobs-november", "senate-leadership", "cardi-lawsuit"],
   "top5": ["sauce-walka", "blueface-arrest", "senate-leadership", "jobs-november", "cardi-lawsuit"],
 
   "movieNight": {
@@ -79,6 +79,8 @@ window.TCR = {
   ],
 
   "stories": [
+    {"id": "essence-fest-exit", "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Richelieu_Dennis%2C_Founder_Sundial_Group%2C_Owner_Essence_Mag%2C_070226.jpg/330px-Richelieu_Dennis%2C_Founder_Sundial_Group%2C_Owner_Essence_Mag%2C_070226.jpg", "alt": "Essence owner Rich Dennis speaking at the Global Black Economic Forum, July 2026", "credit": "LaShawnda Jones / Wikimedia Commons · CC BY-SA 4.0", "creditUrl": "https://commons.wikimedia.org/wiki/File:Richelieu_Dennis,_Founder_Sundial_Group,_Owner_Essence_Mag,_070226.jpg", "section": "The Culture", "size": "card", "label": "Reported · developing", "short": "Essence Fest leaves New Orleans after three decades, with no new city or date", "headline": "Essence Fest is leaving New Orleans. Who is it for now?", "dek": "Essence says its festival won't return to New Orleans in 2027, ending a run that began in 1995, and no new city or date has been named. Mayor Helena Moreno released emails she says contradict Essence's account and show vendors still waiting on money, including one owed more than $746,000; Essence says every 2026 vendor was paid in full or within agreed terms. On Roland Martin Unfiltered, chairman Rich Dennis, the Liberian-born SheaMoisture co-founder whose Essence Ventures bought Essence from Time Inc. in 2018, called the dispute politics. After the 2025 festival, Black American festgoers asked whether Essence still celebrates them, saying it drifted toward a pan-African focus. The city says it will announce a new July 4th weekend festival of Black culture on Dec. 9.", "source": "WWL-TV, with Billboard, Rolling Out and Shine My Crown", "url": "https://www.wwltv.com/article/entertainment/events/festivals/mayor-moreno-presents-receipts-over-failed-contract-negotiations-unpaid-vendors-new-orleans/289-c995e737-cbf5-4b8c-bbc9-842e71d48a11"},
+
     { "id": "tupac-tapes", "removed": true,"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Tupac_Shakur_star_%28Hollywood_Walk_of_Fame_star%29.jpg/330px-Tupac_Shakur_star_%28Hollywood_Walk_of_Fame_star%29.jpg", "alt": "Tupac Shakur's star on the Hollywood Walk of Fame", "credit": "Alexis Doine / Wikimedia Commons · CC0", "creditUrl": "https://commons.wikimedia.org/wiki/File:Tupac_Shakur_star_(Hollywood_Walk_of_Fame_star).jpg", "section": "The Culture", "size": "card", "label": "Reported",
       "short": "\"The Tupac Tapes\": Cam'ron and Ma$e leave their seats instead of answering",
       "headline": "Thirty years later, \"The Tupac Tapes\" can still clear a room.",
