@@ -70,32 +70,32 @@ window.TCR = {
   },
   "sponsors": {},
   "paidLinks": false,
-  "edition": "Wednesday, December 9, 2026",
-  "updated": "Dec 9, 2026 · 7:30 PM PT",
+  "edition": "Thursday, December 10, 2026",
+  "updated": "Dec 10, 2026 · 8:24 AM PT",
   "status": "Every story names its source",
   "slides": [
+    "essence-fest-atlanta-2027",
     "onyx-festival-nola",
-    "nba-cup-final-set",
-    "kai-cenat-amazon",
-    "druski-collect-praise-pastors",
-    "fed-rate-hike",
-    "mariah-buzzfeed-christmas",
-    "thats-her-teaser",
-    "gauff-si-cover"
+    "brunson-time-athlete-2026",
+    "dreamgirls-broadway-2027",
+    "film-registry-hurston-coming-to-america",
+    "tyreek-hill-suspended-2026",
+    "college-sports-bill-hbcu-funding",
+    "nba-cup-final-set"
   ],
   "ticker": [
     "nba-cup-final-set",
-    "kai-cenat-amazon",
-    "fed-rate-hike",
-    "mariah-buzzfeed-christmas",
-    "minter-texas-southern"
+    "celebration-bowl-set",
+    "dreamgirls-broadway-2027",
+    "aba-accreditation-recognition-pulled",
+    "hbcu-grants-dec10"
   ],
   "top5": [
+    "essence-fest-atlanta-2027",
     "onyx-festival-nola",
-    "druski-collect-praise-pastors",
-    "kai-cenat-amazon",
-    "nba-cup-final-set",
-    "uncle-nearest-charged"
+    "brunson-time-athlete-2026",
+    "tyreek-hill-suspended-2026",
+    "college-sports-bill-hbcu-funding"
   ],
   "movieNight": {
     "sub": "Independent films by Black American filmmakers, all made in the last five years, and where to watch each one.",
@@ -176,17 +176,168 @@ window.TCR = {
   ],
   "stories": [
     {
+      "id": "essence-fest-atlanta-2027",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Essence_Festival_of_Culture_in_New_Orleans%2C_Louisiana.jpg/330px-Essence_Festival_of_Culture_in_New_Orleans%2C_Louisiana.jpg",
+      "alt": "A crowd at the 2025 Essence Festival of Culture in New Orleans",
+      "credit": "Adjoajo / Wikimedia Commons · CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Essence_Festival_of_Culture_in_New_Orleans,_Louisiana.jpg",
+      "pos": "center center",
+      "section": "The Culture",
+      "size": "lead",
+      "label": "Confirmed · Essence and City of Atlanta",
+      "headline": "Essence Fest is moving to Atlanta: July 1-4, 2027, in a multiyear deal",
+      "dek": "Essence announced Thursday that its Festival of Culture will move to Atlanta under a multiyear partnership with the city, running July 1-4, 2027, and Mayor Andre Dickens made it official at a City Hall news conference, FOX 5 Atlanta reports. Essence's release says the festival will be presented by Coca-Cola and anchored by an \"ESSENCE Village,\" a walkable square mile, and that 35% of 2027 vendor and production spending will go to local small and minority-owned businesses. Venues, artists and tickets will be announced in the new year. Sen. Raphael Warnock called it \"the premier celebration of Black music and culture.\" The move ends 31 years in New Orleans: Essence says a contract dispute with the city kept it from returning, while Mayor Helena Moreno cited concerns over unpaid vendors, FOX 8 reports. Essence estimates the 2025 festival brought $321 million to New Orleans. New Orleans' own ONYX Festival is set for the same weekend.",
+      "source": "Essence release via PR Newswire, Dec 10, with FOX 5 Atlanta and FOX 8 New Orleans",
+      "url": "https://finance.yahoo.com/media-advertising/articles/essence-festival-culture-heading-atlanta-153500330.html",
+      "short": "Essence Fest moves to Atlanta, July 1-4, 2027"
+    },
+    {
+      "id": "brunson-time-athlete-2026",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Jalen_Brunson_2023_%28cropped%29.jpg/330px-Jalen_Brunson_2023_%28cropped%29.jpg",
+      "alt": "Jalen Brunson of the New York Knicks",
+      "credit": "Erik Drost / Wikimedia Commons · CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Jalen_Brunson_2023_(cropped).jpg",
+      "section": "The Game",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "Jalen Brunson is TIME's 2026 Athlete of the Year",
+      "dek": "The Knicks captain was named TIME's Athlete of the Year after leading New York to its first NBA championship in 53 years, theGrio reports. He averaged 28.4 points a game in the playoffs.",
+      "source": "theGrio, Dec 9",
+      "url": "https://thegrio.com/2026/12/09/jalen-brunson-time-athlete-of-the-year-2026/",
+      "short": "Brunson named TIME Athlete of the Year"
+    },
+    {
+      "id": "tyreek-hill-suspended-2026",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Tyreek_Hill_OCT2021_%28cropped%29.jpg/330px-Tyreek_Hill_OCT2021_%28cropped%29.jpg",
+      "alt": "Tyreek Hill in 2021",
+      "credit": "All-Pro Reels from District of Columbia, USA / Wikimedia Commons · CC BY-SA 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Tyreek_Hill_OCT2021_(cropped).jpg",
+      "section": "The Game",
+      "size": "card",
+      "label": "Reported · ESPN",
+      "headline": "NFL suspends Tyreek Hill for the rest of the 2026 season",
+      "dek": "The NFL suspended free-agent receiver Tyreek Hill for the remainder of the season under its personal conduct policy and warned that another violation could bring more severe discipline, up to a permanent ban, ESPN reports. In October a Miami civil jury found Hill liable on two of 10 claims in a lawsuit and awarded $500,000; that was a civil verdict, not a criminal conviction.",
+      "source": "ESPN, Dec 9",
+      "url": "https://www.espn.com/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season",
+      "short": "NFL suspends Tyreek Hill for the season"
+    },
+    {
+      "id": "hurts-visits-eagles-facility",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Jalen_Hurts_11-14-22_%28cropped%29.jpg/330px-Jalen_Hurts_11-14-22_%28cropped%29.jpg",
+      "alt": "Jalen Hurts of the Philadelphia Eagles",
+      "credit": "All-Pro Reels / Wikimedia Commons · CC BY-SA 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Jalen_Hurts_11-14-22_(cropped).jpg",
+      "section": "The Game",
+      "size": "brief",
+      "label": "Reported · ESPN",
+      "headline": "Jalen Hurts visits the Eagles facility as he recovers from blood clots",
+      "dek": "Hurts sat in on some team meetings Wednesday, ESPN reports, citing a player. He has been on injured reserve since Oct. 17 after being diagnosed with blood clots.",
+      "source": "ESPN, Dec 9",
+      "url": "https://www.espn.com/nfl/story/_/id/50735392/sources-jalen-hurts-visits-eagles-practice-facility",
+      "short": "Jalen Hurts back at Eagles facility"
+    },
+    {
+      "id": "college-sports-bill-hbcu-funding",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/330px-US_Capitol_west_side.JPG",
+      "alt": "The west side of the U.S. Capitol",
+      "credit": "Martin Falbisoner / Wikimedia Commons · CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+      "section": "The Scholars",
+      "size": "card",
+      "label": "Reported · HBCU Sports",
+      "headline": "College sports bill moves ahead without a guaranteed $1.08 billion for HBCUs",
+      "dek": "The House Rules Committee voted 7-6 to advance the Protect College Sports Act of 2026 under a closed rule, leaving out Rep. Josh Gottheimer's amendment that would have provided $180 million a year for an HBCU grant program from 2027 through 2032, HBCU Sports reports. The Senate-passed version authorizes that amount.",
+      "source": "HBCU Sports, Dec 10",
+      "url": "https://hbcusports.com/2026/12/10/college-sports-bill-advances-without-guaranteed-1-08-billion-in-hbcu-funding/",
+      "short": "College sports bill skips $1.08B HBCU guarantee"
+    },
+    {
+      "id": "film-registry-hurston-coming-to-america",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Zora_Neale_Hurston_%281891-1960%29_portrait.jpg/330px-Zora_Neale_Hurston_%281891-1960%29_portrait.jpg",
+      "alt": "Portrait of Zora Neale Hurston",
+      "credit": "Carl Van Vechten / Wikimedia Commons · Public domain",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Zora_Neale_Hurston_(1891-1960)_portrait.jpg",
+      "section": "The Culture",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "Zora Neale Hurston's films and \"Coming to America\" join the National Film Registry",
+      "dek": "The Library of Congress added Hurston's ethnographic films, shot from 1927 to 1929, along with \"Coming to America\" and the Oscar-winning documentary \"When We Were Kings,\" theGrio reports. The registry now holds 950 titles.",
+      "source": "theGrio, Dec 10",
+      "url": "https://thegrio.com/2026/12/10/from-zora-neale-hurston-to-eddie-murphy-black-cinematic-history-preserved-in-new-national-film-registry-selections/",
+      "short": "Hurston, \"Coming to America\" preserved"
+    },
+    {
+      "id": "dreamgirls-broadway-2027",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Jennifer_Hudson_at_MVAAFF_2025.jpg/330px-Jennifer_Hudson_at_MVAAFF_2025.jpg",
+      "alt": "Jennifer Hudson in 2025",
+      "credit": "Kolby Ari / Wikimedia Commons · CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Jennifer_Hudson_at_MVAAFF_2025.jpg",
+      "section": "The Stream",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "Jennifer Hudson's \"Dreamgirls\" revival sets a Broadway opening for Oct. 21, 2027",
+      "dek": "Previews start Sept. 23, 2027, at the Broadhurst Theatre, with Camille A. Brown directing and choreographing, theGrio reports, citing The Hollywood Reporter. Hudson is a producer; the cast has not been announced, and tickets go on sale Jan. 26, 2027.",
+      "source": "theGrio, Dec 10, citing The Hollywood Reporter",
+      "url": "https://thegrio.com/2026/12/10/dreamgirls-broadway-revival-october-2027/",
+      "short": "\"Dreamgirls\" Broadway revival dated"
+    },
+    {
+      "id": "aba-accreditation-recognition-pulled",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/American_Bar_Association_Washington_DC.JPG/330px-American_Bar_Association_Washington_DC.JPG",
+      "alt": "The American Bar Association building in Washington, D.C.",
+      "credit": "APK / Wikimedia Commons · CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:American_Bar_Association_Washington_DC.JPG",
+      "section": "The Scholars",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "Education Department pulls federal recognition from the ABA's law school accreditor",
+      "dek": "The council had held that recognition since 1952, theGrio reports. Schools that rely only on it for federal student aid have up to 18 months to find another accreditor, and students keep their aid in the meantime. AccessLex reported in November that 41% of Black applicants got at least one law school offer in 2025, compared with 74% of white applicants.",
+      "source": "theGrio, Dec 10",
+      "url": "https://thegrio.com/2026/12/10/trump-revokes-aba-federal-accreditation/",
+      "short": "ABA accreditor loses federal recognition"
+    },
+    {
+      "id": "nola-school-closures-lawsuit",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Make_It_Right_Foundation_House_in_New_Orleans_Lower_Ninth_Ward.png/330px-Make_It_Right_Foundation_House_in_New_Orleans_Lower_Ninth_Ward.png",
+      "alt": "A house in the Lower Ninth Ward of New Orleans",
+      "credit": "Judith Keller / Wikimedia Commons · CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Make_It_Right_Foundation_House_in_New_Orleans_Lower_Ninth_Ward.png",
+      "section": "The Scholars",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "Lawsuit says Black students in New Orleans are 50 times as likely to face school closures",
+      "dek": "A New Orleans mother filed the suit Dec. 7 and is seeking class-action status, theGrio reports, citing The Guardian. Research for the complaint counted at least 74 school closures in the city since 2009, most at schools with very few white students. These are allegations in a civil suit.",
+      "source": "theGrio, Dec 9, citing The Guardian",
+      "url": "https://thegrio.com/2026/12/09/new-orleans-black-students-school-closures-lawsuit-2/",
+      "short": "NOLA school closures lawsuit"
+    },
+    {
+      "id": "hbcu-grants-dec10",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Grambling_State_University_sign_IMG_3645.JPG/330px-Grambling_State_University_sign_IMG_3645.JPG",
+      "alt": "The Grambling State University sign",
+      "credit": "Billy Hathorn / Wikimedia Commons · CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Grambling_State_University_sign_IMG_3645.JPG",
+      "section": "The Scholars",
+      "size": "brief",
+      "label": "Reported · JBHE",
+      "headline": "Grambling, Bowie State and LeMoyne-Owen land new grants",
+      "dek": "Grambling State received $2.3 million in federal TRIO grants, Bowie State $1.5 million from the Pull Up Fund for AI education, and LeMoyne-Owen a $1 million anonymous gift for its School of Business and Entrepreneurship, JBHE reports.",
+      "source": "JBHE, Dec 9",
+      "url": "https://jbhe.com/2026/12/higher-education-gifts-or-grants-of-interest-to-african-americans-132/",
+      "short": "New HBCU grants"
+    },
+    {
       "id": "onyx-festival-nola",
       "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Caesars_Superdome_New_Orleans%2C_LA.jpg/330px-Caesars_Superdome_New_Orleans%2C_LA.jpg",
       "alt": "The Caesars Superdome in New Orleans",
       "credit": "Glimmergloss / Wikimedia Commons · CC0",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Caesars_Superdome_New_Orleans,_LA.jpg",
       "section": "The Culture",
-      "size": "lead",
+      "size": "card",
       "label": "Confirmed · City of New Orleans",
       "headline": "New Orleans names the ONYX Festival to take Essence Fest's July 4th weekend",
-      "dek": "Mayor Helena Moreno announced Wednesday that the Black Promoters Collective will produce the ONYX Festival in New Orleans over July 4th weekend 2027, according to the city's news release. An advisory council co-chaired by National Urban League president Marc Morial and former congressman Cedric Richmond will help shape it; members include Juvenile, Mia X, Trombone Shorty, Dawn Richard and chef Nina Compton. The city's release names no artists, venues or ticket prices. Gambit reports it will run July 1-4, with daytime panels at the Morial Convention Center and concerts at the Superdome, and that the lineup comes after Mardi Gras; Gambit also says it was not confirmed that a final contract is signed. Essence has said its 2027 festival will be held outside New Orleans and has not named a host city, WDSU and theGrio reported.",
-      "source": "City of New Orleans, Dec 9, with Gambit, WDSU and theGrio",
+      "dek": "Mayor Helena Moreno announced Wednesday that the Black Promoters Collective will produce the ONYX Festival in New Orleans over July 4th weekend 2027, according to the city's news release. An advisory council co-chaired by National Urban League president Marc Morial and former congressman Cedric Richmond will help shape it; members include Juvenile, Mia X, Trombone Shorty, Dawn Richard and chef Nina Compton. The city's release names no artists, venues or ticket prices. Gambit reports it will run July 1-4, with daytime panels at the Morial Convention Center and concerts at the Superdome, and that the lineup comes after Mardi Gras; Gambit also says it was not confirmed that a final contract is signed. Essence has said its 2027 festival will be held outside New Orleans and has not named a host city, WDSU and theGrio reported. Update, Dec. 10: Essence named Atlanta as its new home for the same July 1-4 weekend (see today's lead). Moreno told FOX 8 the city is offering the Black Promoters Collective roughly $3 million, the same package offered to Essence, and organizers say the ONYX lineup will be announced after Mardi Gras.",
+      "source": "City of New Orleans, Dec 9, with Gambit, WDSU and theGrio; FOX 8, Dec 10",
       "url": "https://nola.gov/next/mayors-office/news/articles/december-2026/2026-12-09-new-orleans-mayor-helena-moreno-announces-partnership-with-black-promoters-collective-to/",
       "pos": "center center",
       "short": "New Orleans names ONYX Festival to replace Essence Fest"
@@ -537,7 +688,8 @@ window.TCR = {
       "headline": "Suge Knight says the full Tupac tapes could have brought a sit-down back in 1996",
       "dek": "Speaking on TMZ Live, Knight said hip-hop would be better off if the full 1996 Tupac tapes had been released back then, because it could have led to a sit-down with Biggie and Puff Daddy: \"It would have forced us to sit down as men.\" Angie Martinez's full two-hour interview came out Dec. 3.",
       "source": "theGrio, Dec 5, citing TMZ Live",
-      "url": "https://thegrio.com/2026/12/05/suge-knight-angie-martinez-tupac-interview/"
+      "url": "https://thegrio.com/2026/12/05/suge-knight-angie-martinez-tupac-interview/",
+      "removed": true
     },
     {
       "id": "cardi-third-album",
@@ -568,7 +720,8 @@ window.TCR = {
       "headline": "Chris Brown calls Usher \"the GOAT\" and salutes Tank, Mario and Eric Bellinger",
       "dek": "\"Never in a million years would I have thought I would be even spoken in the same breath as these guys!\" Brown wrote. His tour wraps in Tampa on Dec. 11 and 12.",
       "source": "Complex, Dec 6",
-      "url": "https://www.complex.com/music/a/jaelaniturnerwilliams/chris-brown-tank-mario-eric-bellinger-usher-goat"
+      "url": "https://www.complex.com/music/a/jaelaniturnerwilliams/chris-brown-tank-mario-eric-bellinger-usher-goat",
+      "removed": true
     },
     {
       "id": "kodak-suit",
@@ -600,7 +753,8 @@ window.TCR = {
       "headline": "Josh Hart apologizes to his wife and Black women over a podcast joke",
       "dek": "On the \"Roommates\" podcast, the Knicks guard joked, \"But you'd have to deal with a Black wife.\" On X he apologized, saying the comment \"reinforced a stereotype that's used to dismiss and disrespect Black women.\" His wife, Shannon, launches her own podcast, \"Same But Different,\" on Dec. 18.",
       "source": "theGrio, Dec 4",
-      "url": "https://thegrio.com/2026/12/04/josh-hart-shannon-hart-black-women-apology/"
+      "url": "https://thegrio.com/2026/12/04/josh-hart-shannon-hart-black-women-apology/",
+      "removed": true
     },
     {
       "id": "cardi-lawsuit",
@@ -633,7 +787,8 @@ window.TCR = {
       "headline": "Appeals judges press both sides in Drake's \"Not Like Us\" lawsuit",
       "dek": "A three-judge federal appeals panel in New York heard Drake's bid Friday to revive his defamation suit against Universal Music Group over Kendrick Lamar's \"Not Like Us.\" Judge Joseph F. Bianco said it would be \"crazy\" to ignore the back-and-forth between the two rappers. UMG's lawyer, Eamon Joyce, told the court, \"Believing an opinion doesn't turn it into fact.\" XXL reports a written ruling is expected next year.",
       "source": "XXL and Billboard, Dec 4",
-      "url": "https://www.billboard.com/pro/drake-lawsuit-over-kendrick-lamar-not-like-us-hearing-recap/"
+      "url": "https://www.billboard.com/pro/drake-lawsuit-over-kendrick-lamar-not-like-us-hearing-recap/",
+      "removed": true
     },
     {
       "id": "budden-meek",
@@ -868,7 +1023,8 @@ window.TCR = {
       "headline": "Prairie View beats Alabama A&M 59-57 in triple overtime for the SWAC title",
       "dek": "After a 42-42 tie in regulation, quarterback Kaeden Smith threw overtime touchdowns to Damien McDaniel and hit Travon Jones for the deciding two-point conversion. Prairie View (8-5) plays MEAC champion South Carolina State in the Celebration Bowl on Dec. 12 at Mercedes-Benz Stadium in Atlanta.",
       "source": "HBCU Gameday, Dec 5 and Dec 6",
-      "url": "https://hbcugameday.com/2026/12/05/prairie-view-am-wins-swac-championship-triple-overtime/"
+      "url": "https://hbcugameday.com/2026/12/05/prairie-view-am-wins-swac-championship-triple-overtime/",
+      "removed": true
     },
     {
       "id": "spurs-fox",
@@ -931,7 +1087,8 @@ window.TCR = {
       "headline": "Howard beats Grambling 81-71 as BET brings HBCU basketball back to TV",
       "dek": "Cedric Taylor III had a season-high 29 points and 11 rebounds Thursday at Burr Gymnasium. It was the first of six BET-televised games with Stephen A. Smith and Kevin Frazier's Straight Shooter Media; Frazier called it \"a dream come true.\" Howard is 5-4.",
       "source": "HBCU Gameday, Dec 4",
-      "url": "https://hbcugameday.com/2026/12/04/howard-university-takes-wins-in-bet-return-to-hbcu-basketball/"
+      "url": "https://hbcugameday.com/2026/12/04/howard-university-takes-wins-in-bet-return-to-hbcu-basketball/",
+      "removed": true
     },
     {
       "id": "chiefs-rams",
@@ -980,7 +1137,8 @@ window.TCR = {
       "headline": "Shedeur delivers: 2 touchdowns as the Browns beat the Bengals 27-10",
       "dek": "In his first start since Deshaun Watson's serious leg and knee injuries, Sanders went 14 of 21 for 209 yards and two touchdowns, a 66-yarder to KC Concepcion Jr. and a 3-yarder to Jerry Jeudy, and ran for 75 yards. Cleveland's defense sacked Joe Burrow five times. The Browns are now 7-5; the Bengals fall to 8-4.",
       "source": "News 5 Cleveland, Dec 6",
-      "url": "https://www.news5cleveland.com/news/local-news/battle-of-ohio-shedeur-sanders-throws-2-td-passes-in-27-10-win-over-bengals"
+      "url": "https://www.news5cleveland.com/news/local-news/battle-of-ohio-shedeur-sanders-throws-2-td-passes-in-27-10-win-over-bengals",
+      "removed": true
     },
     {
       "id": "wagner-lions",
@@ -1500,7 +1658,8 @@ window.TCR = {
       "headline": "Drake's Fortnite concert drew more than 19 million players at once",
       "dek": "HotNewHipHop, citing Complex, reports more than 19 million concurrent players, which it calls Fortnite's largest live event ever; Travis Scott held the old record at 12 million. The setlist included \"One Dance,\" \"God's Plan\" and \"Hotline Bling.\"",
       "source": "HotNewHipHop, Dec 6, citing Complex",
-      "url": "https://www.hotnewhiphop.com/1017796-drake-fortnite-concert-largest-live-event"
+      "url": "https://www.hotnewhiphop.com/1017796-drake-fortnite-concert-largest-live-event",
+      "removed": true
     },
     {
       "id": "viola-ascent",
@@ -1516,7 +1675,8 @@ window.TCR = {
       "headline": "Viola Davis steps away from the Paramount+ thriller \"Ascent\"",
       "dek": "Deadline reports Davis has stepped away from the lead role, over \"creative differences,\" in the series she had also signed on to executive produce. The split is described as amicable, and the search for a replacement is underway.",
       "source": "theGrio, Dec 5, citing Deadline",
-      "url": "https://thegrio.com/2026/12/05/viola-davis-exits-paramount-plus-ascent/"
+      "url": "https://thegrio.com/2026/12/05/viola-davis-exits-paramount-plus-ascent/",
+      "removed": true
     },
     {
       "id": "soulja-rams",
@@ -1777,7 +1937,8 @@ window.TCR = {
       "headline": "Cities line up to land Essence Fest and its estimated $321.9M impact after the New Orleans split",
       "dek": "After ending a partnership of more than 30 years with New Orleans, the Essence Festival of Culture is weighing new host cities; its estimated economic impact is $321.9 million. Houston Mayor John Whitmire confirmed talks have picked up, and Memphis officials are preparing a proposal. Baltimore's mayor says his city is out of the running, and Atlanta officials say nothing has been finalized. Update, Dec. 9: New Orleans has announced its own replacement, the ONYX Festival (see today's lead).",
       "source": "theGrio, Dec 8",
-      "url": "https://thegrio.com/2026/12/08/where-will-essence-fest-go-next/"
+      "url": "https://thegrio.com/2026/12/08/where-will-essence-fest-go-next/",
+      "removed": true
     },
     {
       "id": "census-black-employer-firms-under-4-percent",
@@ -2067,7 +2228,8 @@ window.TCR = {
       "headline": "SC State acquires Freewoods Farm, a living history of Black farming",
       "dek": "South Carolina State University acquired Freewoods Farm, a 40-acre living history museum in Myrtle Beach about Black farmers' lives, from its founder, O'Neal Smalls. It will keep running as a working farm and host education programs. \"Farming is our history,\" Smalls said.",
       "source": "The Journal of Blacks in Higher Education, Dec 4",
-      "url": "https://jbhe.com/2026/12/sc-state-acquires-historic-freewoods-farm-in-myrtle-beach/"
+      "url": "https://jbhe.com/2026/12/sc-state-acquires-historic-freewoods-farm-in-myrtle-beach/",
+      "removed": true
     },
     {
       "id": "hud-colleges",
@@ -2082,7 +2244,8 @@ window.TCR = {
       "headline": "HUD opens investigations into 28 colleges over race-based student housing",
       "dek": "The colleges named include Stanford, Cornell and UCLA; no HBCUs are on the list. The probes follow a HUD letter calling racial affinity housing \"neo-segregation.\" Secretary Scott Turner: \"No student should ever face discrimination in housing because of their skin color or national origin.\"",
       "source": "Inside Higher Ed, Dec 4, with theGrio",
-      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/hud-probes-28-colleges-racial-housing-discrimination"
+      "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/hud-probes-28-colleges-racial-housing-discrimination",
+      "removed": true
     },
     {
       "id": "spelhouse-title-ix",
@@ -2097,7 +2260,8 @@ window.TCR = {
       "headline": "Spelman and Morehouse students question how their schools handle assault reports",
       "dek": "Students criticized both colleges' responses to two alleged sexual assaults this year, Capital B reports. Morehouse has announced an outside review of its Title IX process, and Spelman says an outside party will review its process too.",
       "source": "Capital B, Dec 3",
-      "url": "http://capitalbnews.org/spelman-morehouse-campus-sexual-assault/"
+      "url": "http://capitalbnews.org/spelman-morehouse-campus-sexual-assault/",
+      "removed": true
     },
     {
       "id": "morris-brown-support",
