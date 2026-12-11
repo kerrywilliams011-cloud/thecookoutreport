@@ -174,6 +174,23 @@ window.TCR = {
       "url": "https://www.justwatch.com/us/movie/emergency-2022"
     }
   ],
+  "episode": {
+    "story": "essence-fest-atlanta-2027",
+    "note": "Essence Fest is moving to Atlanta, and New Orleans answers with ONYX. Every source is named in the story.",
+    "videos": [
+      {
+        "id": "jHlveSZ6OYo",
+        "title": "Essence Fest Moves to Atlanta: Why It Left New Orleans, and the ONYX Festival",
+        "length": "1:30"
+      },
+      {
+        "id": "562jbqKbo8U",
+        "title": "Essence Fest Is Moving to Atlanta. New Orleans Answers With ONYX",
+        "short": true,
+        "length": "0:27"
+      }
+    ]
+  },
   "stories": [
     {
       "id": "essence-fest-atlanta-2027",

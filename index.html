@@ -186,6 +186,20 @@ window.TCRdraw = function (ARCH) {
     return '<li><span><a href="#s-' + esc(s.id) + '">' + esc(s.short || s.headline) + '</a><small>' + esc(s.section) + ' · ' + esc(s.source) + '</small></span></li>';
   }).join('') + '</ol></aside></section>';
 
+  // Today's episode (Kerry, Dec 10): the day's videos from our YouTube channel, set in "episode" in stories.js.
+  // Nothing loads from YouTube until the reader taps play; then it plays in YouTube's privacy-enhanced (nocookie) player.
+  var ep = D.episode, vids = ep && (ep.videos || []).filter(function (v) { return v && /^[\w-]{11}$/.test(v.id || ''); });
+  if (vids && vids.length) {
+    var epStory = byId[ep.story];
+    h += '<div class="rule" id="watch"><h2 class="hd"><em>Watch</em> today\'s episode<span class="sp">✦</span></h2><i></i></div><section class="ep"><div class="ep-vids">' + vids.map(function (v) {
+      return '<figure class="ep-v' + (v.short ? ' tall' : '') + '"><button type="button" class="ep-play" data-yt="' + esc(v.id) + '" aria-label="Play: ' + esc(v.title) + '">' +
+             '<img src="https://i.ytimg.com/vi/' + esc(v.id) + '/hqdefault.jpg" alt="" loading="lazy"><span class="ep-btn" aria-hidden="true">▶</span></button>' +
+             '<figcaption><b>' + esc(v.short ? 'The Short' : 'Full episode') + (v.length ? ' · ' + esc(v.length) : '') + '</b>' + esc(v.title) +
+             '<a href="' + esc(v.short ? 'https://youtube.com/shorts/' + v.id : 'https://youtu.be/' + v.id) + '" target="_blank" rel="noopener">Watch on YouTube →</a></figcaption></figure>';
+    }).join('') + '</div><p class="ep-note">' + esc(ep.note || '') + (epStory ? ' <a href="#s-' + esc(epStory.id) + '">Read the story →</a>' : '') +
+         ' · <a href="https://www.youtube.com/@TheCookoutReport" target="_blank" rel="noopener">Subscribe on YouTube</a></p></section>';
+  }
+
   h += '<div class="rule"><h2 class="hd"><em>Pick your</em> plate<span class="sp">✦</span></h2><i></i></div><div class="tiles n' + LINKS.length + '">' + LINKS.map(function (s) {
     return '<a class="tile ' + s.t + '" href="#' + s.a + '">' + esc(s.name) + '<small>' + esc(s.sub) + '</small></a>';
   }).join('') + '</div>';
@@ -271,6 +285,17 @@ window.TCRdraw = function (ARCH) {
     var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!calm) timer = setInterval(function () { if (!document.hidden) go(at + 1); }, 4000);
   })();
+  // Today's episode: tap a video to swap its picture for the player.
+  Array.prototype.forEach.call(document.querySelectorAll('.ep-play'), function (b) {
+    b.onclick = function () {
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-yt') + '?autoplay=1&rel=0';
+      f.title = b.getAttribute('aria-label');
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      b.parentNode.replaceChild(f, b);
+    };
+  });
   // Movie Night column (desktop): it scrolls with the page, then stays put once its last film is on screen.
   (function () {
     var r = document.getElementById('rail-in');
