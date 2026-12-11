@@ -176,12 +176,25 @@ window.TCR = {
   ],
   "episode": {
     "story": "essence-fest-atlanta-2027",
-    "note": "Essence Fest is moving to Atlanta, and New Orleans answers with ONYX. Every source is named in the story.",
+    "note": "The Daily Plate, Ep 9: Essence picks Atlanta, Brunson is TIME’s Athlete of the Year, the NFL suspends Tyreek Hill and more. Every source is named in the stories below.",
     "videos": [
+      {
+        "id": "lGN76wg8p9o",
+        "title": "The Daily Plate, Ep 9: Essence Picks Atlanta, Brunson’s TIME Honor, “Dreamgirls” Returns",
+        "length": "4:12",
+        "label": "Full episode · The Daily Plate"
+      },
+      {
+        "id": "6slIoIJgDC0",
+        "title": "Jalen Brunson Is TIME’s 2026 Athlete of the Year",
+        "short": true,
+        "length": "0:24"
+      },
       {
         "id": "jHlveSZ6OYo",
         "title": "Essence Fest Moves to Atlanta: Why It Left New Orleans, and the ONYX Festival",
-        "length": "1:30"
+        "length": "1:30",
+        "label": "Essence Fest special"
       },
       {
         "id": "562jbqKbo8U",
