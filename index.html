@@ -194,7 +194,7 @@ window.TCRdraw = function (ARCH) {
     h += '<div class="rule" id="watch"><h2 class="hd"><em>Watch</em> today\'s episode<span class="sp">✦</span></h2><i></i></div><section class="ep"><div class="ep-vids">' + vids.map(function (v) {
       return '<figure class="ep-v' + (v.short ? ' tall' : '') + '"><button type="button" class="ep-play" data-yt="' + esc(v.id) + '" aria-label="Play: ' + esc(v.title) + '">' +
              '<img src="https://i.ytimg.com/vi/' + esc(v.id) + '/hqdefault.jpg" alt="" loading="lazy"><span class="ep-btn" aria-hidden="true">▶</span></button>' +
-             '<figcaption><b>' + esc(v.short ? 'The Short' : 'Full episode') + (v.length ? ' · ' + esc(v.length) : '') + '</b>' + esc(v.title) +
+             '<figcaption><b>' + esc(v.label || (v.short ? 'The Short' : 'Full episode')) + (v.length ? ' · ' + esc(v.length) : '') + '</b>' + esc(v.title) +
              '<a href="' + esc(v.short ? 'https://youtube.com/shorts/' + v.id : 'https://youtu.be/' + v.id) + '" target="_blank" rel="noopener">Watch on YouTube →</a></figcaption></figure>';
     }).join('') + '</div><p class="ep-note">' + esc(ep.note || '') + (epStory ? ' <a href="#s-' + esc(epStory.id) + '">Read the story →</a>' : '') +
          ' · <a href="https://www.youtube.com/@TheCookoutReport" target="_blank" rel="noopener">Subscribe on YouTube</a></p></section>';
