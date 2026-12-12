@@ -71,7 +71,7 @@ window.TCR = {
   "sponsors": {},
   "paidLinks": false,
   "edition": "Friday, December 11, 2026",
-  "updated": "Dec 12, 2026 · 2:45 AM PT",
+  "updated": "Dec 12, 2026 · 3:40 AM PT",
   "status": "Every story names its source",
   "slides": [
     "garfield-protest-rainier-beach-brandon-roy",
@@ -177,9 +177,21 @@ window.TCR = {
     }
   ],
   "episode": {
-    "story": "black-wall-street-national-monument-bill",
-    "note": "The Daily Plate, Ep 10: the Black Wall Street monument bill, Gotye sues Doechii, Timberlake on Janet and more. Every source is named in the stories below.",
+    "story": "garfield-protest-rainier-beach-brandon-roy",
+    "note": "Cookout Report Exclusive: Garfield won't play No. 3 Rainier Beach. The full special and the Short, then The Daily Plate, Ep 10. Every source is named in the stories below.",
     "videos": [
+      {
+        "id": "ys0Wj7UXsdI",
+        "title": "Brandon Roy's Garfield Won't Play Jamal Crawford's No. 3 Rainier Beach | Cookout Report Exclusive",
+        "length": "3:52",
+        "label": "Special · Cookout Report Exclusive"
+      },
+      {
+        "id": "0f7Ljfb2odM",
+        "title": "Brandon Roy vs. Jamal Crawford Is OFF: Garfield Won't Play No. 3 Rainier Beach",
+        "short": true,
+        "length": "0:53"
+      },
       {
         "id": "8rXSOxhojxk",
         "title": "The Daily Plate, Ep 10: Black Wall Street Bill, Gotye Sues Doechii, Timberlake on Janet",
