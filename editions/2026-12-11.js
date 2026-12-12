@@ -71,9 +71,10 @@ window.TCR = {
   "sponsors": {},
   "paidLinks": false,
   "edition": "Friday, December 11, 2026",
-  "updated": "Dec 11, 2026 · 7:00 PM PT",
+  "updated": "Dec 12, 2026 · 2:30 AM PT",
   "status": "Every story names its source",
   "slides": [
+    "garfield-protest-rainier-beach-brandon-roy",
     "black-wall-street-national-monument-bill",
     "gotye-sues-doechii-anxiety",
     "timberlake-docuseries-janet-super-bowl",
@@ -84,6 +85,7 @@ window.TCR = {
     "college-sports-bill-hbcu-funding"
   ],
   "ticker": [
+    "garfield-protest-rainier-beach-brandon-roy",
     "celebration-bowl-prairie-view-ready",
     "j-cole-4-your-eyez-only-10th-anniversary",
     "farm-bill-snap-relief-house-passes",
@@ -91,11 +93,11 @@ window.TCR = {
     "howard-extends-kenny-blakeney"
   ],
   "top5": [
+    "garfield-protest-rainier-beach-brandon-roy",
     "black-wall-street-national-monument-bill",
     "gotye-sues-doechii-anxiety",
     "huston-tillotson-senior-tuition-pledge",
-    "timberlake-docuseries-janet-super-bowl",
-    "college-sports-bill-hbcu-funding"
+    "timberlake-docuseries-janet-super-bowl"
   ],
   "movieNight": {
     "sub": "Independent films by Black American filmmakers, all made in the last five years, and where to watch each one.",
@@ -224,13 +226,29 @@ window.TCR = {
   },
   "stories": [
     {
+      "id": "garfield-protest-rainier-beach-brandon-roy",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Brandon_Roy_pregame_%28cropped%29.jpg/960px-Brandon_Roy_pregame_%28cropped%29.jpg",
+      "alt": "Brandon Roy in a Portland Trail Blazers warm-up jacket before a game in 2009",
+      "credit": "Brandon Goldner / Wikimedia Commons · CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Brandon_Roy_pregame_(cropped).jpg",
+      "pos": "50% 20%",
+      "section": "The Game",
+      "size": "lead",
+      "label": "Breaking · Developing",
+      "headline": "Garfield won't play Rainier Beach Saturday, protesting treatment of Brandon Roy, supporters say",
+      "dek": "Garfield High School's boys basketball team is protesting and will not play Seattle rival Rainier Beach on Saturday or O'Dea next Tuesday, Bill Elleby, who goes by The Guru, said in a Facebook Live on Friday afternoon. People close to the program told The Cookout Report the protest is over what they call unfair treatment of Garfield head coach and former NBA All-Star Brandon Roy by Seattle Public Schools. Those are allegations: the district, Garfield and the WIAA have not commented publicly, and The Cookout Report has not independently confirmed the reasons. Roy was fired in September 2025 over recruiting allegations he denied, then rehired in June after the WIAA found no rules violations, KOMO News reported. Rainier Beach, where former NBA guard Jamal Crawford is an assistant coach, has faced its own questions over a star transfer's eligibility, The Journal 425 has reported. This story is developing.",
+      "source": "Bill Elleby on Facebook Live, Dec 11; background: KOMO News, The Journal 425",
+      "url": "https://www.facebook.com/bill.elleby/videos/1828010018502468/",
+      "short": "Garfield protests, won't play Rainier Beach"
+    },
+    {
       "id": "black-wall-street-national-monument-bill",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/N_Greenwood_Ave_retail_Tulsa_OK_2024-02-29_15-23-46.jpg/330px-N_Greenwood_Ave_retail_Tulsa_OK_2024-02-29_15-23-46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "alt": "Storefronts on North Greenwood Avenue in Tulsa, Oklahoma",
       "credit": "G. Edward Johnson / Wikimedia Commons · CC BY 4.0",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:N_Greenwood_Ave_retail_Tulsa_OK_2024-02-29_15-23-46.jpg",
       "section": "The Culture",
-      "size": "lead",
+      "size": "card",
       "label": "Reported · The Associated Press",
       "headline": "Bill to make Tulsa's Black Wall Street a national monument heads to Trump",
       "dek": "The Senate on Thursday passed the Historic Greenwood District — Black Wall Street National Monument Establishment Act, two days after the House approved it, The Associated Press reports. Sponsored by Sens. Cory Booker and James Lankford, the bill would put the National Park System in charge of preserving Tulsa's Greenwood district, which white mobs destroyed in the 1921 Tulsa Race Massacre. AP reports historians estimate 75 to 300 people were killed, and that 112-year-old Lessie Benningfield Randle is the last known survivor. The bill now goes to President Trump; AP reports no word yet from the White House on whether he will sign it.",
