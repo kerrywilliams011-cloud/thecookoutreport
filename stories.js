@@ -70,31 +70,31 @@ window.TCR = {
   },
   "sponsors": {},
   "paidLinks": false,
-  "edition": "Thursday, December 10, 2026",
-  "updated": "Dec 10, 2026 · 8:24 AM PT",
+  "edition": "Friday, December 11, 2026",
+  "updated": "Dec 11, 2026 · 7:00 PM PT",
   "status": "Every story names its source",
   "slides": [
-    "essence-fest-atlanta-2027",
-    "onyx-festival-nola",
-    "brunson-time-athlete-2026",
-    "dreamgirls-broadway-2027",
-    "film-registry-hurston-coming-to-america",
-    "tyreek-hill-suspended-2026",
-    "college-sports-bill-hbcu-funding",
-    "nba-cup-final-set"
+    "black-wall-street-national-monument-bill",
+    "gotye-sues-doechii-anxiety",
+    "timberlake-docuseries-janet-super-bowl",
+    "huston-tillotson-senior-tuition-pledge",
+    "celebration-bowl-prairie-view-ready",
+    "scottie-barnes-raptors-beat-bucks",
+    "usher-on-me-single",
+    "college-sports-bill-hbcu-funding"
   ],
   "ticker": [
-    "nba-cup-final-set",
-    "celebration-bowl-set",
-    "dreamgirls-broadway-2027",
-    "aba-accreditation-recognition-pulled",
-    "hbcu-grants-dec10"
+    "celebration-bowl-prairie-view-ready",
+    "j-cole-4-your-eyez-only-10th-anniversary",
+    "farm-bill-snap-relief-house-passes",
+    "michael-wins-aafca-best-picture",
+    "howard-extends-kenny-blakeney"
   ],
   "top5": [
-    "essence-fest-atlanta-2027",
-    "onyx-festival-nola",
-    "brunson-time-athlete-2026",
-    "tyreek-hill-suspended-2026",
+    "black-wall-street-national-monument-bill",
+    "gotye-sues-doechii-anxiety",
+    "huston-tillotson-senior-tuition-pledge",
+    "timberlake-docuseries-janet-super-bowl",
     "college-sports-bill-hbcu-funding"
   ],
   "movieNight": {
@@ -174,37 +174,257 @@ window.TCR = {
       "url": "https://www.justwatch.com/us/movie/emergency-2022"
     }
   ],
-  "episode": {
-    "story": "essence-fest-atlanta-2027",
-    "note": "The Daily Plate, Ep 9: Essence picks Atlanta, Brunson is TIME’s Athlete of the Year, the NFL suspends Tyreek Hill and more. Every source is named in the stories below.",
-    "videos": [
-      {
-        "id": "lGN76wg8p9o",
-        "title": "The Daily Plate, Ep 9: Essence Picks Atlanta, Brunson’s TIME Honor, “Dreamgirls” Returns",
-        "length": "4:12",
-        "label": "Full episode · The Daily Plate"
-      },
-      {
-        "id": "6slIoIJgDC0",
-        "title": "Jalen Brunson Is TIME’s 2026 Athlete of the Year",
-        "short": true,
-        "length": "0:24"
-      },
-      {
-        "id": "jHlveSZ6OYo",
-        "title": "Essence Fest Moves to Atlanta: Why It Left New Orleans, and the ONYX Festival",
-        "length": "1:30",
-        "label": "Essence Fest special"
-      },
-      {
-        "id": "562jbqKbo8U",
-        "title": "Essence Fest Is Moving to Atlanta. New Orleans Answers With ONYX",
-        "short": true,
-        "length": "0:27"
-      }
-    ]
-  },
   "stories": [
+    {
+      "id": "black-wall-street-national-monument-bill",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/N_Greenwood_Ave_retail_Tulsa_OK_2024-02-29_15-23-46.jpg/330px-N_Greenwood_Ave_retail_Tulsa_OK_2024-02-29_15-23-46.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Storefronts on North Greenwood Avenue in Tulsa, Oklahoma",
+      "credit": "G. Edward Johnson / Wikimedia Commons · CC BY 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:N_Greenwood_Ave_retail_Tulsa_OK_2024-02-29_15-23-46.jpg",
+      "section": "The Culture",
+      "size": "lead",
+      "label": "Reported · The Associated Press",
+      "headline": "Bill to make Tulsa's Black Wall Street a national monument heads to Trump",
+      "dek": "The Senate on Thursday passed the Historic Greenwood District — Black Wall Street National Monument Establishment Act, two days after the House approved it, The Associated Press reports. Sponsored by Sens. Cory Booker and James Lankford, the bill would put the National Park System in charge of preserving Tulsa's Greenwood district, which white mobs destroyed in the 1921 Tulsa Race Massacre. AP reports historians estimate 75 to 300 people were killed, and that 112-year-old Lessie Benningfield Randle is the last known survivor. The bill now goes to President Trump; AP reports no word yet from the White House on whether he will sign it.",
+      "source": "The Associated Press, via ABC News, Dec 10",
+      "url": "https://abcnews.com/US/wireStory/legislation-designating-tulsas-black-wall-street-national-monument-138832550",
+      "short": "Black Wall Street monument bill goes to Trump"
+    },
+    {
+      "id": "gotye-sues-doechii-anxiety",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Doechii_performs_at_the_Grammy_Museum_%28Dec_2024%3B_3%29_%28cropped%29.png/330px-Doechii_performs_at_the_Grammy_Museum_%28Dec_2024%3B_3%29_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Doechii performing at the Grammy Museum in 2024",
+      "credit": "the CwE / Wikimedia Commons · CC BY 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Doechii_performs_at_the_Grammy_Museum_(Dec_2024%3B_3)_(cropped).png",
+      "section": "The Tea",
+      "size": "card",
+      "label": "Reported · Paste Magazine",
+      "headline": "Gotye sues Doechii for $10 million over the \"Anxiety\" sample",
+      "dek": "Gotye filed a copyright lawsuit on Dec. 11 against Doechii, Universal Music Group, Capitol Records and Top Dawg Entertainment, Paste Magazine reports. The suit says \"Anxiety,\" which samples his hit \"Somebody That I Used to Know,\" was released in March 2025 while licensing talks were still going on, and that he has not been paid. It seeks at least $10 million. These are allegations in a civil suit and have not been tested in court; Paste reported no response from Doechii or the labels.",
+      "source": "Paste Magazine, Dec 11",
+      "url": "https://www.pastemagazine.com/music/gotye/gotye-sues-doechii-over-anxiety-sample",
+      "short": "Gotye sues Doechii over \"Anxiety\""
+    },
+    {
+      "id": "timberlake-docuseries-janet-super-bowl",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/JanetJacksonUnbreakableTourSanFran2015_%28cropped%29.jpg/330px-JanetJacksonUnbreakableTourSanFran2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Janet Jackson on stage in 2015",
+      "credit": "Rich Esteban / Wikimedia Commons · CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:JanetJacksonUnbreakableTourSanFran2015_(cropped).jpg",
+      "section": "The Stream",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "Timberlake docuseries: the 2004 Super Bowl moment with Janet was planned",
+      "dek": "In \"Timberlake,\" his new four-part Apple TV docuseries, Justin Timberlake describes the 2004 Super Bowl wardrobe reveal as a planned stunt that went further than intended, theGrio reports, and says he should have handled the aftermath differently. theGrio notes he went to the 2004 Grammys while Janet Jackson was shut out. Jackson appears in the series and says neither of them was treated fairly by the media. ABC11 reports the series premieres Dec. 11.",
+      "source": "theGrio, Dec 11, with ABC11",
+      "url": "https://thegrio.com/2026/12/11/justin-timberlake-janet-jackson-super-bowl-wardrobe-reveal/",
+      "short": "Timberlake doc: the Janet moment was planned"
+    },
+    {
+      "id": "j-cole-4-your-eyez-only-10th-anniversary",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/J._Cole_in_2023.png/330px-J._Cole_in_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "J. Cole performing in 2023",
+      "credit": "HOTSPOTATL / Wikimedia Commons · CC BY 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:J._Cole_in_2023.png",
+      "section": "The Stream",
+      "size": "card",
+      "label": "Reported · HotNewHipHop",
+      "headline": "J. Cole drops five songs for the 10th anniversary of \"4 Your Eyez Only,\" including \"Javari\"",
+      "dek": "J. Cole put five songs on streaming services for a 10th Anniversary Edition of \"4 Your Eyez Only,\" HotNewHipHop reports. Two, \"everybody dies\" and \"False Prophets,\" had been on YouTube for about a decade; three are new, including the long-awaited \"Javari.\" Cole said he may add \"a couple other songs.\" He closes The Fall-Off World Tour in Johannesburg on Saturday, streamed live on Amazon Music.",
+      "source": "HotNewHipHop, Dec 11, with Essence",
+      "url": "https://www.hotnewhiphop.com/1018155-j-cole-new-music-4-your-eyez-only",
+      "short": "J. Cole drops \"Javari\" for 4YEO at 10"
+    },
+    {
+      "id": "usher-on-me-single",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Usher_Milan_2026.jpg/330px-Usher_Milan_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Usher in Milan in 2026",
+      "credit": "US Embassy Italy / Wikimedia Commons · Public domain",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Usher_Milan_2026.jpg",
+      "section": "The Stream",
+      "size": "card",
+      "label": "Reported · iHeartRadio",
+      "headline": "Usher releases \"On Me,\" his first new solo single in over two years",
+      "dek": "Usher premiered \"On Me,\" a slow jam he produced himself, on Dec. 11, his first new solo single in more than two years, Z100/iHeartRadio reports. It arrives as his joint \"R&B Tour\" with Chris Brown wraps in Tampa on Dec. 12.",
+      "source": "Z100/iHeartRadio, Dec 11",
+      "url": "https://z100.iheart.com/content/2026-12-10-usher-debuts-new-single-on-me-before-closing-out-rb-tour/",
+      "short": "Usher drops a new slow jam, \"On Me\""
+    },
+    {
+      "id": "michael-wins-aafca-best-picture",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Antoine_Fuqua_%2829682821190%29.jpg/330px-Antoine_Fuqua_%2829682821190%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Director Antoine Fuqua in 2016",
+      "credit": "Gordon Correll / Wikimedia Commons · CC BY-SA 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Antoine_Fuqua_(29682821190).jpg",
+      "section": "The Culture",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "\"Michael\" wins best picture at the 18th AAFCA Awards",
+      "dek": "The African American Film Critics Association named the Michael Jackson biopic \"Michael\" best picture, one of six wins for the film, theGrio reports, including best director for Antoine Fuqua, supporting actor for Colman Domingo and supporting actress for Nia Long. Mahershala Ali won best actor and Rosalind Eleazar won best actress; Ava DuVernay's \"14th\" won best documentary. Winners will be honored at a Jan. 31, 2027, luncheon.",
+      "source": "theGrio, Dec 10",
+      "url": "https://thegrio.com/2026/12/10/michael-aafca-awards-2026-best-picture-winners/",
+      "short": "\"Michael\" takes AAFCA best picture"
+    },
+    {
+      "id": "azealia-banks-sony-hall-show",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/AzealiaBanksBrixt140924_%2813_of_77%29_%2853997990665%29_%28cropped%29.jpg/330px-AzealiaBanksBrixt140924_%2813_of_77%29_%2853997990665%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Azealia Banks performing in London",
+      "credit": "Raph_PH / Wikimedia Commons · CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:AzealiaBanksBrixt140924_(13_of_77)_(53997990665)_(cropped).jpg",
+      "section": "The Tea",
+      "size": "brief",
+      "label": "Reported · amNY",
+      "headline": "NYC officials urge Sony Hall to cancel Azealia Banks' show over her posts about chef Jacky Liang",
+      "dek": "City Council Member Carl Wilson led a letter from city officials asking Sony Hall's operator and its sponsor to cancel Azealia Banks' Dec. 14 holiday show, after she made unsupported claims on X about Jacky Liang, the Brooklyn chef who died after a subway attack, amNY reports. amNY says Banks has postponed the show but did not take back her remarks, and Sony Hall removed the listing.",
+      "source": "amNY, Dec 11",
+      "url": "https://www.amny.com/politics/lawmakers-cancel-azealia-banks-concert-liang/"
+    },
+    {
+      "id": "sba-8a-white-owned-firm-approved",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Kelly_Loeffler%2C_official_portrait_%282025%29.jpg/330px-Kelly_Loeffler%2C_official_portrait_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "SBA Administrator Kelly Loeffler, official portrait",
+      "credit": "U.S. Small Business Administration / Wikimedia Commons · Public domain",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Kelly_Loeffler,_official_portrait_(2025).jpg",
+      "section": "The Bag",
+      "size": "card",
+      "label": "Reported · Black Enterprise",
+      "headline": "SBA admits a white-owned firm to its 8(a) minority contracting program",
+      "dek": "The Small Business Administration approved LZK Manufacturing, a small white-owned machine shop in rural Pennsylvania, for its 8(a) Business Development Program, Black Enterprise reports; SBA Administrator Kelly Loeffler announced it Dec. 9 after the New York Post first reported it. A federal rule that took effect Sept. 10 ended the presumption that members of certain racial groups are socially disadvantaged, so applicants now must document specific discrimination and the economic harm it caused. The SBA has not disclosed the evidence behind the approval, according to the Post. The program supports more than $30 billion in federal contracts a year, the SBA says.",
+      "source": "Black Enterprise, Dec 11, with the New York Post",
+      "url": "https://www.blackenterprise.com/white-business-qualifies-sba-minority-contracting-program-trump/",
+      "short": "White-owned firm gets SBA 8(a) status"
+    },
+    {
+      "id": "farm-bill-snap-relief-house-passes",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Hakeem_Jeffries_official_portrait.jpg/330px-Hakeem_Jeffries_official_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Rep. Hakeem Jeffries, official portrait",
+      "credit": "United States Congress / Wikimedia Commons · Public domain",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Hakeem_Jeffries_official_portrait.jpg",
+      "section": "The Bag",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "House passes a Farm Bill that delays SNAP cuts; Jeffries says 30 million keep benefits",
+      "dek": "The House passed the Farm, Food, and National Security Act of 2026 by 376-43, theGrio reports. It delays parts of the SNAP changes in the 2025 One Big Beautiful Bill Act, including a requirement that some states start sharing benefit costs in October 2027, and drops expanded work requirements for people 55 to 64. Incoming Speaker Hakeem Jeffries said it protects SNAP benefits for almost 30 million Americans. MomsRising's Monifa Bandele told theGrio one in four Black households struggles with food insecurity. The Senate is expected to take it up by year's end.",
+      "source": "theGrio, Dec 11",
+      "url": "https://thegrio.com/2026/12/11/congress-trump-snap-cuts-black-families-farm-bill/",
+      "short": "House votes to delay SNAP cuts"
+    },
+    {
+      "id": "nkiru-bookstore-relaunch",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Talib_Kweli_-_Ilosaarirock_2012.jpg/330px-Talib_Kweli_-_Ilosaarirock_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Talib Kweli performing in 2012",
+      "credit": "Tuomas Vitikainen / Wikimedia Commons · CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Talib_Kweli_-_Ilosaarirock_2012.jpg",
+      "section": "The Bag",
+      "size": "brief",
+      "label": "Reported · Black Enterprise",
+      "headline": "Talib Kweli's daughter relaunches Brooklyn's Black-owned Nkiru Bookstore online",
+      "dek": "Diani Eshe Greene, 27, Talib Kweli's daughter, is relaunching Nkiru Bookstore as an online store, Black Enterprise reports. Leothy Miller Owens founded the shop in 1976; Kweli and Mos Def (Yasiin Bey) bought it in 1998, and the Fort Greene storefront closed in 2002.",
+      "source": "Black Enterprise, Dec 10",
+      "url": "https://www.blackenterprise.com/talib-kweli-daughter-brooklyn-nkiru-bookstore/"
+    },
+    {
+      "id": "huston-tillotson-senior-tuition-pledge",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Huston_tillotson_university_2015.jpg/330px-Huston_tillotson_university_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Huston-Tillotson University campus in Austin, Texas",
+      "credit": "Larry D. Moore / Wikimedia Commons · CC BY 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Huston_tillotson_university_2015.jpg",
+      "section": "The Scholars",
+      "size": "card",
+      "label": "Confirmed · Huston-Tillotson University",
+      "headline": "Huston-Tillotson will cover up to 100% of seniors' tuition starting fall 2027",
+      "dek": "Huston-Tillotson University in Austin will pay up to the full senior-year tuition for eligible students through the Moody Final Mile Scholarship starting in fall 2027, The Journal of Blacks in Higher Education reports, citing KXAN. The money comes from the Moody Foundation's $150 million gift in 2025, which JBHE calls the largest single donation ever to an HBCU. Students who have attended three or more years can get full coverage; those with two years or less can get 25% to 75%. The board also voted to clear outstanding balances for eligible current juniors and seniors.",
+      "source": "Journal of Blacks in Higher Education, Dec 11, citing KXAN",
+      "url": "https://jbhe.com/2026/12/huston-tillotson-university-pledges-to-cover-up-to-100-percent-of-senior-students-tuition/",
+      "short": "HBCU will pay seniors' full tuition"
+    },
+    {
+      "id": "uapb-layoffs-next-roar",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Caldwell_Hall.jpg/330px-Caldwell_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Caldwell Hall in Pine Bluff, Arkansas",
+      "credit": "Valis55 / Wikimedia Commons · CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Caldwell_Hall.jpg",
+      "section": "The Scholars",
+      "size": "brief",
+      "label": "Reported · JBHE",
+      "headline": "UAPB lays off 28 staff; 13 more take early retirement",
+      "dek": "The University of Arkansas at Pine Bluff laid off 28 administrative support employees, effective Dec. 31, and 13 more took an early retirement offer under its \"The Next Roar\" plan, JBHE reports; The Pine Bluff Commercial says the changes save nearly $1.2 million a year.",
+      "source": "Journal of Blacks in Higher Education, Dec 11, citing The Pine Bluff Commercial",
+      "url": "https://jbhe.com/2026/12/the-university-of-arkansas-at-pine-bluff-has-laid-off-more-than-two-dozen-staff-members/"
+    },
+    {
+      "id": "evanston-rsae-church-grants",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Evanston_Civic_Center_%28Marywood_Academy%29.jpg/330px-Evanston_Civic_Center_%28Marywood_Academy%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "The Evanston Civic Center",
+      "credit": "Zol87 / Wikimedia Commons · CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Evanston_Civic_Center_(Marywood_Academy).jpg",
+      "section": "Reparations Watch",
+      "size": "card",
+      "label": "Reported · WISE Voter, citing the Evanston RoundTable",
+      "headline": "Evanston's reparations fund gives $225,000 to nine Black churches",
+      "dek": "The Reparations Stakeholders Authority of Evanston gave $225,000 to nine Black churches in its first round of community-program grants in November, WISE Voter reports, citing the Evanston RoundTable. The money comes from the Evanston Reparations Community Fund, which is separate from the city budget. Board member Rev. Michael Nabors said another round will come next year.",
+      "source": "WISE Voter, Dec 11, citing the Evanston RoundTable",
+      "url": "https://wisevoter.com/world/us/il/evanston/2026/12/12/evanston-reparations-authority-churches-grants",
+      "short": "Evanston fund gives $225K to 9 churches"
+    },
+    {
+      "id": "howard-extends-kenny-blakeney",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Burr_Gymnasium_-_Howard_University_%2855257155509%29.jpg/330px-Burr_Gymnasium_-_Howard_University_%2855257155509%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Burr Gymnasium at Howard University",
+      "credit": "ajay_suresh / Wikimedia Commons · CC BY 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Burr_Gymnasium_-_Howard_University_(55257155509).jpg",
+      "section": "The Game",
+      "size": "brief",
+      "label": "Confirmed · Howard University",
+      "headline": "Howard gives basketball coach Kenny Blakeney a multiyear extension",
+      "dek": "Howard announced a multiyear extension for men's basketball coach Kenny Blakeney on Thursday, HBCU Gameday reports; terms were not disclosed. In his eighth season, Blakeney has won three of the past four MEAC tournaments and in March led Howard to its first NCAA tournament win, 86-83 over UMBC.",
+      "source": "HBCU Gameday, Dec 11",
+      "url": "https://hbcugameday.com/2026/12/11/howard-kenny-blakeney-contract-extension/"
+    },
+    {
+      "id": "jcsu-legacy-bowl-invites",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Johnson_C._Smith_University%2C_Charlotte%2C_N.C.jpg/330px-Johnson_C._Smith_University%2C_Charlotte%2C_N.C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "A 1930s postcard of Johnson C. Smith University in Charlotte",
+      "credit": "UNC Libraries Commons / Wikimedia Commons · Public domain",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Johnson_C._Smith_University,_Charlotte,_N.C.jpg",
+      "section": "The Game",
+      "size": "brief",
+      "label": "Reported · HBCU Gameday",
+      "headline": "Six players from JCSU's \"Brick x Brick\" series get HBCU Legacy Bowl invites",
+      "dek": "Five Johnson C. Smith players and former JCSU receiver Brevin Caldwell, now at Norfolk State, are invited to the 2027 HBCU Legacy Bowl, HBCU Gameday reports, including CIAA Offensive Player of the Year Fabian Duncan, who ran for 1,796 yards. The game moves to Atlanta's Center Parc Stadium on Feb. 27, 2027, on NFL Network.",
+      "source": "HBCU Gameday, Dec 11",
+      "url": "https://hbcugameday.com/2026/12/11/jcsu-brick-x-brick-hbcu-legacy-bowl/"
+    },
+    {
+      "id": "celebration-bowl-prairie-view-ready",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/TremaineJacksonCelebration2025_%28cropped%29.jpg/330px-TremaineJacksonCelebration2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Prairie View A&M coach Tremaine Jackson at the 2025 Celebration Bowl",
+      "credit": "MBShuler72 / Wikimedia Commons · CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:TremaineJacksonCelebration2025_(cropped).jpg",
+      "section": "The Game",
+      "size": "card",
+      "label": "Reported · HBCU Gameday",
+      "headline": "Celebration Bowl rematch: Prairie View's Tremaine Jackson says his team is \"here to fight\"",
+      "dek": "Prairie View A&M coach Tremaine Jackson says his SWAC champions are skipping the festivities before Saturday's Celebration Bowl rematch with South Carolina State in Atlanta, HBCU Gameday reports. Prairie View lost last year's game in overtime. This season the Panthers started 2-5, then won six straight and a second straight SWAC title. \"We're not getting involved in the black college hoopla,\" Jackson said.",
+      "source": "HBCU Gameday, Dec 11",
+      "url": "https://hbcugameday.com/2026/12/11/tremaine-jackson-celebration-bowl-south-carolina-state-rematch/",
+      "short": "Prairie View: \"here to fight\" in rematch"
+    },
+    {
+      "id": "scottie-barnes-raptors-beat-bucks",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Scottie_Barnes%2C_Wizards_vs_Raptors_on_October_12%2C_2021.jpg/330px-Scottie_Barnes%2C_Wizards_vs_Raptors_on_October_12%2C_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Scottie Barnes with the Toronto Raptors in 2021",
+      "credit": "All-Pro Reels from District of Columbia, USA / Wikimedia Commons · CC BY-SA 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Scottie_Barnes,_Wizards_vs_Raptors_on_October_12,_2021.jpg",
+      "section": "The Game",
+      "size": "card",
+      "label": "Reported · The Associated Press",
+      "headline": "Scottie Barnes follows his 54-point night with 27 and 11 as the Raptors top the Bucks",
+      "dek": "Scottie Barnes scored 27 points with a season-high 11 assists as Toronto beat Milwaukee 130-119 on Thursday, The Associated Press reports, three nights after his 54-point game against Charlotte tied the Raptors' single-game scoring record. The game ended his run of five straight 30-point games, which matched a franchise record. NBA.com has him averaging 29.1 points, fourth in the league.",
+      "source": "The Associated Press, via CBS Sports, Dec 10",
+      "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261210_TOR@MIL/",
+      "short": "Barnes: 54, then 27 and 11"
+    },
     {
       "id": "essence-fest-atlanta-2027",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Essence_Festival_of_Culture_in_New_Orleans%2C_Louisiana.jpg/330px-Essence_Festival_of_Culture_in_New_Orleans%2C_Louisiana.jpg",
@@ -213,7 +433,7 @@ window.TCR = {
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Essence_Festival_of_Culture_in_New_Orleans,_Louisiana.jpg",
       "pos": "center center",
       "section": "The Culture",
-      "size": "lead",
+      "size": "card",
       "label": "Confirmed · Essence and City of Atlanta",
       "headline": "Essence Fest is moving to Atlanta: July 1-4, 2027, in a multiyear deal",
       "dek": "Essence announced Thursday that its Festival of Culture will move to Atlanta under a multiyear partnership with the city, running July 1-4, 2027, and Mayor Andre Dickens made it official at a City Hall news conference, FOX 5 Atlanta reports. Essence's release says the festival will be presented by Coca-Cola and anchored by an \"ESSENCE Village,\" a walkable square mile, and that 35% of 2027 vendor and production spending will go to local small and minority-owned businesses. Venues, artists and tickets will be announced in the new year. Sen. Raphael Warnock called it \"the premier celebration of Black music and culture.\" The move ends 31 years in New Orleans: Essence says a contract dispute with the city kept it from returning, while Mayor Helena Moreno cited concerns over unpaid vendors, FOX 8 reports. Essence estimates the 2025 festival brought $321 million to New Orleans. New Orleans' own ONYX Festival is set for the same weekend.",
@@ -275,11 +495,11 @@ window.TCR = {
       "section": "The Scholars",
       "size": "card",
       "label": "Reported · HBCU Sports",
-      "headline": "College sports bill moves ahead without a guaranteed $1.08 billion for HBCUs",
-      "dek": "The House Rules Committee voted 7-6 to advance the Protect College Sports Act of 2026 under a closed rule, leaving out Rep. Josh Gottheimer's amendment that would have provided $180 million a year for an HBCU grant program from 2027 through 2032, HBCU Sports reports. The Senate-passed version authorizes that amount.",
-      "source": "HBCU Sports, Dec 10",
-      "url": "https://hbcusports.com/2026/12/10/college-sports-bill-advances-without-guaranteed-1-08-billion-in-hbcu-funding/",
-      "short": "College sports bill skips $1.08B HBCU guarantee"
+      "headline": "House stalls the college sports bill that didn't guarantee $1.08 billion for HBCUs",
+      "dek": "The House voted 205-220 against the procedural rule that would have sent the Protect College Sports Act of 2026 to a final vote, HBCU Sports reports, with 12 Republicans joining most Democrats. The bill authorizes $180 million a year from 2027 to 2032, $1.08 billion in all, for an HBCU sports media program, but HBCU Sports says it \"does not guarantee the money.\" The SWAC, MEAC, Texas Southern, TMCF and UNCF back the bill; the Congressional Black Caucus and the NAACP oppose it, citing athletes' rights and the lack of guaranteed HBCU money. The Rules Committee meets again Monday, Dec. 14. The Senate passed its version 77-22 on Sept. 28.",
+      "source": "HBCU Sports, Dec 11 (update; first reported Dec 10)",
+      "url": "https://hbcusports.com/2026/12/11/house-stalls-college-sports-bill-that-failed-to-guarantee-hbcu-funding/",
+      "short": "House stalls the college sports bill"
     },
     {
       "id": "film-registry-hurston-coming-to-america",
@@ -990,7 +1210,8 @@ window.TCR = {
       "headline": "SC State's Rashard Alston is the national FCS Assistant Coach of the Year.",
       "dek": "The AFCA honored the Bulldogs' run-game coordinator after they ran for 2,438 yards and 33 touchdowns. \"Good coaches don't get awards. Good teams get awards,\" he said.",
       "source": "HBCU Gameday, Dec 7",
-      "url": "https://hbcugameday.com/2026/12/07/hbcu-football-assistant-earns-national-fcs-coaching-honor/"
+      "url": "https://hbcugameday.com/2026/12/07/hbcu-football-assistant-earns-national-fcs-coaching-honor/",
+      "removed": true
     },
     {
       "id": "ad-wizards-knicks",
@@ -1038,7 +1259,8 @@ window.TCR = {
       "headline": "Bethune-Cookman names DeSean Jackson its head football coach",
       "dek": "The school announced Jackson as the 17th head coach in program history. He leaves Delaware State after two seasons and a 14-10 record. Bethune-Cookman fired Raymond Woodie Jr. on Nov. 15, and Jackson's late father, Bill Jackson, attended the school. CBS Sports reports offensive coordinator Nyema Washington is expected to become Delaware State's interim coach. New: three-time Pro Bowl tackle Tra Thomas, Jackson's Eagles teammate in 2008, announced on X on Dec. 5 that he is joining the staff.",
       "source": "Bethune-Cookman Athletics, with HBCU Gameday, Dec 3 and Dec 6",
-      "url": "https://bcuathletics.com/news/2026/12/2/bethune-cookman-university-names-desean-jackson-head-football-coach.aspx"
+      "url": "https://bcuathletics.com/news/2026/12/2/bethune-cookman-university-names-desean-jackson-head-football-coach.aspx",
+      "removed": true
     },
     {
       "id": "swac-title",
@@ -1502,7 +1724,8 @@ window.TCR = {
       "headline": "Shanita Brackett is the first woman to lead the Smithsonian's Black history museum",
       "dek": "The Smithsonian named Brackett permanent director of the National Museum of African American History and Culture, starting Dec. 14. She joined the museum in 2016 and has been acting director since March 2025. She told ESSENCE she knows \"how much responsibility I hold in this role.\"",
       "source": "theGrio, Dec 3",
-      "url": "https://thegrio.com/2026/12/03/shanita-brackett-smithsoniann-national-museum-african-american-history-culture/"
+      "url": "https://thegrio.com/2026/12/03/shanita-brackett-smithsoniann-national-museum-african-american-history-culture/",
+      "removed": true
     },
     {
       "id": "billie-holiday-pardon",
@@ -1518,7 +1741,8 @@ window.TCR = {
       "headline": "Billie Holiday receives a posthumous pardon for her 1947 drug conviction",
       "dek": "She was sentenced to a year and a day in 1947 on a federal drug possession charge. theGrio reports she was among 63 pardons and commutations President Trump signed this week; boxer Joe Louis was also pardoned, for \"all tax offenses against the United States.\"",
       "source": "theGrio, Dec 4",
-      "url": "https://thegrio.com/2026/12/04/billie-holiday-posthumous-pardon-joe-louis/"
+      "url": "https://thegrio.com/2026/12/04/billie-holiday-posthumous-pardon-joe-louis/",
+      "removed": true
     },
     {
       "id": "memphis-museum",
@@ -1548,7 +1772,8 @@ window.TCR = {
       "headline": "Alsobrooks and Blunt Rochester become the first Black women in Senate Democratic leadership",
       "dek": "Chuck Schumer named Sen. Angela Alsobrooks of Maryland deputy conference secretary and Sen. Lisa Blunt Rochester of Delaware House liaison and deputy whip for the next Congress. theGrio reports they are the first Black women in Senate Democratic leadership.",
       "source": "theGrio, Dec 4",
-      "url": "https://thegrio.com/2026/12/04/angela-alsobrooks-lisa-blunt-rochester-senate-leadership-history/"
+      "url": "https://thegrio.com/2026/12/04/angela-alsobrooks-lisa-blunt-rochester-senate-leadership-history/",
+      "removed": true
     },
     {
       "id": "ailey-vandross",
@@ -1672,7 +1897,8 @@ window.TCR = {
       "headline": "Angie Martinez drops the full Tupac tape and answers the backlash",
       "dek": "A surprise bonus episode of \"The Tupac Tapes,\" about two hours long, plays the May 1996 interview in full on Netflix, with some personal information anonymized \"for legal reasons.\" The Source reports many fans criticized the series for using only part of it, and online speculation tied her to Jay-Z and Diddy, pointing to her 2014 Roc Nation management deal. No one has shown proof. On the claim that Diddy paid her for the tapes, she told Big Boy, \"That's absolutely not true.\" To claims it was about money: \"Money does not steer my ship.\"",
       "source": "XXL and Complex, Dec 3, with The Source and HipHopWired",
-      "url": "https://www.xxlmag.com/tupac-shakur-angie-martinez-full-interview/"
+      "url": "https://www.xxlmag.com/tupac-shakur-angie-martinez-full-interview/",
+      "removed": true
     },
     {
       "id": "drake-fortnite",
@@ -1834,7 +2060,8 @@ window.TCR = {
       "headline": "A $6 billion lawsuit says Maryland has shortchanged UMES since 1890",
       "dek": "ForUMES, a coalition of students, alumni and faculty, filed in federal court Oct. 26. The suit says the University of Maryland Eastern Shore got about 7 percent of the state's land-grant money while Black residents averaged 21 percent of the population. There is no ruling yet.",
       "source": "Black Enterprise, citing The Daily Record, Dec 1",
-      "url": "https://www.blackenterprise.com/hbcu-6-billion-136-years-underfunding/"
+      "url": "https://www.blackenterprise.com/hbcu-6-billion-136-years-underfunding/",
+      "removed": true
     },
     {
       "id": "stpaul-commission",
@@ -1863,7 +2090,8 @@ window.TCR = {
       "headline": "A Texas senator is trying again for a state Freedman's Bureau",
       "dek": "Texas Metro News reports Sen. Borris Miles of Houston filed Senate Bill 376 for the session that opens in January. It would set up a bureau to keep an ancestry database, issue freedmen identification cards and give legal help with reparations claims. It creates no fund and no payments. His last version died in committee.",
       "source": "Texas Metro News, Nov 29",
-      "url": "https://texasmetronews.com/sen-borris-miles-refiles-texas-freedmans-bureau-bill-ahead-of-2027-session/"
+      "url": "https://texasmetronews.com/sen-borris-miles-refiles-texas-freedmans-bureau-bill-ahead-of-2027-session/",
+      "removed": true
     },
     {
       "id": "sf-reparations",
@@ -1938,7 +2166,8 @@ window.TCR = {
       "headline": "The 1890 Project is suing to recover billions owed to Black land-grant colleges",
       "dek": "Its federal lawsuit against Missouri, filed Oct. 7 for seven current and former Lincoln University students, seeks $548.7 million plus interest. Federal officials have estimated about $12.6 billion in funding gaps across 16 states from 1987 to 2020. There is no ruling yet.",
       "source": "The Quintessential Gentleman, citing Word In Black, Dec 1",
-      "url": "https://www.theqgentleman.com/post/2026-12-1890-project-meet-the-five-men-suing-states-to-recover-billions-owed-to-hbcus/"
+      "url": "https://www.theqgentleman.com/post/2026-12-1890-project-meet-the-five-men-suing-states-to-recover-billions-owed-to-hbcus/",
+      "removed": true
     },
     {
       "id": "uncle-nearest-charged",
@@ -2091,7 +2320,8 @@ window.TCR = {
       "headline": "A free Black Holiday Market comes to San Francisco's Ferry Building Dec. 12.",
       "dek": "Foodwise brings 20 Bay Area Black makers, including Bruthas Honey and Cocoacentric, 9 a.m. to 2 p.m., with photos with Black Santa 11 a.m. to 1 p.m.",
       "source": "The Bay Area Brief, Dec 6",
-      "url": "https://thebayareabrief.com/articles/black-holiday-market-ferry-plaza-foodwise-dec-12-2026"
+      "url": "https://thebayareabrief.com/articles/black-holiday-market-ferry-plaza-foodwise-dec-12-2026",
+      "removed": true
     },
     {
       "id": "goodr-market",
@@ -2106,7 +2336,8 @@ window.TCR = {
       "headline": "Goodr will close its Sweet Auburn community market after the funding ran out",
       "dek": "Goodr Community Market and Little Loaf Deli close Dec. 31. The market opened in July 2025 with a $330,000 Invest Atlanta grant and logged more than 46,000 visits in its first year; when the grant ended in June, founder Jasmine Crowe-Houston covered costs from her own savings for nearly six months. \"We simply ran out of time to secure the funding needed to sustain and grow what we'd built.\"",
       "source": "Black Enterprise, Dec 5",
-      "url": "https://www.blackenterprise.com/goodr-to-close-atlanta-community-market-amid-funding-shortfall/"
+      "url": "https://www.blackenterprise.com/goodr-to-close-atlanta-community-market-amid-funding-shortfall/",
+      "removed": true
     },
     {
       "id": "barkley-mortgage",
@@ -2121,7 +2352,8 @@ window.TCR = {
       "headline": "Charles Barkley: the TNT layoff scare showed him how working families live.",
       "dek": "Hearing coworkers worry about their mortgages and about moving their kids from private to public school, he said, \"I was hearing about people's mortgages, and I was saying to myself, 'What's a mortgage?'\"",
       "source": "Black Enterprise, Dec 4",
-      "url": "https://www.blackenterprise.com/charles-barkleys-tnt-layoff-working-class-americans/"
+      "url": "https://www.blackenterprise.com/charles-barkleys-tnt-layoff-working-class-americans/",
+      "removed": true
     },
     {
       "id": "jobs-november",
@@ -2136,7 +2368,8 @@ window.TCR = {
       "headline": "November jobs report: Black unemployment dips to 6.4%",
       "dek": "The Bureau of Labor Statistics put the Black unemployment rate at 6.4% in November, down from 6.6% in October, against 4.0% overall; payrolls were \"essentially unchanged.\" Black women 20 and older improved from 6.5% to 6.1%, while Black men 20 and older rose from 5.3% to 5.5%.",
       "source": "U.S. Bureau of Labor Statistics, Dec 4",
-      "url": "https://www.bls.gov/news.release/empsit.t02.htm"
+      "url": "https://www.bls.gov/news.release/empsit.t02.htm",
+      "removed": true
     },
     {
       "id": "byron-allen-lacc",
@@ -2337,7 +2570,8 @@ window.TCR = {
       "headline": "NC Central names two new commencement speakers after dropping Philip Anthony Mitchell",
       "dek": "Attorney Nana Asante-Smith of Parker Poe speaks at the 9 a.m. graduate ceremony on Dec. 11, and Nikki Davis-Green, national president of the NCCU Alumni Association, speaks at the 2 p.m. undergraduate ceremony.",
       "source": "ABC11, Dec 6",
-      "url": "https://abc11.com/story/nc-central-names-fall-2026-commencement-speakers-reversing-decision-alumnus-pastor-anthony-mitchell/20123032/"
+      "url": "https://abc11.com/story/nc-central-names-fall-2026-commencement-speakers-reversing-decision-alumnus-pastor-anthony-mitchell/20123032/",
+      "removed": true
     },
     {
       "id": "howard-fencing",
