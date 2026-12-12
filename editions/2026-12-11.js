@@ -174,6 +174,54 @@ window.TCR = {
       "url": "https://www.justwatch.com/us/movie/emergency-2022"
     }
   ],
+  "episode": {
+    "story": "black-wall-street-national-monument-bill",
+    "note": "The Daily Plate, Ep 10: the Black Wall Street monument bill, Gotye sues Doechii, Timberlake on Janet and more. Every source is named in the stories below.",
+    "videos": [
+      {
+        "id": "8rXSOxhojxk",
+        "title": "The Daily Plate, Ep 10: Black Wall Street Bill, Gotye Sues Doechii, Timberlake on Janet",
+        "length": "4:26",
+        "label": "Full episode · The Daily Plate"
+      },
+      {
+        "id": "MRzm_oVsFmY",
+        "title": "Black Wall Street Is One Signature From Becoming a National Monument",
+        "short": true,
+        "length": "0:44"
+      },
+      {
+        "id": "h2O7GfX4gZk",
+        "title": "Gotye Sues Doechii for $10 Million Over “Anxiety”",
+        "short": true,
+        "length": "0:33"
+      },
+      {
+        "id": "fuFrOck2YIE",
+        "title": "Justin Timberlake Says the 2004 Janet Super Bowl Moment Was Planned",
+        "short": true,
+        "length": "0:34"
+      },
+      {
+        "id": "DRGuc7ZOgjs",
+        "title": "This HBCU Will Pay Up to 100% of Senior-Year Tuition",
+        "short": true,
+        "length": "0:38"
+      },
+      {
+        "id": "6Cgwn2DecrU",
+        "title": "Celebration Bowl Rematch: Prairie View vs. South Carolina State",
+        "short": true,
+        "length": "0:32"
+      },
+      {
+        "id": "R_VRb33lwXs",
+        "title": "J. Cole Finally Drops “Javari” for “4 Your Eyez Only” at 10",
+        "short": true,
+        "length": "0:28"
+      }
+    ]
+  },
   "stories": [
     {
       "id": "black-wall-street-national-monument-bill",
