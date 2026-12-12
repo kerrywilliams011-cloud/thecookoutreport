@@ -71,7 +71,7 @@ window.TCR = {
   "sponsors": {},
   "paidLinks": false,
   "edition": "Friday, December 11, 2026",
-  "updated": "Dec 12, 2026 · 2:30 AM PT",
+  "updated": "Dec 12, 2026 · 2:45 AM PT",
   "status": "Every story names its source",
   "slides": [
     "garfield-protest-rainier-beach-brandon-roy",
@@ -234,10 +234,10 @@ window.TCR = {
       "pos": "50% 20%",
       "section": "The Game",
       "size": "lead",
-      "label": "Breaking · Developing",
-      "headline": "Garfield won't play Rainier Beach Saturday, protesting treatment of Brandon Roy, supporters say",
-      "dek": "Garfield High School's boys basketball team is protesting and will not play Seattle rival Rainier Beach on Saturday or O'Dea next Tuesday, Bill Elleby, who goes by The Guru, said in a Facebook Live on Friday afternoon. People close to the program told The Cookout Report the protest is over what they call unfair treatment of Garfield head coach and former NBA All-Star Brandon Roy by Seattle Public Schools. Those are allegations: the district, Garfield and the WIAA have not commented publicly, and The Cookout Report has not independently confirmed the reasons. Roy was fired in September 2025 over recruiting allegations he denied, then rehired in June after the WIAA found no rules violations, KOMO News reported. Rainier Beach, where former NBA guard Jamal Crawford is an assistant coach, has faced its own questions over a star transfer's eligibility, The Journal 425 has reported. This story is developing.",
-      "source": "Bill Elleby on Facebook Live, Dec 11; background: KOMO News, The Journal 425",
+      "label": "Cookout Report Exclusive · Developing",
+      "headline": "Garfield won't play Rainier Beach Saturday, protesting treatment of Brandon Roy and a transfer student",
+      "dek": "Garfield High School's boys basketball team will not play Seattle rival Rainier Beach on Saturday or O'Dea next Tuesday, Bill Elleby, who goes by The Guru, said in a Facebook Live just after 4 p.m. Friday. In a live about an hour earlier, Elleby reported the team would sit out in protest unless Seattle Public Schools met its demands by 4 p.m.: letting a transfer student from Renton back into school, and ending what he called the maltreatment of head coach and former NBA All-Star Brandon Roy and Garfield's assistant coaches. People close to the program told The Cookout Report the same. These are allegations: the district, Garfield and the WIAA have not commented publicly, and The Cookout Report has not independently confirmed them. Roy was fired in September 2025 over recruiting allegations he denied, then rehired in June after the WIAA found no rules violations, KOMO News reported. Rainier Beach, where former NBA guard Jamal Crawford is an assistant coach, has faced its own questions over a star transfer's eligibility, The Journal 425 has reported. This story is developing.",
+      "source": "Bill Elleby on Facebook Live, Dec 11 (2:56 and 4:03 PM); background: KOMO News, The Journal 425",
       "url": "https://www.facebook.com/bill.elleby/videos/1828010018502468/",
       "short": "Garfield protests, won't play Rainier Beach"
     },
