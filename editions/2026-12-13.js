@@ -71,7 +71,7 @@ window.TCR = {
   "sponsors": {},
   "paidLinks": false,
   "edition": "Weekend Edition, December 12-13, 2026",
-  "updated": "Dec 14, 2026 · 2:30 AM PT",
+  "updated": "Dec 14, 2026 · 2:20 AM PT",
   "status": "Every story names its source",
   "slides": [
     "prairie-view-wins-2026-celebration-bowl",
@@ -175,62 +175,56 @@ window.TCR = {
     }
   ],
   "episode": {
-    "story": "garfield-protest-rainier-beach-brandon-roy",
-    "note": "Cookout Report Exclusive: Garfield won't play No. 3 Rainier Beach. The full special and the Short, then The Daily Plate, Ep 10. Every source is named in the stories below.",
+    "story": "prairie-view-wins-2026-celebration-bowl",
+    "note": "The Daily Plate, Ep 11, the weekend edition: Prairie View wins the Celebration Bowl, Garfield sits out, J. Cole in Johannesburg and more. Then the six Shorts and Saturday's Garfield special. Every source is named in the stories below.",
     "videos": [
+      {
+        "id": "0QCK2SpCtOg",
+        "title": "The Daily Plate, Ep 11: Prairie View Wins It All, Garfield Sits Out, J. Cole in Johannesburg",
+        "length": "3:53",
+        "label": "Full episode · The Daily Plate"
+      },
+      {
+        "id": "zOb29RqImu0",
+        "title": "Prairie View Gets Its Revenge and Wins the Celebration Bowl, 51-34",
+        "short": true,
+        "length": "0:40"
+      },
+      {
+        "id": "3eDpl2Kf4G0",
+        "title": "Garfield Sits Out Against No. 3 Rainier Beach, and the District Calls a Forfeit",
+        "short": true,
+        "length": "0:44"
+      },
+      {
+        "id": "FRCK9hnEmho",
+        "title": "J. Cole Sells Out a 75,000-Seat Stadium in Johannesburg",
+        "short": true,
+        "length": "0:30"
+      },
+      {
+        "id": "Xuv7nhYbhLM",
+        "title": "Usher and Chris Brown Crown Each Other “King of R&B”",
+        "short": true,
+        "length": "0:31"
+      },
+      {
+        "id": "eawnPzeZ1z0",
+        "title": "Shedeur Sanders Goes 30 for 33 as the Browns Beat the Falcons",
+        "short": true,
+        "length": "0:32"
+      },
+      {
+        "id": "pSrH5vbeBlI",
+        "title": "Louisiana's Former Majority-Black District Goes Republican",
+        "short": true,
+        "length": "0:35"
+      },
       {
         "id": "ys0Wj7UXsdI",
         "title": "Brandon Roy's Garfield Won't Play Jamal Crawford's No. 3 Rainier Beach | Cookout Report Exclusive",
         "length": "3:52",
         "label": "Special · Cookout Report Exclusive"
-      },
-      {
-        "id": "0f7Ljfb2odM",
-        "title": "Brandon Roy vs. Jamal Crawford Is OFF: Garfield Won't Play No. 3 Rainier Beach",
-        "short": true,
-        "length": "0:53"
-      },
-      {
-        "id": "8rXSOxhojxk",
-        "title": "The Daily Plate, Ep 10: Black Wall Street Bill, Gotye Sues Doechii, Timberlake on Janet",
-        "length": "4:26",
-        "label": "Full episode · The Daily Plate"
-      },
-      {
-        "id": "MRzm_oVsFmY",
-        "title": "Black Wall Street Is One Signature From Becoming a National Monument",
-        "short": true,
-        "length": "0:44"
-      },
-      {
-        "id": "h2O7GfX4gZk",
-        "title": "Gotye Sues Doechii for $10 Million Over “Anxiety”",
-        "short": true,
-        "length": "0:33"
-      },
-      {
-        "id": "fuFrOck2YIE",
-        "title": "Justin Timberlake Says the 2004 Janet Super Bowl Moment Was Planned",
-        "short": true,
-        "length": "0:34"
-      },
-      {
-        "id": "DRGuc7ZOgjs",
-        "title": "This HBCU Will Pay Up to 100% of Senior-Year Tuition",
-        "short": true,
-        "length": "0:38"
-      },
-      {
-        "id": "6Cgwn2DecrU",
-        "title": "Celebration Bowl Rematch: Prairie View vs. South Carolina State",
-        "short": true,
-        "length": "0:32"
-      },
-      {
-        "id": "R_VRb33lwXs",
-        "title": "J. Cole Finally Drops “Javari” for “4 Your Eyez Only” at 10",
-        "short": true,
-        "length": "0:28"
       }
     ]
   },
