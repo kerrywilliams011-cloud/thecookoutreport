@@ -70,34 +70,32 @@ window.TCR = {
   },
   "sponsors": {},
   "paidLinks": false,
-  "edition": "Friday, December 11, 2026",
-  "updated": "Dec 12, 2026 · 3:40 AM PT",
+  "edition": "Weekend Edition, December 12-13, 2026",
+  "updated": "Dec 14, 2026 · 2:30 AM PT",
   "status": "Every story names its source",
   "slides": [
+    "prairie-view-wins-2026-celebration-bowl",
     "garfield-protest-rainier-beach-brandon-roy",
-    "black-wall-street-national-monument-bill",
-    "gotye-sues-doechii-anxiety",
-    "timberlake-docuseries-janet-super-bowl",
-    "huston-tillotson-senior-tuition-pledge",
-    "celebration-bowl-prairie-view-ready",
-    "scottie-barnes-raptors-beat-bucks",
-    "usher-on-me-single",
-    "college-sports-bill-hbcu-funding"
+    "j-cole-johannesburg-finale",
+    "usher-chris-brown-tour-finale",
+    "jeremiah-smith-wins-2026-heisman",
+    "shedeur-sanders-browns-beat-falcons",
+    "louisiana-6th-runoff-miguez-banks",
+    "virginia-state-band-national-title"
   ],
   "ticker": [
-    "garfield-protest-rainier-beach-brandon-roy",
-    "celebration-bowl-prairie-view-ready",
-    "j-cole-4-your-eyez-only-10th-anniversary",
-    "farm-bill-snap-relief-house-passes",
-    "michael-wins-aafca-best-picture",
-    "howard-extends-kenny-blakeney"
+    "naomi-whitehead-worlds-oldest-person",
+    "celtics-beat-spurs-nba-cup-final",
+    "mississippi-legislative-maps",
+    "dwyane-wade-zaire-charges",
+    "black-wall-street-national-monument-bill"
   ],
   "top5": [
+    "prairie-view-wins-2026-celebration-bowl",
     "garfield-protest-rainier-beach-brandon-roy",
-    "black-wall-street-national-monument-bill",
-    "gotye-sues-doechii-anxiety",
-    "huston-tillotson-senior-tuition-pledge",
-    "timberlake-docuseries-janet-super-bowl"
+    "j-cole-johannesburg-finale",
+    "usher-chris-brown-tour-finale",
+    "jeremiah-smith-wins-2026-heisman"
   ],
   "movieNight": {
     "sub": "Independent films by Black American filmmakers, all made in the last five years, and where to watch each one.",
@@ -238,6 +236,21 @@ window.TCR = {
   },
   "stories": [
     {
+      "id": "prairie-view-wins-2026-celebration-bowl",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mercedes-Benz_Stadium%2C_December_2024.jpg/330px-Mercedes-Benz_Stadium%2C_December_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Mercedes-Benz Stadium in Atlanta",
+      "credit": "BullDawg2021 / Wikimedia Commons · CC BY 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Stadium,_December_2024.jpg",
+      "section": "The Scholars",
+      "size": "lead",
+      "label": "Reported · The Atlanta Journal-Constitution",
+      "headline": "Prairie View A&M beats South Carolina State 51-34 to win the Celebration Bowl",
+      "dek": "Prairie View A&M beat defending champion South Carolina State 51-34 in the Celebration Bowl on Saturday at Mercedes-Benz Stadium in Atlanta, avenging last year's four-overtime loss, The Atlanta Journal-Constitution reports. The AJC says quarterback Tevin Carter, the offensive MVP, went 15 of 25 for 309 yards and two touchdown passes and ran for two more scores, and cornerback Eric Zachery, the defensive MVP, had a team-high eight tackles. \"We sat here a year ago,\" coach Tremaine Jackson told the AJC. ESPN's game report also lists the 51-34 final.",
+      "source": "The Atlanta Journal-Constitution, Dec 12, with ESPN",
+      "url": "https://www.ajc.com/sports/2026/12/celebration-bowl-prairie-view/",
+      "short": "Prairie View wins the Celebration Bowl, 51-34"
+    },
+    {
       "id": "garfield-protest-rainier-beach-brandon-roy",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Brandon_Roy_pregame_%28cropped%29.jpg/960px-Brandon_Roy_pregame_%28cropped%29.jpg",
       "alt": "Brandon Roy in a Portland Trail Blazers warm-up jacket before a game in 2009",
@@ -245,13 +258,159 @@ window.TCR = {
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Brandon_Roy_pregame_(cropped).jpg",
       "pos": "50% 20%",
       "section": "The Game",
-      "size": "lead",
-      "label": "Cookout Report Exclusive · Developing",
-      "headline": "Garfield won't play Rainier Beach Saturday, protesting treatment of Brandon Roy and a transfer student",
-      "dek": "Garfield High School's boys basketball team will not play Seattle rival Rainier Beach on Saturday or O'Dea next Tuesday, Bill Elleby, who goes by The Guru, said in a Facebook Live just after 4 p.m. Friday. In a live about an hour earlier, Elleby reported the team would sit out in protest unless Seattle Public Schools met its demands by 4 p.m.: letting a transfer student from Renton back into school, and ending what he called the maltreatment of head coach and former NBA All-Star Brandon Roy and Garfield's assistant coaches. People close to the program told The Cookout Report the same. These are allegations: the district, Garfield and the WIAA have not commented publicly, and The Cookout Report has not independently confirmed them. Roy was fired in September 2025 over recruiting allegations he denied, then rehired in June after the WIAA found no rules violations, KOMO News reported. Rainier Beach, where former NBA guard Jamal Crawford is an assistant coach, has faced its own questions over a star transfer's eligibility, The Journal 425 has reported. This story is developing.",
-      "source": "Bill Elleby on Facebook Live, Dec 11 (2:56 and 4:03 PM); background: KOMO News, The Journal 425",
-      "url": "https://www.facebook.com/bill.elleby/videos/1828010018502468/",
-      "short": "Garfield protests, won't play Rainier Beach"
+      "size": "card",
+      "label": "Cookout Report Exclusive · Update",
+      "headline": "Garfield sits out the Rainier Beach game; Seattle Public Schools records a forfeit",
+      "dek": "Garfield did not play its Saturday, Dec. 12 game at Rainier Beach, and Seattle Public Schools recorded it as a Garfield forfeit, Beach Boyz Buzz (Glenn Nelson) reports; The Seattle Times also reported the forfeit. Beach Boyz Buzz says the boycott was over a transfer student's enrollment status, that about 1,200 tickets had been sold in advance, and that refunds will likely come through HomeTown Ticketing. SPS executive director of high schools and athletics Chris Carter told Beach Boyz Buzz, \"We want the kids to play, so it's disappointing,\" and declined to comment on Garfield's reasoning or possible consequences; the district plans a statement early this week. Beach Boyz Buzz adds that Garfield (4-1) may also forfeit Tuesday's home game against O'Dea, citing a source and social media chatter. Bill Elleby first reported the protest on Facebook Live Friday, saying Garfield also wanted an end to what he called the maltreatment of coach Brandon Roy and his assistants; those claims are allegations. Rainier Beach, where Jamal Crawford is an assistant coach, is ranked No. 3 in the nation by MaxPreps.",
+      "source": "Beach Boyz Buzz (Glenn Nelson), Dec 13; first reported by Bill Elleby on Facebook Live, Dec 11",
+      "url": "https://www.beachboyzbuzz.com/p/garfield-forfeits-rbhs-home-opener",
+      "short": "Garfield sits out; SPS records a forfeit"
+    },
+    {
+      "id": "j-cole-johannesburg-finale",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_%28xu6HKf40MX0_-_2m38s%29_%28cropped%29_%28cropped%29.jpg/330px-HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_%28xu6HKf40MX0_-_2m38s%29_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "J. Cole performing in Atlanta in 2023",
+      "credit": "HOTSPOTATL / Wikimedia Commons · CC BY 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:HOTSPOTATL_-_21_Savage_%26_J.Cole_Light_Birthday_Bash_ATL_2023_On_FIRE_(xu6HKf40MX0_-_2m38s)_(cropped)_(cropped).jpg",
+      "section": "The Stream",
+      "size": "card",
+      "label": "Reported · HotNewHipHop",
+      "headline": "J. Cole closes The Fall-Off World Tour with a sold-out stadium show in Johannesburg",
+      "dek": "J. Cole wrapped The Fall-Off World Tour on Saturday at FNB Stadium in Johannesburg, his first headlining stadium show, HotNewHipHop reports. The outlet says more than 75,000 fans packed the sold-out venue for a set of 30-plus songs that opened with \"'39 Intro,\" performed from the crowd, and closed with \"Quik Stop.\" Complex reports the 75,000 figure came from promoter BIG Concerts and that Dreamville's Bas, EARTHGANG and J.I.D opened. It was Cole's first South Africa show in 10 years.",
+      "source": "HotNewHipHop, Dec 13, with Complex",
+      "url": "https://www.hotnewhiphop.com/1018216-j-cole-sells-out-first-stadium-show-the-fall-off-tour",
+      "short": "J. Cole sells out his Johannesburg finale"
+    },
+    {
+      "id": "usher-chris-brown-tour-finale",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Usher_Milan_2026.jpg/330px-Usher_Milan_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Usher in Milan in 2026",
+      "credit": "US Embassy Italy / Wikimedia Commons · Public domain",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Usher_Milan_2026.jpg",
+      "section": "The Stream",
+      "size": "card",
+      "label": "Reported · Complex",
+      "headline": "Usher and Chris Brown crown each other \"King of R&B\" at the Tampa tour finale",
+      "dek": "Usher and Chris Brown closed The R&B Tour on Saturday at Raymond James Stadium in Tampa by placing crowns on each other's heads, Complex reports. \"Yo, it's two kings, one stage,\" Usher said, according to Complex, and Brown answered, \"The King of R&B, Usher Raymond!\" Complex says the tour played 53 shows despite six canceled dates, and cites Billboard that 10 September shows grossed $77.4 million. The finale followed November reports of tension between the two, which Brown dismissed online.",
+      "source": "Complex, Dec 13",
+      "url": "https://www.complex.com/music/a/jaelaniturnerwilliams/usher-chris-brown-kings-rnb-tour-finale",
+      "short": "Usher and Chris Brown crown each other kings"
+    },
+    {
+      "id": "jeremiah-smith-wins-2026-heisman",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/2026-0729_Big_Ten_MD_Jeremiah_Smith.jpeg/330px-2026-0729_Big_Ten_MD_Jeremiah_Smith.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Jeremiah Smith at Big Ten Media Days in 2026",
+      "credit": "Bobak Ha'Eri / Wikimedia Commons · CC BY 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:2026-0729_Big_Ten_MD_Jeremiah_Smith.jpeg",
+      "pos": "50% 20%",
+      "section": "The Game",
+      "size": "card",
+      "label": "Reported · CBS Sports",
+      "headline": "Ohio State receiver Jeremiah Smith wins the 2026 Heisman Trophy",
+      "dek": "Ohio State wide receiver Jeremiah Smith won the Heisman Trophy on Saturday with 618 first-place votes and 2,341 points, CBS Sports reports. Utah QB Devon Dampier was second, Wake Forest QB Gio Lopez third and Miami QB Darian Mensah fourth, per CBS. CBS says Smith had 94 catches for 1,572 yards and 20 touchdowns, leading the nation in yards and touchdowns, and is the eighth Ohio State player and fourth full-time wide receiver to win the award.",
+      "source": "CBS Sports, Dec 12",
+      "url": "https://www.cbssports.com/college-football/news/jeremiah-smith-heisman-trophy-2026-winner/",
+      "short": "Jeremiah Smith wins the Heisman"
+    },
+    {
+      "id": "naomi-whitehead-worlds-oldest-person",
+      "section": "The Culture",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "Naomi Whitehead, 116, born in Georgia, is now the world's oldest living person",
+      "dek": "Guinness World Records named Naomi Whitehead, 116, the world's oldest living person on Friday, theGrio reports. She was born Sept. 26, 1910, in Georgia and lives in Pennsylvania near relatives, according to theGrio. She succeeds Ethel Caterham of Britain, who died at 117, and is the first American to hold the title since 2016. Asked in 2013 how long she expected to live, she said, \"I'll live as long as the Lord lets me.\"",
+      "source": "theGrio, Dec 12",
+      "url": "https://thegrio.com/2026/12/12/naomi-whitehead-oldest-living-person/",
+      "short": "Naomi Whitehead, 116, is the world's oldest person"
+    },
+    {
+      "id": "louisiana-6th-runoff-miguez-banks",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Louisiana_State_Capitol_Building.jpg/330px-Louisiana_State_Capitol_Building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "The Louisiana State Capitol in Baton Rouge",
+      "credit": "Chrismiceli / Wikimedia Commons · CC0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Louisiana_State_Capitol_Building.jpg",
+      "section": "The Culture",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "Republican Blake Miguez beats Chauna Banks in Louisiana's redrawn 6th District",
+      "dek": "Republican state Sen. Blake Miguez won Saturday's runoff for Louisiana's 6th Congressional District over Democrat Chauna Banks, theGrio reports, with unofficial returns showing about 56% to 44%. Until this year the 6th was one of Louisiana's two majority-Black districts; it was redrawn after the Supreme Court's Louisiana v. Callais ruling, theGrio notes. Banks would have been the first Black woman to represent Louisiana in the U.S. House. Republicans also won the 5th District, gaining a Louisiana seat.",
+      "source": "theGrio, Dec 13",
+      "url": "https://thegrio.com/2026/12/13/louisiana-6th-district-runoff-miguez-banks/",
+      "short": "GOP wins Louisiana's redrawn 6th District"
+    },
+    {
+      "id": "mississippi-legislative-maps",
+      "section": "The Culture",
+      "size": "brief",
+      "label": "Reported · theGrio",
+      "headline": "Mississippi passes new legislative maps; Black lawmakers warn of weaker voting power",
+      "dek": "Mississippi's Republican-led Legislature gave final approval Friday to new House and Senate maps in a special session called by Gov. Tate Reeves, theGrio reports. The maps redraw 109 of 122 House districts and 29 of 52 Senate districts and could add as many as five GOP House seats and six Senate seats, according to theGrio. State Sen. Rod Hickman, a Democrat, says the Senate map eliminates or substantially changes five districts held by Black senators; Republicans say race was not used. Litigation is already pending, theGrio notes, citing Mississippi Today.",
+      "source": "theGrio, Dec 13, citing Mississippi Today",
+      "url": "https://thegrio.com/2026/12/13/mississippi-new-republican-voting-maps/",
+      "short": "Mississippi redraws its legislative maps"
+    },
+    {
+      "id": "virginia-state-band-national-title",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Virginia_State_University_2006.jpg/330px-Virginia_State_University_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Virginia State University campus",
+      "credit": "Kevin Coles / Wikimedia Commons · CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Virginia_State_University_2006.jpg",
+      "section": "The Scholars",
+      "size": "card",
+      "label": "Reported · HBCU Gameday",
+      "headline": "Virginia State's Trojan Explosion wins its first HBCU band national title",
+      "dek": "Virginia State University's Trojan Explosion won the Division II Red Lobster Band of the Year championship Friday night at Mercedes-Benz Stadium in Atlanta, HBCU Gameday reports, edging Albany State's Marching Rams Show Band. It is the band's first title after a second-place finish in 2024, according to HBCU Gameday. \"We always say we're the best in the CIAA,\" band director Dr. Taylor Whitehead said, adding that the band is now \"the best in the nation, baby.\" HBCU Gameday also reports North Carolina A&T reclaimed the top crown.",
+      "source": "HBCU Gameday, Dec 12",
+      "url": "https://hbcugameday.com/2026/12/12/virginia-state-university-band-wins-hbcu-national-championship/",
+      "short": "Virginia State band wins a national title"
+    },
+    {
+      "id": "celtics-beat-spurs-nba-cup-final",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Jayson_Tatum_%2851688503300%29_%28cropped%29.jpg/330px-Jayson_Tatum_%2851688503300%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Jayson Tatum of the Boston Celtics",
+      "credit": "Erik Drost / Wikimedia Commons · CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Jayson_Tatum_(51688503300)_(cropped).jpg",
+      "pos": "50% 15%",
+      "section": "The Game",
+      "size": "card",
+      "label": "Reported · Sports Illustrated",
+      "headline": "Celtics beat Spurs 94-84 to win the NBA Cup",
+      "dek": "The Boston Celtics beat the San Antonio Spurs 94-84 in the NBA Cup final Friday night at Hinkle Fieldhouse in Indianapolis, Sports Illustrated reports. SI says Paul George scored 22 points for Boston, and Victor Wembanyama had 30 points and 14 rebounds on 12-of-22 shooting for San Antonio.",
+      "source": "Sports Illustrated, Dec 12",
+      "url": "https://www.si.com/nba/live-nba-cup-updates-hinkle-fieldhouse-celtics-spurs",
+      "short": "Celtics win the NBA Cup, 94-84"
+    },
+    {
+      "id": "shedeur-sanders-browns-beat-falcons",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Shedeur_Sanders_2025_Browns_Camp.jpg/330px-Shedeur_Sanders_2025_Browns_Camp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Shedeur Sanders at Browns training camp in 2025",
+      "credit": "Erik Drost / Wikimedia Commons · CC BY 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Shedeur_Sanders_2025_Browns_Camp.jpg",
+      "pos": "50% 25%",
+      "section": "The Game",
+      "size": "card",
+      "label": "Reported · The Associated Press",
+      "headline": "Shedeur Sanders completes 30 of 33 as the Browns beat the Falcons 27-13",
+      "dek": "Shedeur Sanders completed 30 of 33 passes for 235 yards and a touchdown with no interceptions as the Cleveland Browns beat the Atlanta Falcons 27-13 on Sunday, The Associated Press reports. The AP says his 90.9% completion rate is the second-best in franchise history, and Cleveland is now 8-5. \"I do what's necessary to win,\" Sanders said, per the AP. Falcons coach Kevin Stefanski, Cleveland's former coach, said Sanders has \"a very, very, very high ceiling.\"",
+      "source": "The Associated Press, via ESPN, Dec 13",
+      "url": "https://www.espn.com/nfl/recap?gameId=401873110",
+      "short": "Shedeur Sanders: 30 of 33 in a Browns win"
+    },
+    {
+      "id": "dwyane-wade-zaire-charges",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Dwyane_Wade_e1.jpg/330px-Dwyane_Wade_e1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Dwyane Wade",
+      "credit": "Keith Allison / Wikimedia Commons · CC BY-SA 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Dwyane_Wade_e1.jpg",
+      "pos": "50% 20%",
+      "section": "The Tea",
+      "size": "brief",
+      "label": "Reported · theGrio",
+      "headline": "Dwyane Wade posts \"Unconditional love\" as his son Zaire, 24, faces an attempted murder charge",
+      "dek": "Dwyane Wade broke his social media silence Saturday with an Instagram Story reading \"Unconditional love,\" theGrio reports, without naming his son or the case. Zaire Wade, 24, has been indicted in California on felony attempted murder and animal cruelty charges and a misdemeanor firearm charge tied to incidents in May and June, according to theGrio. He has pleaded not guilty; he is charged, not convicted. A pretrial hearing is set for Feb. 8.",
+      "source": "theGrio, Dec 13",
+      "url": "https://thegrio.com/2026/12/13/dwyane-wade-message-zaire-legal-charges/",
+      "short": "Dwyane Wade: \"Unconditional love\""
     },
     {
       "id": "black-wall-street-national-monument-bill",
@@ -486,7 +645,8 @@ window.TCR = {
       "dek": "Prairie View A&M coach Tremaine Jackson says his SWAC champions are skipping the festivities before Saturday's Celebration Bowl rematch with South Carolina State in Atlanta, HBCU Gameday reports. Prairie View lost last year's game in overtime. This season the Panthers started 2-5, then won six straight and a second straight SWAC title. \"We're not getting involved in the black college hoopla,\" Jackson said.",
       "source": "HBCU Gameday, Dec 11",
       "url": "https://hbcugameday.com/2026/12/11/tremaine-jackson-celebration-bowl-south-carolina-state-rematch/",
-      "short": "Prairie View: \"here to fight\" in rematch"
+      "short": "Prairie View: \"here to fight\" in rematch",
+      "removed": true
     },
     {
       "id": "scottie-barnes-raptors-beat-bucks",
@@ -501,7 +661,8 @@ window.TCR = {
       "dek": "Scottie Barnes scored 27 points with a season-high 11 assists as Toronto beat Milwaukee 130-119 on Thursday, The Associated Press reports, three nights after his 54-point game against Charlotte tied the Raptors' single-game scoring record. The game ended his run of five straight 30-point games, which matched a franchise record. NBA.com has him averaging 29.1 points, fourth in the league.",
       "source": "The Associated Press, via CBS Sports, Dec 10",
       "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261210_TOR@MIL/",
-      "short": "Barnes: 54, then 27 and 11"
+      "short": "Barnes: 54, then 27 and 11",
+      "removed": true
     },
     {
       "id": "essence-fest-atlanta-2027",
@@ -547,7 +708,8 @@ window.TCR = {
       "dek": "The NFL suspended free-agent receiver Tyreek Hill for the remainder of the season under its personal conduct policy and warned that another violation could bring more severe discipline, up to a permanent ban, ESPN reports. In October a Miami civil jury found Hill liable on two of 10 claims in a lawsuit and awarded $500,000; that was a civil verdict, not a criminal conviction.",
       "source": "ESPN, Dec 9",
       "url": "https://www.espn.com/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season",
-      "short": "NFL suspends Tyreek Hill for the season"
+      "short": "NFL suspends Tyreek Hill for the season",
+      "removed": true
     },
     {
       "id": "hurts-visits-eagles-facility",
@@ -562,7 +724,8 @@ window.TCR = {
       "dek": "Hurts sat in on some team meetings Wednesday, ESPN reports, citing a player. He has been on injured reserve since Oct. 17 after being diagnosed with blood clots.",
       "source": "ESPN, Dec 9",
       "url": "https://www.espn.com/nfl/story/_/id/50735392/sources-jalen-hurts-visits-eagles-practice-facility",
-      "short": "Jalen Hurts back at Eagles facility"
+      "short": "Jalen Hurts back at Eagles facility",
+      "removed": true
     },
     {
       "id": "college-sports-bill-hbcu-funding",
@@ -622,7 +785,8 @@ window.TCR = {
       "dek": "The council had held that recognition since 1952, theGrio reports. Schools that rely only on it for federal student aid have up to 18 months to find another accreditor, and students keep their aid in the meantime. AccessLex reported in November that 41% of Black applicants got at least one law school offer in 2025, compared with 74% of white applicants.",
       "source": "theGrio, Dec 10",
       "url": "https://thegrio.com/2026/12/10/trump-revokes-aba-federal-accreditation/",
-      "short": "ABA accreditor loses federal recognition"
+      "short": "ABA accreditor loses federal recognition",
+      "removed": true
     },
     {
       "id": "nola-school-closures-lawsuit",
@@ -652,7 +816,8 @@ window.TCR = {
       "dek": "Grambling State received $2.3 million in federal TRIO grants, Bowie State $1.5 million from the Pull Up Fund for AI education, and LeMoyne-Owen a $1 million anonymous gift for its School of Business and Entrepreneurship, JBHE reports.",
       "source": "JBHE, Dec 9",
       "url": "https://jbhe.com/2026/12/higher-education-gifts-or-grants-of-interest-to-african-americans-132/",
-      "short": "New HBCU grants"
+      "short": "New HBCU grants",
+      "removed": true
     },
     {
       "id": "onyx-festival-nola",
@@ -668,7 +833,8 @@ window.TCR = {
       "source": "City of New Orleans, Dec 9, with Gambit, WDSU and theGrio; FOX 8, Dec 10",
       "url": "https://nola.gov/next/mayors-office/news/articles/december-2026/2026-12-09-new-orleans-mayor-helena-moreno-announces-partnership-with-black-promoters-collective-to/",
       "pos": "center center",
-      "short": "New Orleans names ONYX Festival to replace Essence Fest"
+      "short": "New Orleans names ONYX Festival to replace Essence Fest",
+      "removed": true
     },
     {
       "id": "druski-collect-praise-pastors",
@@ -684,7 +850,8 @@ window.TCR = {
       "source": "HotNewHipHop, Dec 9; theGrio, Dec 8",
       "url": "https://www.hotnewhiphop.com/1018005-mase-druski-dangerous-collect-and-praise",
       "pos": "center 25%",
-      "short": "Mase calls Druski's church comedy \"dangerous\""
+      "short": "Mase calls Druski's church comedy \"dangerous\"",
+      "removed": true
     },
     {
       "id": "kai-cenat-amazon",
@@ -700,7 +867,8 @@ window.TCR = {
       "source": "theGrio, Dec 9",
       "url": "https://thegrio.com/2026/12/09/kai-cenat-amazon-deal-twitch-prime-video/",
       "pos": "center 20%",
-      "short": "Kai Cenat signs multiyear Amazon deal"
+      "short": "Kai Cenat signs multiyear Amazon deal",
+      "removed": true
     },
     {
       "id": "chris-brown-dog-settlement",
@@ -716,7 +884,8 @@ window.TCR = {
       "source": "HotNewHipHop, Dec 9",
       "url": "https://www.hotnewhiphop.com/1017977-chris-brown-maria-avila-settlement",
       "pos": "center 15%",
-      "short": "Chris Brown settles dog-attack lawsuit"
+      "short": "Chris Brown settles dog-attack lawsuit",
+      "removed": true
     },
     {
       "id": "mariah-buzzfeed-christmas",
@@ -732,7 +901,8 @@ window.TCR = {
       "source": "theGrio, Dec 9",
       "url": "https://thegrio.com/2026/12/09/mariah-careys-christmas-concert-is-coming-to-buzzfeeds-streaming-platform/",
       "pos": "center 25%",
-      "short": "Mariah Carey's Christmas concert streams free Dec. 11"
+      "short": "Mariah Carey's Christmas concert streams free Dec. 11",
+      "removed": true
     },
     {
       "id": "thats-her-teaser",
@@ -748,7 +918,8 @@ window.TCR = {
       "source": "theGrio, Dec 9",
       "url": "https://thegrio.com/2026/12/09/nina-lee-thats-her-teaser-trailer/",
       "pos": "center 30%",
-      "short": "'That's Her' teaser: Coco Jones, Kountry Wayne rom-com"
+      "short": "'That's Her' teaser: Coco Jones, Kountry Wayne rom-com",
+      "removed": true
     },
     {
       "id": "obama-songs-2026",
@@ -764,7 +935,8 @@ window.TCR = {
       "source": "theGrio, Dec 9",
       "url": "https://thegrio.com/2026/12/09/obama-2026-favourite-songs-beyonce-asake-tems/",
       "pos": "center 20%",
-      "short": "Obama's favorite songs of 2026"
+      "short": "Obama's favorite songs of 2026",
+      "removed": true
     },
     {
       "id": "garris-st-augustine-mayor",
@@ -812,7 +984,8 @@ window.TCR = {
       "source": "NBA.com, Dec 9",
       "url": "https://www.nba.com/news/emirates-nba-cup-live-updates-semifinals-december-8",
       "pos": "center 10%",
-      "short": "Tatum, Wemby send Celtics and Spurs to Cup final"
+      "short": "Tatum, Wemby send Celtics and Spurs to Cup final",
+      "removed": true
     },
     {
       "id": "minter-texas-southern",
