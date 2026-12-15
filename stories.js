@@ -70,32 +70,32 @@ window.TCR = {
   },
   "sponsors": {},
   "paidLinks": false,
-  "edition": "Weekend Edition, December 12-13, 2026",
-  "updated": "Dec 14, 2026 · 2:20 AM PT",
+  "edition": "Monday, December 14, 2026",
+  "updated": "Dec 14, 2026 · 5:30 PM PT",
   "status": "Every story names its source",
   "slides": [
-    "prairie-view-wins-2026-celebration-bowl",
-    "garfield-protest-rainier-beach-brandon-roy",
-    "j-cole-johannesburg-finale",
-    "usher-chris-brown-tour-finale",
-    "jeremiah-smith-wins-2026-heisman",
-    "shedeur-sanders-browns-beat-falcons",
-    "louisiana-6th-runoff-miguez-banks",
-    "virginia-state-band-national-title"
+    "dionne-warwick-retires-from-stage",
+    "naacp-sues-census-records",
+    "lisa-cook-white-house-hearing",
+    "philadelphia-2028-dnc-parker",
+    "bryce-young-four-tds-panthers-saints",
+    "desean-jackson-vick-rematch-2027",
+    "don-toliver-nitrous-number-one",
+    "garfield-protest-rainier-beach-brandon-roy"
   ],
   "ticker": [
-    "naomi-whitehead-worlds-oldest-person",
-    "celtics-beat-spurs-nba-cup-final",
-    "mississippi-legislative-maps",
-    "dwyane-wade-zaire-charges",
-    "black-wall-street-national-monument-bill"
+    "civil-rights-cold-case-board-shutdown",
+    "chance-the-rapper-coloring-book-europe-tour",
+    "terron-armstead-espn-nfl-network",
+    "california-black-caucus-grows-18",
+    "prairie-view-wins-2026-celebration-bowl"
   ],
   "top5": [
-    "prairie-view-wins-2026-celebration-bowl",
-    "garfield-protest-rainier-beach-brandon-roy",
-    "j-cole-johannesburg-finale",
-    "usher-chris-brown-tour-finale",
-    "jeremiah-smith-wins-2026-heisman"
+    "dionne-warwick-retires-from-stage",
+    "naacp-sues-census-records",
+    "lisa-cook-white-house-hearing",
+    "bryce-young-four-tds-panthers-saints",
+    "garfield-protest-rainier-beach-brandon-roy"
   ],
   "movieNight": {
     "sub": "Independent films by Black American filmmakers, all made in the last five years, and where to watch each one.",
@@ -230,13 +230,249 @@ window.TCR = {
   },
   "stories": [
     {
+      "id": "dionne-warwick-retires-from-stage",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Dionne_Warwick_2021.jpg/330px-Dionne_Warwick_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Dionne Warwick at the Montclair Film Festival in 2021",
+      "credit": "Montclair Film (Neil Grabowsky) / Wikimedia Commons · CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Dionne_Warwick_2021.jpg",
+      "pos": "50% 20%",
+      "section": "The Stream",
+      "size": "lead",
+      "label": "Reported · theGrio",
+      "headline": "Dionne Warwick says \"over and out\" to live performing at 86",
+      "dek": "Dionne Warwick has announced in a letter on social media that she is retiring from performing, theGrio reports, and says her next time on a stage will be to present an award or an honor. The six-time Grammy winner turned 86 on Dec. 12. \"It's been close to 66 years that I have been walking on those boards called the stage,\" she wrote, according to theGrio. theGrio notes she pulled out of an October Carnegie Hall benefit for ALS, and had surgery for leg pain in September 2025 after canceling London shows.",
+      "source": "theGrio, Dec 14",
+      "url": "https://thegrio.com/2026/12/14/dionne-warwick-retires-performing/",
+      "short": "Dionne Warwick retires from the stage at 86"
+    },
+    {
+      "id": "naacp-sues-census-records",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Census_Bureau_headquarters%2C_Suitland%2C_Maryland%2C_2007.jpg/330px-Census_Bureau_headquarters%2C_Suitland%2C_Maryland%2C_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "U.S. Census Bureau headquarters in Suitland, Maryland",
+      "credit": "United States Census Bureau / Wikimedia Commons · Public domain",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Census_Bureau_headquarters,_Suitland,_Maryland,_2007.jpg",
+      "section": "The Culture",
+      "size": "card",
+      "label": "Reported · Democracy Docket",
+      "headline": "NAACP sues for records on the plan to drop race questions from the census",
+      "dek": "The NAACP, represented by the Legal Defense Fund and American Oversight, sued the Commerce Department and the Census Bureau in federal court in Washington on Monday, Democracy Docket reports. The suit seeks records on a September proposal to remove race and ethnicity questions from the census and to leave noncitizens without green cards out of the count used to apportion House seats. The groups say neither agency has produced any documents in response to their expedited records requests filed in October. \"The Trump Administration's attempt to manipulate the 2030 census is a direct assault on the Black community,\" NAACP associate general counsel Olivia Sedwick said in American Oversight's release.",
+      "source": "Democracy Docket, Dec 14",
+      "url": "https://www.democracydocket.com/news-alerts/trump-admin-plan-to-leave-noncitizens-off-census-draws-naacp-lawsuit/",
+      "short": "NAACP sues over the census race questions"
+    },
+    {
+      "id": "lisa-cook-white-house-hearing",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lisa_D._Cook%2C_Federal_Reserve_Governor.jpg/330px-Lisa_D._Cook%2C_Federal_Reserve_Governor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Federal Reserve Governor Lisa D. Cook",
+      "credit": "Federal Reserve / Wikimedia Commons · Public domain",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Lisa_D._Cook,_Federal_Reserve_Governor.jpg",
+      "pos": "50% 20%",
+      "section": "The Bag",
+      "size": "card",
+      "label": "Reported · ABC News",
+      "headline": "White House holds a closed-door hearing on firing Fed Governor Lisa Cook; she stays away",
+      "dek": "Three administration officials held a closed-door hearing Monday on whether there is cause to remove Federal Reserve Governor Lisa Cook over mortgage-fraud allegations, ABC News reports. Cook, the first Black woman on the Fed's board, did not attend and has denied wrongdoing; a White House letter said there is no active Justice Department criminal investigation of her, according to ABC. The Supreme Court ruled 5-4 in June that she was owed notice and a chance to respond before any for-cause removal. The panel, Kevin Hassett, Keith Sonderling and Andrea Lucas, will send President Trump a written recommendation.",
+      "source": "ABC News, Dec 14",
+      "url": "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id=138906359",
+      "short": "White House hearing on firing Lisa Cook"
+    },
+    {
+      "id": "civil-rights-cold-case-board-shutdown",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Jon_Ossoff_Senate_Portrait_2021.jpg/330px-Jon_Ossoff_Senate_Portrait_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Sen. Jon Ossoff of Georgia, a sponsor of the board extension",
+      "credit": "U.S. Senate Photographic Studio / Wikimedia Commons · Public domain",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Jon_Ossoff_Senate_Portrait_2021.jpg",
+      "pos": "50% 25%",
+      "section": "The Culture",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "Civil rights cold case board will shut down Jan. 8 unless the House acts",
+      "dek": "The Civil Rights Cold Case Records Review Board will shut down on Jan. 8 unless Congress extends it, theGrio reports. The board reviews government records on racially motivated cases from 1940 to 1979 and has released documents from nearly 80 cases, about 50,000 pages, while records from hundreds more are still waiting. The Senate passed a Cruz-Ossoff extension in December 2025, and a House committee advanced a companion bill in May, but the full House has not voted, theGrio says. The House bill would run the board through January 2030 at an estimated $13 million.",
+      "source": "theGrio, Dec 14",
+      "url": "https://thegrio.com/2026/12/14/civil-rights-cases-review-board-shutdown/",
+      "short": "Civil rights cold case board faces shutdown"
+    },
+    {
+      "id": "philadelphia-2028-dnc-parker",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Cherelle_Parker_%283x4a%29.jpeg/330px-Cherelle_Parker_%283x4a%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Cherelle Parker in 2016, before she became mayor of Philadelphia",
+      "credit": "YouTalkIWrite / Wikimedia Commons · CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Cherelle_Parker_(3x4a).jpeg",
+      "pos": "50% 20%",
+      "section": "The Culture",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "Mayor Cherelle Parker's Philadelphia lands the 2028 Democratic National Convention",
+      "dek": "The Democratic National Committee announced Sunday that Philadelphia will host the 2028 convention, Aug. 7-10 at Xfinity Mobile Arena, theGrio reports. Mayor Cherelle Parker led a yearlong push to win it over finalists Boston and Denver. Atlanta and Chicago were cut in August, and Atlanta Mayor Andre Dickens said leaving Atlanta out sent a troubling message to Black voters, according to theGrio. A Visit Philadelphia study found the 2016 convention brought 54,300 visitors and $230.9 million in economic activity.",
+      "source": "theGrio, Dec 14",
+      "url": "https://thegrio.com/2026/12/14/philadelphia-2028-democratic-national-convention/",
+      "short": "Philadelphia wins the 2028 DNC"
+    },
+    {
+      "id": "bryce-young-four-tds-panthers-saints",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bryce_Young_at_W.P.T._Hill_Field_-_2024_-_02_%28cropped%29.jpg/330px-Bryce_Young_at_W.P.T._Hill_Field_-_2024_-_02_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Panthers quarterback Bryce Young in 2024",
+      "credit": "Sgt. Andrew Skiver, U.S. Marine Corps / Wikimedia Commons · Public domain",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Bryce_Young_at_W.P.T._Hill_Field_-_2024_-_02_(cropped).jpg",
+      "pos": "50% 20%",
+      "section": "The Game",
+      "size": "card",
+      "label": "Reported · ESPN",
+      "headline": "Bryce Young throws four touchdowns as the Panthers drop 52 on the Saints",
+      "dek": "Bryce Young threw four touchdown passes and no interceptions, completing 76.7% of his throws for 312 yards, in Carolina's 52-35 win over New Orleans on Sunday, ESPN reports. Chuba Hubbard ran for 174 yards and three touchdowns, according to ESPN. The loss eliminated the Saints from the playoffs for a sixth straight season. \"Salvage? Six years with no playoffs. What is there left to salvage?\" Saints defensive end Cameron Jordan said, per ESPN.",
+      "source": "ESPN, Dec 14",
+      "url": "https://espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+      "short": "Bryce Young: 4 TDs in a 52-35 win"
+    },
+    {
+      "id": "richardson-colts-shut-out-eagles",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Anthony_Richardson_Colts_2023_season_%28cropped%29.png/330px-Anthony_Richardson_Colts_2023_season_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Colts quarterback Anthony Richardson in 2023",
+      "credit": "Tennessee Titans (YouTube) / Wikimedia Commons · CC BY 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Anthony_Richardson_Colts_2023_season_(cropped).png",
+      "pos": "50% 20%",
+      "section": "The Game",
+      "size": "card",
+      "label": "Reported · ESPN",
+      "headline": "Anthony Richardson throws three touchdowns as the Colts shut out the Eagles 27-0",
+      "dek": "Anthony Richardson Sr. threw three touchdown passes and ran for 61 yards as Indianapolis beat Philadelphia 27-0 on Sunday in Philadelphia, ESPN reports. The Colts came in with only three wins, and ESPN says the loss turns up the heat on Eagles coach Nick Sirianni. ESPN also notes Richardson becomes a free agent in March.",
+      "source": "ESPN, Dec 14",
+      "url": "https://espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+      "short": "Colts shut out the Eagles 27-0"
+    },
+    {
+      "id": "desean-jackson-vick-rematch-2027",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Desean_Jackson_%28cropped%29.jpg/330px-Desean_Jackson_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "DeSean Jackson in 2019",
+      "credit": "All-Pro Reels / Wikimedia Commons · CC BY-SA 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Desean_Jackson_(cropped).jpg",
+      "pos": "50% 20%",
+      "section": "The Scholars",
+      "size": "card",
+      "label": "Reported · HBCU Gameday",
+      "headline": "DeSean Jackson's first Bethune-Cookman schedule sets up a third meeting with Michael Vick",
+      "dek": "Bethune-Cookman's 2027 schedule, its first under DeSean Jackson, sends the Wildcats to Michael Vick's Norfolk State on Sept. 18, 2027, HBCU Gameday reports. It will be the third time the two former NFL stars meet as head coaches; Jackson's Delaware State teams won both earlier games, 27-20 before 47,266 fans in 2025 and 36-33 in October. HBCU Gameday says Jackson went 14-10 in two seasons at Delaware State. Bethune-Cookman also plays Florida A&M in the Florida Classic in Orlando on Nov. 20.",
+      "source": "HBCU Gameday, Dec 14",
+      "url": "https://hbcugameday.com/2026/12/14/desean-jackson-michael-vick-hbcu-rematch-2027/",
+      "short": "DeSean vs. Vick, round 3, set for 2027"
+    },
+    {
+      "id": "terron-armstead-espn-nfl-network",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Terron_Armstead_%28cropped%29.jpg/330px-Terron_Armstead_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Terron Armstead playing for the Saints in 2015",
+      "credit": "Tammy Anthony Baker / Wikimedia Commons · CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Terron_Armstead_(cropped).jpg",
+      "pos": "50% 20%",
+      "section": "The Scholars",
+      "size": "card",
+      "label": "Reported · HBCU Gameday",
+      "headline": "Arkansas-Pine Bluff legend Terron Armstead signs with ESPN and NFL Network",
+      "dek": "Former UAPB lineman Terron Armstead will work as an analyst for ESPN and NFL Network for the rest of the season, including on Good Morning Football, HBCU Gameday reports. Armstead was a three-time All-SWAC pick who helped UAPB win the 2012 SWAC title, and made 131 starts and five Pro Bowls over 12 NFL seasons, according to HBCU Gameday. \"Proud to announce I have signed a deal with ESPN for the remainder of the NFL season!!\" he posted on X.",
+      "source": "HBCU Gameday, Dec 14",
+      "url": "https://hbcugameday.com/2026/12/14/hbcu-football-terron-armstead-espn-nfl-network/",
+      "short": "UAPB's Terron Armstead joins ESPN"
+    },
+    {
+      "id": "don-toliver-nitrous-number-one",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Don_Toliver_at_nitrous_octane_world_tour_leg_2_in_Oslo.jpg/330px-Don_Toliver_at_nitrous_octane_world_tour_leg_2_in_Oslo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Don Toliver performing in Oslo in November 2026",
+      "credit": "Premeditated / Wikimedia Commons · CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Don_Toliver_at_nitrous_octane_world_tour_leg_2_in_Oslo.jpg",
+      "section": "The Stream",
+      "size": "card",
+      "label": "Reported · XXL",
+      "headline": "Don Toliver's \"Nitrous\" debuts at No. 1 with a career-best 207,000 units",
+      "dek": "Don Toliver's sixth album, Nitrous, debuted at No. 1 on the Billboard 200 with 207,000 equivalent album units, XXL reports, citing Luminate. That includes 132,000 streaming units and 75,000 in album sales. XXL says it is his biggest opening week and makes him the first rapper with two No. 1 albums in 2026, after Octane opened at No. 1 in February.",
+      "source": "XXL, Dec 14",
+      "url": "https://xxlmag.com/don-toliver-first-rapper-2026-two-number-1-albums",
+      "short": "Don Toliver's Nitrous debuts at No. 1"
+    },
+    {
+      "id": "chance-the-rapper-coloring-book-europe-tour",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chance_the_Rapper_Lollapalooza_Chicago_2017_%2842741510875%29.jpg/330px-Chance_the_Rapper_Lollapalooza_Chicago_2017_%2842741510875%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Chance the Rapper at Lollapalooza in 2017",
+      "credit": "swimfinfan / Wikimedia Commons · CC BY-SA 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Chance_the_Rapper_Lollapalooza_Chicago_2017_(42741510875).jpg",
+      "section": "The Stream",
+      "size": "card",
+      "label": "Reported · Official Charts Company",
+      "headline": "Chance the Rapper takes \"Coloring Book\" to Europe for its 10th anniversary",
+      "dek": "Chance the Rapper has announced the Coloring Book 10-Year EU & UK Tour, his first European headlining run in a decade, the Official Charts Company reports. The 10 shows run from Paris on April 29, 2027, to Amsterdam on May 17, with London's O2 Academy Brixton on May 13. It follows a 43-date North American leg, and general tickets go on sale Friday, Dec. 18.",
+      "source": "Official Charts Company, Dec 14",
+      "url": "https://www.officialcharts.com/chart-news/chance-the-rapper-coloring-book-10-year-euro-uk-tour-2027-tickets-dates-venues/",
+      "short": "Chance takes Coloring Book to Europe"
+    },
+    {
+      "id": "cameo-cofounder-nathan-leftenant-dies",
+      "section": "The Culture",
+      "size": "brief",
+      "label": "Reported · theGrio",
+      "headline": "Nathan Leftenant, Cameo co-founder and trumpeter, dies at 73",
+      "dek": "Nathan Leftenant, an original member and co-founder of the funk group Cameo, died Dec. 12 at 73, theGrio reports, citing The Word Up Story, a group of former Cameo members he had been performing with. He played trumpet, sang and co-wrote songs including \"Talkin' Out the Side of Your Neck\" and \"Back and Forth,\" from the platinum 1986 album Word Up!. \"Nathan was so much more. He was family,\" The Word Up Story wrote.",
+      "source": "theGrio, Dec 14",
+      "url": "https://thegrio.com/2026/12/14/nathan-leftenant-dies-cameo-co-founder/",
+      "short": "Cameo co-founder Nathan Leftenant dies at 73"
+    },
+    {
+      "id": "california-black-caucus-grows-18",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/California_State_Capitol_Grounds%2C_Sacramento%2C_California_%28169668782%29.jpg/330px-California_State_Capitol_Grounds%2C_Sacramento%2C_California_%28169668782%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "The California State Capitol in Sacramento",
+      "credit": "Ken Lund / Wikimedia Commons · CC BY-SA 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:California_State_Capitol_Grounds,_Sacramento,_California_(169668782).jpg",
+      "section": "The Culture",
+      "size": "brief",
+      "label": "Reported · Black Press USA",
+      "headline": "California Legislative Black Caucus grows to 18 as the state swears in its most diverse Legislature",
+      "dek": "Fourteen Black state legislators were among those sworn in Dec. 7 for California's 2027-28 session, Black Press USA reports, citing California Black Media. With two reelected statewide officers and two new Board of Equalization members, the Legislative Black Caucus grows to 18 members. The Legislature also has a record 42 Latino lawmakers, and women hold 40 of the Assembly's 80 seats, a first.",
+      "source": "Black Press USA, Dec 14",
+      "url": "https://blackpressusa.com/black-political-representation-reaches-historic-high-as-california-swears-in-its-most-diverse-legislature",
+      "short": "California Black Caucus grows to 18"
+    },
+    {
+      "id": "nyc-core-reparations-budget-un",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/New_York_City_Hall.jpg/330px-New_York_City_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "New York City Hall",
+      "credit": "Momos / Wikimedia Commons · CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:New_York_City_Hall.jpg",
+      "section": "Reparations Watch",
+      "size": "card",
+      "label": "Reported · Fox News",
+      "headline": "NYC's racial equity commission tells the U.N. reparations must shape the city budget",
+      "dek": "Staff of New York City's Commission on Racial Equity presented the city's reparations and racial equity framework at U.N. meetings Nov. 30 to Dec. 3, Fox News reports. Under Local Law 92 of 2024, the 15-member commission must oversee a study of city government's ties to slavery and Jim Crow; it has set aside up to $1.2 million for a research team, and its final report is due July 1, 2027. Mayor Zohran Mamdani has not ruled out cash reparations and says he will wait for the findings, according to Fox News.",
+      "source": "Fox News, via Yahoo News, Dec 14",
+      "url": "https://www.yahoo.com/news/us/articles/reparations-must-shape-city-budget-213022308.html",
+      "short": "NYC: reparations must shape the budget"
+    },
+    {
+      "id": "milwaukee-mosque-white-supremacist-violence",
+      "section": "The Culture",
+      "size": "brief",
+      "label": "Reported · theGrio",
+      "headline": "Milwaukee mosque shooting renews alarm over white supremacist violence",
+      "dek": "Civil rights leaders say the Dec. 11 shooting at Milwaukee's Islamic Da'wa Center, an attack on Black Muslims that killed one person and injured another, shows a growing white supremacist threat, theGrio reports. The 19-year-old gunman, who live-streamed the attack, is dead, according to theGrio. \"White supremacist violence is on the rise in this country because it has been given permission,\" said Maya Wiley of The Leadership Conference on Civil and Human Rights.",
+      "source": "theGrio, Dec 14",
+      "url": "https://thegrio.com/2026/12/14/milwaukee-mosque-shooting-white-supremacist-violence-trump/",
+      "short": "Milwaukee mosque attack renews alarm"
+    },
+    {
+      "id": "ynw-melly-death-penalty-dropped",
+      "section": "The Tea",
+      "size": "brief",
+      "label": "Reported · HotNewHipHop",
+      "headline": "Prosecutors drop the death penalty ahead of YNW Melly's retrial",
+      "dek": "Florida prosecutors have agreed to drop the death penalty in YNW Melly's double-murder case, HotNewHipHop reports, so he would face life in prison if convicted. His first trial ended in a mistrial, his retrial is set for next month, and his next hearing is Dec. 17. He has been jailed since early 2019; he is charged, not convicted.",
+      "source": "HotNewHipHop, Dec 14",
+      "url": "https://www.hotnewhiphop.com/1018304-ynw-melly-avoids-death-penalty",
+      "short": "YNW Melly no longer faces the death penalty"
+    },
+    {
       "id": "prairie-view-wins-2026-celebration-bowl",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mercedes-Benz_Stadium%2C_December_2024.jpg/330px-Mercedes-Benz_Stadium%2C_December_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "alt": "Mercedes-Benz Stadium in Atlanta",
       "credit": "BullDawg2021 / Wikimedia Commons · CC BY 4.0",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Stadium,_December_2024.jpg",
       "section": "The Scholars",
-      "size": "lead",
+      "size": "card",
       "label": "Reported · The Atlanta Journal-Constitution",
       "headline": "Prairie View A&M beats South Carolina State 51-34 to win the Celebration Bowl",
       "dek": "Prairie View A&M beat defending champion South Carolina State 51-34 in the Celebration Bowl on Saturday at Mercedes-Benz Stadium in Atlanta, avenging last year's four-overtime loss, The Atlanta Journal-Constitution reports. The AJC says quarterback Tevin Carter, the offensive MVP, went 15 of 25 for 309 yards and two touchdown passes and ran for two more scores, and cornerback Eric Zachery, the defensive MVP, had a team-high eight tackles. \"We sat here a year ago,\" coach Tremaine Jackson told the AJC. ESPN's game report also lists the 51-34 final.",
@@ -687,7 +923,8 @@ window.TCR = {
       "dek": "The Knicks captain was named TIME's Athlete of the Year after leading New York to its first NBA championship in 53 years, theGrio reports. He averaged 28.4 points a game in the playoffs.",
       "source": "theGrio, Dec 9",
       "url": "https://thegrio.com/2026/12/09/jalen-brunson-time-athlete-of-the-year-2026/",
-      "short": "Brunson named TIME Athlete of the Year"
+      "short": "Brunson named TIME Athlete of the Year",
+      "removed": true
     },
     {
       "id": "tyreek-hill-suspended-2026",
@@ -795,7 +1032,8 @@ window.TCR = {
       "dek": "A New Orleans mother filed the suit Dec. 7 and is seeking class-action status, theGrio reports, citing The Guardian. Research for the complaint counted at least 74 school closures in the city since 2009, most at schools with very few white students. These are allegations in a civil suit.",
       "source": "theGrio, Dec 9, citing The Guardian",
       "url": "https://thegrio.com/2026/12/09/new-orleans-black-students-school-closures-lawsuit-2/",
-      "short": "NOLA school closures lawsuit"
+      "short": "NOLA school closures lawsuit",
+      "removed": true
     },
     {
       "id": "hbcu-grants-dec10",
@@ -946,7 +1184,8 @@ window.TCR = {
       "source": "theGrio, Dec 8",
       "url": "https://thegrio.com/2026/12/08/cynthia-garris-st-augustine-first-black-mayor",
       "pos": "center center",
-      "short": "St. Augustine swears in its first Black mayor"
+      "short": "St. Augustine swears in its first Black mayor",
+      "removed": true
     },
     {
       "id": "moore-russell-orange-county",
@@ -962,7 +1201,8 @@ window.TCR = {
       "source": "WKMG News 6 (ClickOrlando), Dec 8",
       "url": "https://www.clickorlando.com/news/politics/2026/12/08/tiffany-moore-russell-sworn-in-as-orange-countys-first-black-woman-mayor/",
       "pos": "center center",
-      "short": "Orange County, Fla. gets first Black woman mayor"
+      "short": "Orange County, Fla. gets first Black woman mayor",
+      "removed": true
     },
     {
       "id": "nba-cup-final-set",
@@ -995,7 +1235,8 @@ window.TCR = {
       "source": "HBCU Gameday, Dec 9",
       "url": "https://hbcugameday.com/2026/12/09/hbcu-football-mike-minter-texas-southern-coaching-search/",
       "pos": "40% 15%",
-      "short": "Ex-Panther Mike Minter linked to Texas Southern job"
+      "short": "Ex-Panther Mike Minter linked to Texas Southern job",
+      "removed": true
     },
     {
       "id": "gauff-si-cover",
@@ -1011,7 +1252,8 @@ window.TCR = {
       "source": "theGrio, Dec 9",
       "url": "https://thegrio.com/2026/12/09/coco-gauff-influence-tennis-career/",
       "pos": "center 15%",
-      "short": "Coco Gauff: 'I can get so much better from here'"
+      "short": "Coco Gauff: 'I can get so much better from here'",
+      "removed": true
     },
     {
       "id": "unc-jourdain-lawsuit",
@@ -1027,7 +1269,8 @@ window.TCR = {
       "source": "theGrio, Dec 9",
       "url": "https://thegrio.com/2026/12/09/unc-football-staffer-racial-discrimination-lawsuit-2/",
       "pos": "center center",
-      "short": "Black ex-UNC football staffer sues, alleging racism"
+      "short": "Black ex-UNC football staffer sues, alleging racism",
+      "removed": true
     },
     {
       "id": "fed-rate-hike",
@@ -1043,7 +1286,8 @@ window.TCR = {
       "source": "CNBC and theGrio, Dec 9",
       "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
       "pos": "center center",
-      "short": "Fed raises rates again. What it means for your bag"
+      "short": "Fed raises rates again. What it means for your bag",
+      "removed": true
     },
     {
       "id": "nashville-doj-contracting",
@@ -1059,7 +1303,8 @@ window.TCR = {
       "source": "theGrio, Dec 9",
       "url": "https://thegrio.com/2026/12/09/nashville-contracting-program-racial-discrimination/",
       "pos": "center center",
-      "short": "DOJ targets Nashville minority-business program"
+      "short": "DOJ targets Nashville minority-business program",
+      "removed": true
     },
     {
       "id": "hbcu-grants-dec9",
@@ -1075,7 +1320,8 @@ window.TCR = {
       "source": "Journal of Blacks in Higher Education, Dec 9",
       "url": "https://jbhe.com/2026/12/higher-education-gifts-or-grants-of-interest-to-african-americans-132/",
       "pos": "center center",
-      "short": "Grambling, Bowie State, LeMoyne-Owen land new money"
+      "short": "Grambling, Bowie State, LeMoyne-Owen land new money",
+      "removed": true
     },
     {
       "id": "essence-fest-exit",
@@ -1122,7 +1368,8 @@ window.TCR = {
       "headline": "Left out of the Tupac Tapes, DJ Vlad is now feuding with KevOnStage, and fans are pushing back",
       "dek": "After Netflix's Tupac Tapes left him out, VladTV's DJ Vlad said he felt insulted and took a shot at host Angie Martinez. Comedian KevOnStage joked that he was \"DJ Sad\"; Vlad fired back with \"Kev the Koward\" and called him \"bottom of the barrel,\" which many of Kev's Black fans took personally, Baller Alert reports. Meek Mill has also criticized Vlad, who says he is preserving hip-hop history. Critics point to 2024, when Vlad tagged Black professor Morgan Jerkins's employer during an online argument and later apologized. Update, Dec. 9: on The Joe Budden Podcast, the cast criticized how Vlad responded to KevOnStage, including a remark about the comedian's wife, HotNewHipHop reports.",
       "source": "Complex, HotNewHipHop and Baller Alert, Dec 1-7; HotNewHipHop, Dec 9",
-      "url": "https://balleralert.com/kevonstage-black-fans-dj-vlad-beef/"
+      "url": "https://balleralert.com/kevonstage-black-fans-dj-vlad-beef/",
+      "removed": true
     },
     {
       "id": "kush-binflockin-shooting-suspect-charged",
@@ -1137,7 +1384,8 @@ window.TCR = {
       "headline": "Brooklyn man, 52, charged with attempted murder after rapper Kush Binflockin is shot in the neck",
       "dek": "Police have charged Nathan White, 52, with attempted murder, assault, reckless endangerment and weapon possession in the December 4 shooting of Brooklyn rapper Kush Binflockin, whose legal name is Keemari Porter. The 27-year-old was shot at a barbershop on Thomas S. Boyland Street and was reported in critical condition at Brookdale University Hospital. Police have not given a motive, and the investigation is ongoing.",
       "source": "VICE, Dec 7",
-      "url": "https://www.vice.com/en/article/suspect-charged-with-attempted-murder-after-27-year-old-rapper-is-shot-in-neck/"
+      "url": "https://www.vice.com/en/article/suspect-charged-with-attempted-murder-after-27-year-old-rapper-is-shot-in-neck/",
+      "removed": true
     },
     {
       "id": "sidney-starr-plea-offer-withdrawn",
@@ -1152,7 +1400,8 @@ window.TCR = {
       "headline": "'Love & Hip Hop' alum Sidney Starr denied bond as Fulton prosecutors withdraw 10-year plea offer",
       "dek": "At a Fulton County Superior Court hearing Tuesday, prosecutors withdrew a plea offer to Sidney Starr (legal name Sidney Favors), and a judge again denied her bond. The offer would have recommended 10 years in prison followed by probation if she pleaded guilty to child sex charges. The judge gave both sides 60 days to reach a final deal, or the case goes on the trial calendar. Starr pleaded not guilty in August.",
       "source": "FOX 5 Atlanta, Dec 8",
-      "url": "https://www.fox5atlanta.com/news/sidney-starr-stays-jailed-after-prosecutors-pull-plea-deal"
+      "url": "https://www.fox5atlanta.com/news/sidney-starr-stays-jailed-after-prosecutors-pull-plea-deal",
+      "removed": true
     },
     {
       "id": "sauce-walka",
@@ -1167,7 +1416,8 @@ window.TCR = {
       "headline": "The FBI says Sauce Walka faces federal human trafficking charges",
       "dek": "FBI Houston says Albert Walker Mondane, the Houston rapper known as Sauce Walka, faces federal human trafficking charges after a joint investigation by an FBI task force and the Texas Department of Public Safety, KHOU reports. DPS troopers arrested him Wednesday night in Wichita Falls. Wichita County records show he was booked on a federal hold and handed to another agency Thursday, and KHOU reports he was transferred to the U.S. Marshals. The court records are sealed. A magistrate hearing was set for 2 p.m. Central Thursday; as of Monday, no outlet had reported how it went, and Bossip reported Monday that the details of the charges have not been released. Baller Alert, citing the Houston Chronicle, reports his attorney, Carl Moore, said Mondane was traveling and did not know about the allegations; TMZ reported Friday that Moore had no further comment. On Monday, newly unsealed federal court filings obtained by TMZ alleged he kept most of one woman's sex-work earnings between 2020 and 2022 and threatened and beat her; TMZ did not report a response from him or his lawyer. These are charges, not convictions.",
       "source": "KHOU, Dec 3, with KPRC 2, XXL, TMZ (Dec 4 and Dec 8) and Bossip (Dec 7)",
-      "url": "https://www.khou.com/article/news/crime/sauce-walka-arrested-federal-human-trafficking-charges/285-e68b66f5-ab86-4a56-964d-e9c216414a70"
+      "url": "https://www.khou.com/article/news/crime/sauce-walka-arrested-federal-human-trafficking-charges/285-e68b66f5-ab86-4a56-964d-e9c216414a70",
+      "removed": true
     },
     {
       "id": "suge-tupac",
@@ -1199,7 +1449,8 @@ window.TCR = {
       "headline": "Cardi B confirms a third album and says she plans to tour in 2027.",
       "dek": "On Variety's Hitmakers red carpet Saturday, where Kelly Rowland handed her an award, she confirmed a follow-up to \"Am I the Drama?\" but gave no dates: \"I like to rap, I like to create, I like to perform.\"",
       "source": "theGrio, Dec 7",
-      "url": "https://thegrio.com/2026/12/07/cardi-b-third-album-2027-tour-2/"
+      "url": "https://thegrio.com/2026/12/07/cardi-b-third-album-2027-tour-2/",
+      "removed": true
     },
     {
       "id": "chris-brown-usher",
@@ -1380,7 +1631,8 @@ window.TCR = {
       "headline": "Seahawks run the Cowboys off the field, 36-10, on Monday Night Football",
       "dek": "Dallas scored first on a 67-yard touchdown to CeeDee Lamb, then managed only a field goal the rest of the night. Seattle led 30-10 at halftime and ran for 208 yards and four touchdowns, two each from Zach Charbonnet (111 yards) and A.J. Barner. Dak Prescott threw two interceptions and lost a fumble, and Dallas was flagged for offside eight times in the first half. Seattle moves to 7-5; Dallas falls to 5-8.",
       "source": "Fox Sports, NBC Washington and American Football International, Dec 7-8",
-      "url": "https://www.nbcwashington.com/news/sports/nfl/seahawks-cowboys-score-dak-prescott-darnold/4193012/"
+      "url": "https://www.nbcwashington.com/news/sports/nfl/seahawks-cowboys-score-dak-prescott-darnold/4193012/",
+      "removed": true
     },
     {
       "id": "delaware-state-nyema-washington-head-coach",
@@ -1395,7 +1647,8 @@ window.TCR = {
       "headline": "Delaware State promotes 32-year-old Nyema 'Nemo' Washington to head football coach",
       "dek": "Delaware State removed the interim tag from offensive coordinator Nyema \"Nemo\" Washington and made him head football coach, less than a week after DeSean Jackson left for Bethune-Cookman. At 32, Washington is the youngest head coach in HBCU football. He was 2015 CIAA title game MVP at Bowie State and a Cleveland Browns Bill Willis Diversity Fellow in 2023 and 2024. DSU President Tony Allen said Washington reflects the school's priorities of students first, responsible growth and accountability.",
       "source": "HBCU Sports, Dec 8",
-      "url": "https://hbcusports.com/2026/12/08/delaware-state-promotes-nyema-washington-to-head-football-coach/"
+      "url": "https://hbcusports.com/2026/12/08/delaware-state-promotes-nyema-washington-to-head-football-coach/",
+      "removed": true
     },
     {
       "id": "meac-players-of-year-sc-state-watson-chisolm",
@@ -1410,7 +1663,8 @@ window.TCR = {
       "headline": "SC State teammates Keely Watson and Ka'Von Chisolm sweep MEAC Player of the Year honors",
       "dek": "The MEAC named South Carolina State quarterback Keely Watson its Offensive Player of the Year and defensive lineman Ka'Von Chisolm its Defensive Player of the Year, announced at the National Football Foundation Hall of Fame press conference in Las Vegas. Watson led the league with 2,268 passing yards and 20 touchdown passes; Chisolm had 10 sacks and 15.5 tackles for loss. The Bulldogs play Prairie View A&M in the Celebration Bowl on Saturday, Dec. 12, in Atlanta.",
       "source": "HBCU Gameday, Dec 8",
-      "url": "https://hbcugameday.com/2026/12/08/hbcu-football-south-carolina-state-meac-player-of-the-year-2026/"
+      "url": "https://hbcugameday.com/2026/12/08/hbcu-football-south-carolina-state-meac-player-of-the-year-2026/",
+      "removed": true
     },
     {
       "id": "dusty-baker-hof",
@@ -1426,7 +1680,8 @@ window.TCR = {
       "headline": "Dusty Baker becomes the first Black manager elected to the Baseball Hall of Fame",
       "dek": "The Hall announced Sunday that Baker, 77, and Bruce Bochy were elected by the Contemporary Baseball Era Committee, each with all 16 votes. Baker won 2,183 games, eighth all-time, and the 2022 World Series with Houston at 73. \"Hopefully this will open a door for other people,\" he said. Induction is July 25, 2027, in Cooperstown.",
       "source": "theGrio, Dec 7, quoting the Houston Chronicle",
-      "url": "https://thegrio.com/2026/12/07/dusty-baker-baseball-hall-of-fame-2/"
+      "url": "https://thegrio.com/2026/12/07/dusty-baker-baseball-hall-of-fame-2/",
+      "removed": true
     },
     {
       "id": "celebration-bowl-set",
@@ -1441,7 +1696,8 @@ window.TCR = {
       "headline": "Celebration Bowl rematch: Prairie View and South Carolina State meet again Saturday",
       "dek": "SWAC champion Prairie View A&M (8-5) plays MEAC champion South Carolina State (10-2) on Dec. 12 at Mercedes-Benz Stadium in Atlanta; ESPN's schedule has it at noon ET on ABC. The teams bring a combined 11 straight wins. Last year SC State came back from 21-0 down to win 40-38 in four overtimes.",
       "source": "HBCU Gameday, Dec 6, and Andscape, Dec 7, with ESPN",
-      "url": "https://hbcugameday.com/2026/12/06/celebration-bowl-prairie-view-south-carolina-state-three-keys/"
+      "url": "https://hbcugameday.com/2026/12/06/celebration-bowl-prairie-view-south-carolina-state-three-keys/",
+      "removed": true
     },
     {
       "id": "alston-afca",
@@ -1792,7 +2048,8 @@ window.TCR = {
       "headline": "Dr. King V. Cheek Jr., March on Washington veteran who led Shaw and Morgan State, dies at 89",
       "dek": "Dr. King Virgil Cheek Jr. died December 2 at 89, his family announced. He took part in the 1963 March on Washington. He became Shaw University's president at 32 (1969-1971) and then led Morgan State College from 1971 to 1974. A public viewing is set for Friday, December 11, and his homegoing service for Saturday, December 12, both at Shaw's Thomas J. Boyd Chapel in Raleigh.",
       "source": "Black Press USA, Dec 8",
-      "url": "https://blackpressusa.com/in-memoriam-dr-king-virgil-cheek-jr-civil-rights-advocate-and-trailblazing-president-of-two-historic-black-universities-dies-at-89"
+      "url": "https://blackpressusa.com/in-memoriam-dr-king-virgil-cheek-jr-civil-rights-advocate-and-trailblazing-president-of-two-historic-black-universities-dies-at-89",
+      "removed": true
     },
     {
       "id": "black-brilliance-grolier-club-exhibition",
@@ -1807,7 +2064,8 @@ window.TCR = {
       "headline": "Free New York exhibition 'Black Brilliance' traces centuries of Black American literature",
       "dek": "The Grolier Club in Manhattan is showing 'Black Brilliance: An American Chronicle,' its first exhibition devoted entirely to Black literature. The show is drawn from the collection of journalist Alvin A. Patrick Jr. and includes a 1901 first edition of Booker T. Washington's 'Up From Slavery' and Countee Cullen's 1925 collection 'Color.' It is free to the public through February 20, 2027.",
       "source": "theGrio, Dec 8",
-      "url": "https://thegrio.com/2026/12/08/black-brilliance-exhibition-grolier-club-black-writers/"
+      "url": "https://thegrio.com/2026/12/08/black-brilliance-exhibition-grolier-club-black-writers/",
+      "removed": true
     },
     {
       "id": "golden-globes-noms",
@@ -1823,7 +2081,8 @@ window.TCR = {
       "headline": "Golden Globe nominations: Zendaya twice, plus Ayo Edebiri, Sterling K. Brown and Jamie Foxx",
       "dek": "Nominations came out Monday. Zendaya is up for \"The Drama\" and \"Euphoria,\" Ayo Edebiri for \"The Bear,\" Sterling K. Brown for \"Paradise\" and Chase Infiniti for \"The Testaments.\" Jamie Foxx, Wanda Sykes and Trevor Noah are nominated for stand-up, and Michael Abels for the score of \"Behemoth!\" Nikki Glaser hosts on Sunday, Jan. 10.",
       "source": "theGrio, Dec 7",
-      "url": "https://thegrio.com/2026/12/07/zendaya-ayo-edebiri-sterling-k-brown-among-black-nominees-at-the-2027-golden-globes/"
+      "url": "https://thegrio.com/2026/12/07/zendaya-ayo-edebiri-sterling-k-brown-among-black-nominees-at-the-2027-golden-globes/",
+      "removed": true
     },
     {
       "id": "duvernay-14th",
@@ -2110,7 +2369,8 @@ window.TCR = {
       "headline": "'Children of Blood and Bone' world premiere lands in Lagos, Nigeria, ahead of January release",
       "dek": "Paramount held the world premiere of 'Children of Blood and Bone,' Gina Prince-Bythewood's film of Tomi Adeyemi's bestselling novel, in Lagos on December 8. That starts the film's promotional tour. Cast members expected included Thuso Mbedu, Amandla Stenberg, Damson Idris, Tosin Cole and Idris Elba. The film opens in U.S. theaters January 15, 2027.",
       "source": "theGrio, Dec 8",
-      "url": "https://thegrio.com/2026/12/08/children-of-blood-and-bone-world-premiere-lagos/"
+      "url": "https://thegrio.com/2026/12/08/children-of-blood-and-bone-world-premiere-lagos/",
+      "removed": true
     },
     {
       "id": "don-toliver-nitrous",
@@ -2126,7 +2386,8 @@ window.TCR = {
       "headline": "Don Toliver's \"NITROUS\" gets his biggest Spotify opening day, and he makes his SNL debut",
       "dek": "The chart account Kurrco on X put the album at 33.4 million first-day Spotify streams, his biggest opening day on Spotify, with all 16 tracks on the Global Spotify chart, HotNewHipHop reports. He made his \"Saturday Night Live\" debut Dec. 5, performing \"VOGUE\" and \"E85.\" Billboard's chart position isn't out yet.",
       "source": "HotNewHipHop, Dec 6, with HipHopWired",
-      "url": "https://www.hotnewhiphop.com/1017819-don-toliver-nitrous-charts-career-record"
+      "url": "https://www.hotnewhiphop.com/1017819-don-toliver-nitrous-charts-career-record",
+      "removed": true
     },
     {
       "id": "tupac-full",
@@ -2351,7 +2612,8 @@ window.TCR = {
       "headline": "San Francisco's reparations plan faces a court ruling due by Jan. 6",
       "dek": "A San Francisco Superior Court judge is expected to rule by Jan. 6 on whether the city may create a fund for its reparations work, in a February 2026 suit by the Californians for Equal Rights Foundation and two residents. The 2023 advisory plan proposed one-time $5 million payments to eligible Black residents, but the fund the city created in December 2025 holds no money, and Supervisor Shamann Walton, the plan's main champion, terms out in January.",
       "source": "The San Francisco Focal, Dec 4",
-      "url": "https://focalnews.org/san-francisco-ca/politics/san-franciscos-landmark-reparations-plan-faces-make-or-break-court-ruling"
+      "url": "https://focalnews.org/san-francisco-ca/politics/san-franciscos-landmark-reparations-plan-faces-make-or-break-court-ruling",
+      "removed": true
     },
     {
       "id": "evanston-town-hall",
@@ -2366,7 +2628,8 @@ window.TCR = {
       "headline": "Evanston town hall takes on the legal fight over its reparations program",
       "dek": "Speakers at a Thursday town hall at Second Baptist Church talked about the lawsuits and public pushback. Evanston's restorative housing program has paid out $7.3 million since 2021, and in October a judge let the Justice Department join Judicial Watch's suit against it. Tulsa City Councilor Vanessa Hall-Harper said the conversation \"also needs to begin with responsibility.\"",
       "source": "Evanston RoundTable, Dec 4",
-      "url": "https://evanstonroundtable.com/2026/12/04/reparations-advocates-talk-legal-and-public-pushback-at-town-hall/"
+      "url": "https://evanstonroundtable.com/2026/12/04/reparations-advocates-talk-legal-and-public-pushback-at-town-hall/",
+      "removed": true
     },
     {
       "id": "stpaul-status",
@@ -2381,7 +2644,8 @@ window.TCR = {
       "headline": "St. Paul's reparations commission has five open seats and no payment plan yet",
       "dek": "The commission has not adopted a reparations model, eligibility rules, a dollar figure or payments, and 5 of its 11 seats are open, with applications closing in mid-December. The city budgeted $250,000 in 2025 and accepted a $100,000 gift from Unity Church-Unitarian, which Chair Trahern Crews called \"an act of accountability.\"",
       "source": "Minnesota Spokesman-Recorder, Dec 3",
-      "url": "https://spokesman-recorder.com/2026/12/03/st-paul-reparations-commission-where-things-stand/"
+      "url": "https://spokesman-recorder.com/2026/12/03/st-paul-reparations-commission-where-things-stand/",
+      "removed": true
     },
     {
       "id": "hr40-pressley",
@@ -2397,7 +2661,8 @@ window.TCR = {
       "headline": "Pressley plans to bring back H.R. 40 on the new Congress's first day",
       "dek": "Rep. Ayanna Pressley plans to reintroduce the reparations study bill on Jan. 3, 2027, after Democrats won both chambers in November, the Amsterdam News reports. Advocates want the Judiciary Committee to move fast: \"There should be a markup immediately in the month of February,\" said Dreisen Heath of the Why We Can't Wait campaign. They are also pressing Hakeem Jeffries to schedule a floor vote. The article says any bill that passes faces an almost certain veto from President Trump.",
       "source": "New York Amsterdam News, Dec 3",
-      "url": "https://amsterdamnews.com/news/2026/12/03/will-a-slavery-reparations-bill-finally-move-through-incoming-congress/"
+      "url": "https://amsterdamnews.com/news/2026/12/03/will-a-slavery-reparations-bill-finally-move-through-incoming-congress/",
+      "removed": true
     },
     {
       "id": "1890-project",
@@ -2426,7 +2691,8 @@ window.TCR = {
       "headline": "SEC sues Uncle Nearest founders as federal fraud case moves ahead",
       "dek": "The Securities and Exchange Commission has also sued Fawn Weaver, Keith Weaver and former chief financial officer Michael Senzaki, theGrio reported Wednesday; the civil complaint was filed Monday, the day the criminal indictment was unsealed. The SEC alleges the company raised more than $136 million from investors, many of them Black retail investors, while reporting more than $275 million in revenue for 2019 through 2024 when sales records showed less than half that. The agency is seeking civil penalties, injunctions and bans on the three serving as company officers or directors. The Weavers are charged, not convicted, and the SEC's claims are unproven; Senzaki has pleaded guilty and is cooperating, according to the Justice Department. In the criminal case, federal prosecutors in Manhattan say the Weavers defrauded investors and lenders of more than $250 million; Fawn Weaver was released Monday after a hearing in Dallas and her lawyer says she is not guilty, CNBC reports.",
       "source": "theGrio, Dec 9, with CNBC, Dec 7",
-      "url": "https://thegrio.com/2026/12/09/fawn-weaver-keith-weaver-sec-lawsuit/"
+      "url": "https://thegrio.com/2026/12/09/fawn-weaver-keith-weaver-sec-lawsuit/",
+      "removed": true
     },
     {
       "id": "essence-fest-cities-bid-after-new-orleans",
@@ -2457,7 +2723,8 @@ window.TCR = {
       "headline": "Black owners run 3.7% of U.S. businesses with employees but 14.7% of solo firms, Census data shows",
       "dek": "U.S. Census Bureau data for 2024 shows about 220,000 Black-owned businesses with employees, 3.7% of the national total, with $287.1 billion in receipts. White-owned employer firms number 4.7 million, with $18.5 trillion in receipts. Black owners are far better represented among businesses with no employees: 4.7 million firms, or 14.7%, with $138.3 billion in receipts.",
       "source": "Journal of Blacks in Higher Education, Dec 7",
-      "url": "https://jbhe.com/2026/12/black-business-owners-are-significantly-better-represented-at-nonemployer-firms-than-employer-firms/"
+      "url": "https://jbhe.com/2026/12/black-business-owners-are-significantly-better-represented-at-nonemployer-firms-than-employer-firms/",
+      "removed": true
     },
     {
       "id": "jordan-assist",
@@ -2473,7 +2740,8 @@ window.TCR = {
       "headline": "Michael Jordan gives $20 million to look after the players who came before",
       "dek": "\"The Jordan Assist,\" announced Monday by the NBA and the players' union, goes into the NBA Players Legacy Fund. It helps former NBA and ABA players with three or more seasons, theGrio reports, who face medical or money hardship or a career change, and pays for health screenings and mental health support. Jordan said it is about \"making sure they know their contributions are valued and they haven't been forgotten.\"",
       "source": "theGrio and Andscape, Dec 7",
-      "url": "https://thegrio.com/2026/12/07/michael-jordan-donates-20-million-to-support-former-nba-and-aba-players/"
+      "url": "https://thegrio.com/2026/12/07/michael-jordan-donates-20-million-to-support-former-nba-and-aba-players/",
+      "removed": true
     },
     {
       "id": "optus-mf",
@@ -2551,7 +2819,8 @@ window.TCR = {
       "headline": "Roscoe's House of Chicken 'N Waffles suspends operations at all six locations",
       "dek": "The 51-year-old chain, founded by Herb Hudson in Long Beach in 1975, closed \"until further notice\" and gave no reason. \"This is one of the hardest announcements we've ever had to make,\" the company said. NBC LA reports hundreds of workers are affected. Robin Garrett, an Anaheim server for 11 years, told CBS that she and some coworkers have not received their last two paychecks: \"The bills don't stop.\"",
       "source": "theGrio, Dec 6, with NBC LA and CBS Los Angeles",
-      "url": "https://thegrio.com/2026/12/06/roscoes-house-chicken-waffles-suspends-operations/"
+      "url": "https://thegrio.com/2026/12/06/roscoes-house-chicken-waffles-suspends-operations/",
+      "removed": true
     },
     {
       "id": "sf-black-holiday-market",
@@ -2675,7 +2944,8 @@ window.TCR = {
       "headline": "Kimani Toussaint named interim dean of Brown University's School of Engineering",
       "dek": "Kimani Toussaint, a Brown professor since 2019 and senior associate dean for research, becomes interim dean of Brown's School of Engineering on Jan. 1.",
       "source": "Journal of Blacks in Higher Education, Dec 7",
-      "url": "https://jbhe.com/2026/12/kimani-toussaint-to-lead-the-brown-university-school-of-engineering/"
+      "url": "https://jbhe.com/2026/12/kimani-toussaint-to-lead-the-brown-university-school-of-engineering/",
+      "removed": true
     },
     {
       "id": "john-a-peoples-jackson-state-president-dies",
@@ -2690,7 +2960,8 @@ window.TCR = {
       "headline": "John A. Peoples Jr., Jackson State's first alumnus president, dies at 100",
       "dek": "John A. Peoples Jr., who led Jackson State University as its sixth president from 1967 to 1984, died Nov. 26 at age 100. He was the first JSU graduate to lead the school, and under him enrollment grew from about 2,200 to about 7,800 students across five schools, with degrees up to the doctorate. He was a Montford Point Marine and earned his master's and Ph.D. at the University of Chicago.",
       "source": "Journal of Blacks in Higher Education, Dec 8",
-      "url": "https://jbhe.com/2026/12/in-memoriam-john-a-peoples-jr-1926-2026/"
+      "url": "https://jbhe.com/2026/12/in-memoriam-john-a-peoples-jr-1926-2026/",
+      "removed": true
     },
     {
       "id": "melissa-burt-ams",
@@ -2705,7 +2976,8 @@ window.TCR = {
       "headline": "Melissa Burt is the first Black woman elected to lead the American Meteorological Society",
       "dek": "The Colorado State associate professor was named president-elect of the society, founded in 1919. She serves as president-elect starting in January and as president in 2028. \"I'm deeply honored to have been named AMS president-elect,\" she said.",
       "source": "The Journal of Blacks in Higher Education, Dec 7",
-      "url": "https://jbhe.com/2026/12/melissa-burt-is-the-first-black-woman-elected-president-of-the-american-meteorological-society/"
+      "url": "https://jbhe.com/2026/12/melissa-burt-is-the-first-black-woman-elected-president-of-the-american-meteorological-society/",
+      "removed": true
     },
     {
       "id": "texas-sb17-report",
@@ -2721,7 +2993,8 @@ window.TCR = {
       "headline": "After Texas banned DEI offices, acceptance and enrollment rates for Black students fell",
       "dek": "A Texas Higher Education Coordinating Board study of the law, SB 17, compares 2022 with 2025. The acceptance rate for Black applicants at public universities fell from 84% to 79%, and the share of accepted Black students who enrolled at four-year schools fell from 56% to 45%. The six-year graduation rate held at 51%.",
       "source": "The Journal of Blacks in Higher Education, Dec 7",
-      "url": "https://jbhe.com/2026/12/an-update-on-african-americans-persistence-and-completion-rates-at-texas-colleges-and-universities/"
+      "url": "https://jbhe.com/2026/12/an-update-on-african-americans-persistence-and-completion-rates-at-texas-colleges-and-universities/",
+      "removed": true
     },
     {
       "id": "scstate-freewoods",
