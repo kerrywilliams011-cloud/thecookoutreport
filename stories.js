@@ -71,7 +71,7 @@ window.TCR = {
   "sponsors": {},
   "paidLinks": false,
   "edition": "Monday, December 14, 2026",
-  "updated": "Dec 14, 2026 · 5:30 PM PT",
+  "updated": "Dec 14, 2026 · 6:49 PM PT",
   "status": "Every story names its source",
   "slides": [
     "dionne-warwick-retires-from-stage",
@@ -175,50 +175,56 @@ window.TCR = {
     }
   ],
   "episode": {
-    "story": "prairie-view-wins-2026-celebration-bowl",
-    "note": "The Daily Plate, Ep 11, the weekend edition: Prairie View wins the Celebration Bowl, Garfield sits out, J. Cole in Johannesburg and more. Then the six Shorts and Saturday's Garfield special. Every source is named in the stories below.",
+    "story": "dionne-warwick-retires-from-stage",
+    "note": "The Daily Plate, Ep 12: Dionne Warwick retires from the stage, the NAACP sues over the census, Lisa Cook's hearing and more. Then the six Shorts, the weekend episode and the Garfield special. Every source is named in the stories below.",
     "videos": [
       {
-        "id": "0QCK2SpCtOg",
-        "title": "The Daily Plate, Ep 11: Prairie View Wins It All, Garfield Sits Out, J. Cole in Johannesburg",
-        "length": "3:53",
+        "id": "p8FalhzoG4Y",
+        "title": "The Daily Plate, Ep 12: Dionne Warwick Retires, NAACP Sues Over the Census, Lisa Cook Hearing",
+        "length": "3:36",
         "label": "Full episode · The Daily Plate"
       },
       {
-        "id": "zOb29RqImu0",
-        "title": "Prairie View Gets Its Revenge and Wins the Celebration Bowl, 51-34",
-        "short": true,
-        "length": "0:40"
-      },
-      {
-        "id": "3eDpl2Kf4G0",
-        "title": "Garfield Sits Out Against No. 3 Rainier Beach, and the District Calls a Forfeit",
-        "short": true,
-        "length": "0:44"
-      },
-      {
-        "id": "FRCK9hnEmho",
-        "title": "J. Cole Sells Out a 75,000-Seat Stadium in Johannesburg",
-        "short": true,
-        "length": "0:30"
-      },
-      {
-        "id": "Xuv7nhYbhLM",
-        "title": "Usher and Chris Brown Crown Each Other “King of R&B”",
-        "short": true,
-        "length": "0:31"
-      },
-      {
-        "id": "eawnPzeZ1z0",
-        "title": "Shedeur Sanders Goes 30 for 33 as the Browns Beat the Falcons",
+        "id": "lSVrK1jOQqA",
+        "title": "Dionne Warwick Is Retiring From the Stage at 86",
         "short": true,
         "length": "0:32"
       },
       {
-        "id": "pSrH5vbeBlI",
-        "title": "Louisiana's Former Majority-Black District Goes Republican",
+        "id": "IOVhTBdnJic",
+        "title": "The NAACP Sues Over a Plan to Drop Race From the Census",
         "short": true,
-        "length": "0:35"
+        "length": "0:36"
+      },
+      {
+        "id": "9hv0QpPaWnI",
+        "title": "The White House Held a Hearing on Firing Lisa Cook. She Didn't Attend.",
+        "short": true,
+        "length": "0:36"
+      },
+      {
+        "id": "3djCPTzTJ40",
+        "title": "Bryce Young Throws 4 Touchdowns as the Panthers Drop 52 on the Saints",
+        "short": true,
+        "length": "0:28"
+      },
+      {
+        "id": "erngsKiJO_8",
+        "title": "DeSean Jackson vs. Michael Vick, Round 3, Is Set for 2027",
+        "short": true,
+        "length": "0:39"
+      },
+      {
+        "id": "uAJ5oZtYXAU",
+        "title": "Don Toliver's Nitrous Debuts at No. 1 With 207,000 Units",
+        "short": true,
+        "length": "0:33"
+      },
+      {
+        "id": "0QCK2SpCtOg",
+        "title": "The Daily Plate, Ep 11: Prairie View Wins It All, Garfield Sits Out, J. Cole in Johannesburg",
+        "length": "3:53",
+        "label": "Weekend episode · The Daily Plate"
       },
       {
         "id": "ys0Wj7UXsdI",
