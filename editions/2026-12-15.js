@@ -71,31 +71,31 @@ window.TCR = {
   "sponsors": {},
   "paidLinks": false,
   "edition": "Tuesday, December 15, 2026",
-  "updated": "Dec 15, 2026 · 7:41 PM PT",
+  "updated": "Dec 16, 2026 · 12:04 AM PT",
   "status": "Every story names its source",
   "slides": [
+    "tiffany-henyard-indicted",
     "jeffries-the-bloc-speaker-vote",
     "usher-chris-brown-rb-tour-450-million",
     "harris-leads-2028-nbc-poll",
     "jalen-brunson-ap-male-athlete-2026",
     "keke-palmer-hosts-2027-actor-awards",
     "maxine-waters-financial-services-chair",
-    "scott-colom-hiram-revels-plaza",
-    "garfield-protest-rainier-beach-brandon-roy"
+    "scott-colom-hiram-revels-plaza"
   ],
   "ticker": [
+    "tiffany-henyard-indicted",
     "swac-tv-w-womens-sports-app",
     "jeezy-metro-boomin-abominable",
     "once-upon-a-time-in-harlem-oscar-shortlist",
-    "erick-hunter-morgan-state-pro-bowl-ballot",
-    "j-cole-top-rap-tour-2026"
+    "erick-hunter-morgan-state-pro-bowl-ballot"
   ],
   "top5": [
+    "tiffany-henyard-indicted",
     "jeffries-the-bloc-speaker-vote",
     "usher-chris-brown-rb-tour-450-million",
     "queens-hospital-unauthorized-study",
-    "jalen-brunson-ap-male-athlete-2026",
-    "garfield-protest-rainier-beach-brandon-roy"
+    "jalen-brunson-ap-male-athlete-2026"
   ],
   "movieNight": {
     "sub": "Independent films by Black American filmmakers, all made in the last five years, and where to watch each one.",
@@ -236,6 +236,21 @@ window.TCR = {
   },
   "stories": [
     {
+      "id": "tiffany-henyard-indicted",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Dolton_Municipal_Building_%284534670751%29.jpg/330px-Dolton_Municipal_Building_%284534670751%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "The Dolton, Illinois, municipal building",
+      "credit": "vxla / Wikimedia Commons · CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Dolton_Municipal_Building_(4534670751).jpg",
+      "section": "The Culture",
+      "size": "lead",
+      "label": "Confirmed · U.S. Attorney's Office · charged, not convicted",
+      "headline": "Tiffany Henyard, the ex-mayor critics called the worst in America, is indicted on federal charges",
+      "dek": "Federal prosecutors in Chicago unsealed an indictment Tuesday charging Tiffany Henyard, the former mayor of Dolton, Illinois, with conspiracy and theft of government funds. Her boyfriend, Kamal Woods, is charged with her and faces a separate tax case. Prosecutors say public money paid for out-of-state trips with no legitimate government purpose, a \"Glam Squad\" for her hair, makeup and wardrobe, and that a $10,000 Thornton Township donation to her foundation was turned to their own use. ABC7 Chicago, citing the 11-count indictment, reports about $40,891 in vehicle reimbursements and about $8,822 for the Glam Squad. Both were arrested in Georgia and released, and are due in federal court in Chicago on Jan. 5, WGN reports. These are charges, not convictions, and both are presumed innocent. Her attorney, Beau Brindley, told WGN she \"looks forward to proving her innocence in court.\" She once called herself the \"super mayor,\" NBC Chicago reports; \"worst mayor in America\" is her critics' name for her, per Fox News.",
+      "source": "U.S. Attorney's Office, Northern District of Illinois, Dec 15; ABC7 Chicago, WGN, NBC Chicago and Fox News",
+      "url": "https://www.justice.gov/usao-ndil/pr/former-mayor-dolton-ill-indicted-federal-charges-allegedly-embezzling-government-funds",
+      "short": "Tiffany Henyard indicted"
+    },
+    {
       "id": "jeffries-the-bloc-speaker-vote",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg/330px-Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "alt": "Hakeem Jeffries, official House portrait",
@@ -243,7 +258,7 @@ window.TCR = {
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Rep-Hakeem-Jeffries-Official-Portrait_(cropped).jpg",
       "pos": "50% 20%",
       "section": "The Culture",
-      "size": "lead",
+      "size": "card",
       "label": "Reported · theGrio",
       "headline": "Seven progressive holdouts now say they will vote Hakeem Jeffries in as Speaker",
       "dek": "Seven incoming progressive Democrats who opposed Hakeem Jeffries in last month's caucus vote said Tuesday they will back him when the House elects its next Speaker on Jan. 3, theGrio reports, citing a joint statement first reported by Politico. He is in line to become the first Black Speaker of the House. \"We know power concedes nothing without a demand,\" the group, known as The Bloc, said, pointing to commitments on Medicare for All, a higher minimum wage, recovering $75 billion in ICE funding and overturning Citizens United. Jeffries won the November caucus vote 251-11.",
