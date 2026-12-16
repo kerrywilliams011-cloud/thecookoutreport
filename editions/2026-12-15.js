@@ -71,7 +71,7 @@ window.TCR = {
   "sponsors": {},
   "paidLinks": false,
   "edition": "Tuesday, December 15, 2026",
-  "updated": "Dec 15, 2026 · 2:15 PM PT",
+  "updated": "Dec 15, 2026 · 7:41 PM PT",
   "status": "Every story names its source",
   "slides": [
     "jeffries-the-bloc-speaker-vote",
@@ -175,56 +175,56 @@ window.TCR = {
     }
   ],
   "episode": {
-    "story": "dionne-warwick-retires-from-stage",
-    "note": "The Daily Plate, Ep 12: Dionne Warwick retires from the stage, the NAACP sues over the census, Lisa Cook's hearing and more. Then the six Shorts, the weekend episode and the Garfield special. Every source is named in the stories below.",
+    "story": "jeffries-the-bloc-speaker-vote",
+    "note": "The Daily Plate, Ep 13: Jeffries gets the votes, Usher and Chris Brown's reported $450 million tour, Jalen Brunson's award and more. Then the six Shorts, Monday's episode and the Garfield special. Every source is named in the stories below.",
     "videos": [
       {
-        "id": "p8FalhzoG4Y",
-        "title": "The Daily Plate, Ep 12: Dionne Warwick Retires, NAACP Sues Over the Census, Lisa Cook Hearing",
-        "length": "3:36",
+        "id": "04eDnM1uV6k",
+        "title": "The Daily Plate, Ep 13: Jeffries Gets the Votes, Usher & Chris Brown's $450M Tour, Jalen Brunson",
+        "length": "4:02",
         "label": "Full episode · The Daily Plate"
       },
       {
-        "id": "lSVrK1jOQqA",
-        "title": "Dionne Warwick Is Retiring From the Stage at 86",
+        "id": "7r7ado7CgVM",
+        "title": "Usher and Chris Brown's Tour Reportedly Made $450 Million",
         "short": true,
-        "length": "0:32"
+        "length": "0:31"
       },
       {
-        "id": "IOVhTBdnJic",
-        "title": "The NAACP Sues Over a Plan to Drop Race From the Census",
+        "id": "uOATcGlwOTY",
+        "title": "Hakeem Jeffries in Line to Be First Black Speaker",
         "short": true,
-        "length": "0:36"
+        "length": "0:40"
       },
       {
-        "id": "9hv0QpPaWnI",
-        "title": "The White House Held a Hearing on Firing Lisa Cook. She Didn't Attend.",
-        "short": true,
-        "length": "0:36"
-      },
-      {
-        "id": "3djCPTzTJ40",
-        "title": "Bryce Young Throws 4 Touchdowns as the Panthers Drop 52 on the Saints",
-        "short": true,
-        "length": "0:28"
-      },
-      {
-        "id": "erngsKiJO_8",
-        "title": "DeSean Jackson vs. Michael Vick, Round 3, Is Set for 2027",
-        "short": true,
-        "length": "0:39"
-      },
-      {
-        "id": "uAJ5oZtYXAU",
-        "title": "Don Toliver's Nitrous Debuts at No. 1 With 207,000 Units",
+        "id": "9jaU0bdIjjo",
+        "title": "Kamala Harris Leads the 2028 Democratic Poll",
         "short": true,
         "length": "0:33"
       },
       {
-        "id": "0QCK2SpCtOg",
-        "title": "The Daily Plate, Ep 11: Prairie View Wins It All, Garfield Sits Out, J. Cole in Johannesburg",
-        "length": "3:53",
-        "label": "Weekend episode · The Daily Plate"
+        "id": "g1jzZJn58bU",
+        "title": "Jalen Brunson Beats Messi for AP Athlete of the Year",
+        "short": true,
+        "length": "0:27"
+      },
+      {
+        "id": "cR_WMnHiJes",
+        "title": "Keke Palmer Is Hosting the 2027 Actor Awards",
+        "short": true,
+        "length": "0:31"
+      },
+      {
+        "id": "m9U1bV2oJrg",
+        "title": "Queens Hospital Under Fire Over Unauthorized Study",
+        "short": true,
+        "length": "0:41"
+      },
+      {
+        "id": "p8FalhzoG4Y",
+        "title": "The Daily Plate, Ep 12: Dionne Warwick Retires, NAACP Sues Over the Census, Lisa Cook Hearing",
+        "length": "3:36",
+        "label": "Monday's episode · The Daily Plate"
       },
       {
         "id": "ys0Wj7UXsdI",
