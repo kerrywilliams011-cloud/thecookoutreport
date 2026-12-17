@@ -176,8 +176,20 @@ window.TCR = {
   ],
   "episode": {
     "story": "jeffries-the-bloc-speaker-vote",
-    "note": "The Daily Plate, Ep 13: Jeffries gets the votes, Usher and Chris Brown's reported $450 million tour, Jalen Brunson's award and more. Then the six Shorts, Monday's episode and the Garfield special. Every source is named in the stories below.",
+    "note": "First, our special report on the Tiffany Henyard indictment, and its Short. Then The Daily Plate, Ep 13: Jeffries gets the votes, Usher and Chris Brown's reported $450 million tour, Jalen Brunson's award and more. Then the six Shorts, Monday's episode and the Garfield special. Every source is named in the stories below.",
     "videos": [
+      {
+        "id": "hF_cXpX5dpg",
+        "title": "Tiffany Henyard Indicted: What the Feds Say \"America's Worst Mayor\" Spent",
+        "length": "2:58",
+        "label": "Special Report · Charged, not convicted"
+      },
+      {
+        "id": "RU5PdBehfDc",
+        "title": "Tiffany Henyard Indicted: What the Feds Say She Spent",
+        "short": true,
+        "length": "0:46"
+      },
       {
         "id": "04eDnM1uV6k",
         "title": "The Daily Plate, Ep 13: Jeffries Gets the Votes, Usher & Chris Brown's $450M Tour, Jalen Brunson",
