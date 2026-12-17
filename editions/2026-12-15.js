@@ -176,8 +176,104 @@ window.TCR = {
   ],
   "episode": {
     "story": "jeffries-the-bloc-speaker-vote",
-    "note": "First, our special report on the Tiffany Henyard indictment, and its Short. Then The Daily Plate, Ep 13: Jeffries gets the votes, Usher and Chris Brown's reported $450 million tour, Jalen Brunson's award and more. Then the six Shorts, Monday's episode and the Garfield special. Every source is named in the stories below.",
+    "note": "The Daily Plate, Ep 14: Justice Jackson stands alone, the Sonics get close to coming home, Beyoncé and Jay-Z and more, with 15 Shorts. Its sources are listed with the video on YouTube. Then our special report on the Tiffany Henyard indictment, and its Short. Then The Daily Plate, Ep 13: Jeffries gets the votes, Usher and Chris Brown's reported $450 million tour, Jalen Brunson's award and more. Then the six Shorts, Monday's episode and the Garfield special. Every source is named in the stories below.",
     "videos": [
+      {
+        "id": "Y8oBUo8eKGk",
+        "title": "The Daily Plate, Ep 14: Justice Jackson Stands Alone, Sonics Close to Coming Home, Beyoncé and Jay-Z",
+        "length": "3:34",
+        "label": "Wednesday's episode · The Daily Plate"
+      },
+      {
+        "id": "Q87-yIU4y0M",
+        "title": "Garfield Basketball Gets Probation and 5 Forfeits",
+        "short": true,
+        "length": "0:30"
+      },
+      {
+        "id": "6tYF6YMBdY4",
+        "title": "Sonics Close to Coming Home at $8 Billion",
+        "short": true,
+        "length": "0:33"
+      },
+      {
+        "id": "n3l5cFQSCYI",
+        "title": "Keke Palmer Presses Justin Timberlake About Janet",
+        "short": true,
+        "length": "0:27"
+      },
+      {
+        "id": "KKDWRR4iaW8",
+        "title": "Report: Beyoncé Joining Jay-Z at the Super Bowl",
+        "short": true,
+        "length": "0:26"
+      },
+      {
+        "id": "HXct4dDEA60",
+        "title": "Floyd Mayweather Sues 50 Cent Over Instagram Post",
+        "short": true,
+        "length": "0:27"
+      },
+      {
+        "id": "ftR7L1d0wQY",
+        "title": "Justice Jackson Dissents Alone on Alabama's Map",
+        "short": true,
+        "length": "0:33"
+      },
+      {
+        "id": "eML0PmlN1U8",
+        "title": "They Cleared a Black Town. Now a Call for Reparations",
+        "short": true,
+        "length": "0:37"
+      },
+      {
+        "id": "rv7iYVYoA2s",
+        "title": "Shedeur Sanders: \"I've Never Been No Underdog\"",
+        "short": true,
+        "length": "0:25"
+      },
+      {
+        "id": "TuA8kPhMb9k",
+        "title": "Keisha Lance Bottoms Didn't Believe Her Dad's Beatles Story",
+        "short": true,
+        "length": "0:31"
+      },
+      {
+        "id": "spMdu-Ap1zY",
+        "title": "\"Michael\" Actor Says He's Struggling Financially",
+        "short": true,
+        "length": "0:31"
+      },
+      {
+        "id": "pX_XR2AUCQA",
+        "title": "Doechii and TDE Respond to Gotye's Lawsuit",
+        "short": true,
+        "length": "0:29"
+      },
+      {
+        "id": "3BPnlYSqrWw",
+        "title": "Regina King Still Gets Lowball Offers",
+        "short": true,
+        "length": "0:26"
+      },
+      {
+        "id": "EdL079bHyFk",
+        "title": "Titans Rookie Carnell Tate Kept the Receipts",
+        "short": true,
+        "length": "0:24"
+      },
+      {
+        "id": "7A4ZrEwxDo8",
+        "title": "Senator-Elect on Reparations: \"Yes, I Absolutely Do\"",
+        "short": true,
+        "length": "0:33"
+      },
+      {
+        "id": "DlqaHoL8kVQ",
+        "title": "Druski Brings The Rock to Coulda Been Records",
+        "short": true,
+        "length": "0:27"
+      },
       {
         "id": "hF_cXpX5dpg",
         "title": "Tiffany Henyard Indicted: What the Feds Say \"America's Worst Mayor\" Spent",
