@@ -175,9 +175,51 @@ window.TCR = {
     }
   ],
   "episode": {
-    "story": "jeffries-the-bloc-speaker-vote",
-    "note": "The Daily Plate, Ep 14: Justice Jackson stands alone, the Sonics get close to coming home, Beyoncé and Jay-Z and more, with 15 Shorts. Then our special report on the Tiffany Henyard indictment, and its Short. Then The Daily Plate, Ep 13: Jeffries gets the votes, Usher and Chris Brown's reported $450 million tour, Jalen Brunson's award and more. Then the six Shorts, Monday's episode and the Garfield special. Every source is named in the stories below.",
+    "story": "harris-25-dollar-minimum-wage",
+    "note": "The Daily Plate, Ep 15: Kamala Harris backs a $25 minimum wage, Trump objects to Jesse Jackson Park, Big Freedia sues Lizzo and more, with six Shorts. Then Wednesday's Ep 14, the Tiffany Henyard special and earlier videos. Every source is named in the stories below.",
     "videos": [
+      {
+      "id": "0pZ8XJV1bMk",
+      "title": "The Daily Plate, Ep 15: Harris Backs $25, Trump vs. Jesse Jackson Park, Big Freedia Sues Lizzo",
+      "length": "2:30",
+      "label": "Thursday's episode · The Daily Plate"
+     },
+      {
+      "id": "JbctVkMX0Y0",
+      "title": "Kamala Harris Backs a $25 Minimum Wage",
+      "short": true,
+      "length": "0:39"
+     },
+      {
+      "id": "PLzt3QX6uyM",
+      "title": "Trump Says No to Jesse Jackson Park",
+      "short": true,
+      "length": "0:38"
+     },
+      {
+      "id": "yNqAd_EZLaM",
+      "title": "Big Freedia Sues Lizzo",
+      "short": true,
+      "length": "0:35"
+     },
+      {
+      "id": "W2NVWDr6Gts",
+      "title": "Brandy Apologizes, Then Draws the Line",
+      "short": true,
+      "length": "0:35"
+     },
+      {
+      "id": "kYjZpYqHNhA",
+      "title": "Her Son Was a Regular at Her Bakery",
+      "short": true,
+      "length": "0:38"
+     },
+      {
+      "id": "JZXeg2ECTiw",
+      "title": "Seattle Is Buying Sonics Gear Like Never Before",
+      "short": true,
+      "length": "0:35"
+     },
       {
         "id": "Y8oBUo8eKGk",
         "title": "The Daily Plate, Ep 14: Justice Jackson Stands Alone, Sonics Close to Coming Home, Beyoncé and Jay-Z",
