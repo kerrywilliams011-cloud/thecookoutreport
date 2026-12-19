@@ -175,9 +175,51 @@ window.TCR = {
     }
   ],
   "episode": {
-    "story": "harris-25-dollar-minimum-wage",
-    "note": "The Daily Plate, Ep 15: Kamala Harris backs a $25 minimum wage, Trump objects to Jesse Jackson Park, Big Freedia sues Lizzo and more, with six Shorts. Then Wednesday's Ep 14, the Tiffany Henyard special and earlier videos. Every source is named in the stories below.",
+    "story": "stevie-wonder-mlk-day-hulu-documentary",
+    "note": "The Daily Plate, Ep 16: Stevie Wonder's MLK Day documentary, Serena Williams back on top of Forbes' list, Jeezy's song for Keisha Lance Bottoms and more, with six Shorts. Then Thursday's Ep 15, Wednesday's Ep 14 and earlier videos. Every source is named in the stories below.",
     "videos": [
+      {
+      "id": "hFe8PplrUxE",
+      "title": "The Daily Plate, Ep 16: Stevie Wonder's MLK Day Story, Serena Back on Top, Jeezy's Song for Bottoms",
+      "length": "3:19",
+      "label": "Friday's episode · The Daily Plate"
+     },
+      {
+      "id": "UCNjZc-QthU",
+      "title": "Stevie Wonder's MLK Day Story Is Coming to Hulu",
+      "short": true,
+      "length": "0:31"
+     },
+      {
+      "id": "btEK6IHfBPE",
+      "title": "Serena Williams Is Back at No. 1 on Forbes' List",
+      "short": true,
+      "length": "0:29"
+     },
+      {
+      "id": "-WlCMtogkng",
+      "title": "Jeezy Wrote a Song for Keisha Lance Bottoms",
+      "short": true,
+      "length": "0:29"
+     },
+      {
+      "id": "ux02wICLab4",
+      "title": "The New Sonics Could Get a Top-5 Pick",
+      "short": true,
+      "length": "0:33"
+     },
+      {
+      "id": "1yo8F0CnI3E",
+      "title": "Winston Duke on Chadwick Boseman: \"Hold Him a Little Longer\"",
+      "short": true,
+      "length": "0:26"
+     },
+      {
+      "id": "aNulJ60FJmA",
+      "title": "Freedom Rider Robert Singleton Dies at 90",
+      "short": true,
+      "length": "0:39"
+     },
       {
       "id": "0pZ8XJV1bMk",
       "title": "The Daily Plate, Ep 15: Harris Backs $25, Trump vs. Jesse Jackson Park, Big Freedia Sues Lizzo",
