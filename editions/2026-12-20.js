@@ -175,9 +175,51 @@ window.TCR = {
     }
   ],
   "episode": {
-    "story": "stevie-wonder-mlk-day-hulu-documentary",
-    "note": "The Daily Plate, Ep 16: Stevie Wonder's MLK Day documentary, Serena Williams back on top of Forbes' list, Jeezy's song for Keisha Lance Bottoms and more, with six Shorts. Then Thursday's Ep 15, Wednesday's Ep 14 and earlier videos. Every source is named in the stories below.",
+    "story": "aja-wilson-bam-adebayo-engaged-baby",
+    "note": "The Daily Plate, Ep 17: A'ja Wilson and Bam Adebayo's big news, Beyoncé's surprise box, Devin Haney goes 34-0 and more, with six Shorts. Then Friday's Ep 16, Thursday's Ep 15 and earlier videos. Every source is named in the stories below.",
     "videos": [
+      {
+      "id": "Asj2I2f0Uuw",
+      "title": "The Daily Plate, Ep 17: A'ja and Bam's Big News, Beyoncé's Surprise Box, Haney Goes 34-0",
+      "length": "3:24",
+      "label": "Weekend episode · The Daily Plate"
+     },
+      {
+      "id": "rC3YAd9tWIM",
+      "title": "A'ja Wilson and Bam Adebayo Are Engaged and Expecting",
+      "short": true,
+      "length": "0:32"
+     },
+      {
+      "id": "_IAMtfxW4DY",
+      "title": "Beyoncé's \"Empty\" $948 Box Came With Signed Vinyl",
+      "short": true,
+      "length": "0:30"
+     },
+      {
+      "id": "40Svg-4Utkk",
+      "title": "Devin Haney Goes 34-0 and Calls Out Ryan Garcia",
+      "short": true,
+      "length": "0:32"
+     },
+      {
+      "id": "JVc93BXBqWY",
+      "title": "Floyd Mayweather Says He Bet $1 Million Against Jake Paul",
+      "short": true,
+      "length": "0:29"
+     },
+      {
+      "id": "ezNx8eJnufc",
+      "title": "Nelly Will Headline Byron Donalds' Inauguration Concert",
+      "short": true,
+      "length": "0:29"
+     },
+      {
+      "id": "Y7NlhGjv8ug",
+      "title": "Andrew Hayes Is Free After Nearly 20 Years",
+      "short": true,
+      "length": "0:30"
+     },
       {
       "id": "hFe8PplrUxE",
       "title": "The Daily Plate, Ep 16: Stevie Wonder's MLK Day Story, Serena Back on Top, Jeezy's Song for Bottoms",
