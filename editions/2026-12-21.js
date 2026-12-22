@@ -175,9 +175,51 @@ window.TCR = {
     }
   ],
   "episode": {
-    "story": "aja-wilson-bam-adebayo-engaged-baby",
-    "note": "The Daily Plate, Ep 17: A'ja Wilson and Bam Adebayo's big news, Beyoncé's surprise box, Devin Haney goes 34-0 and more, with six Shorts. Then Friday's Ep 16, Thursday's Ep 15 and earlier videos. Every source is named in the stories below.",
+    "story": "nike-ends-kevin-durant-deal",
+    "note": "The Daily Plate, Ep 18: Nike drops Kevin Durant, Roslyn Clark Artis makes HBCU history, no Frank Ocean movie and more, with six Shorts. Then the weekend's Ep 17, Friday's Ep 16 and earlier videos. Every source is named in the stories below.",
     "videos": [
+      {
+      "id": "jf3jEVsEGQ0",
+      "title": "The Daily Plate, Ep 18: Nike Drops Kevin Durant, an HBCU Leader Makes History, No Frank Ocean Movie",
+      "length": "3:24",
+      "label": "Monday's episode · The Daily Plate"
+     },
+      {
+      "id": "Cr_3VJ9KxDs",
+      "title": "Nike Just Ended Its Deal With Kevin Durant",
+      "short": true,
+      "length": "0:29"
+     },
+      {
+      "id": "-SkORnL_bYU",
+      "title": "Roslyn Clark Artis Makes History for HBCUs",
+      "short": true,
+      "length": "0:25"
+     },
+      {
+      "id": "i3GNsYwoXn8",
+      "title": "No, Frank Ocean Is Not Dropping a Christmas Movie",
+      "short": true,
+      "length": "0:27"
+     },
+      {
+      "id": "nX1VymYQJDg",
+      "title": "Keisha Lance Bottoms Wants Georgia's Six-Week Ban Gone",
+      "short": true,
+      "length": "0:28"
+     },
+      {
+      "id": "4dY5DSBkXQg",
+      "title": "DeSantis Suspends Monique Worrell Again",
+      "short": true,
+      "length": "0:26"
+     },
+      {
+      "id": "A6hqVwgTnnk",
+      "title": "Shedeur Sanders Owns His Three Turnovers",
+      "short": true,
+      "length": "0:24"
+     },
       {
       "id": "Asj2I2f0Uuw",
       "title": "The Daily Plate, Ep 17: A'ja and Bam's Big News, Beyoncé's Surprise Box, Haney Goes 34-0",
