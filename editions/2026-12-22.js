@@ -175,9 +175,51 @@ window.TCR = {
     }
   ],
   "episode": {
-    "story": "nike-ends-kevin-durant-deal",
-    "note": "The Daily Plate, Ep 18: Nike drops Kevin Durant, Roslyn Clark Artis makes HBCU history, no Frank Ocean movie and more, with six Shorts. Then the weekend's Ep 17, Friday's Ep 16 and earlier videos. Every source is named in the stories below.",
+    "story": "50-cent-shyne-pardoned-hochul",
+    "note": "The Daily Plate, Ep 19: 50 Cent and Shyne pardoned, LeBron and Nike, Mariah makes history and more, with six Shorts. Then Monday's Ep 18, the weekend's Ep 17 and earlier videos. Every source is named in the stories below.",
     "videos": [
+      {
+      "id": "2f18vdOxks0",
+      "title": "The Daily Plate, Ep 19: 50 Cent and Shyne Pardoned, LeBron and Nike, Mariah Makes History",
+      "length": "4:02",
+      "label": "Tuesday's episode · The Daily Plate"
+     },
+      {
+      "id": "j0IagAb8HmU",
+      "title": "50 Cent and Shyne Get Pardons for Christmas",
+      "short": true,
+      "length": "0:37"
+     },
+      {
+      "id": "bmCtdUNSFC8",
+      "title": "LeBron Expected to Back Out of the League That Cost K.D. His Nike Deal",
+      "short": true,
+      "length": "0:30"
+     },
+      {
+      "id": "V0pBeH4ixXw",
+      "title": "Harvard Law's Black First-Years Fell From 50 to 23",
+      "short": true,
+      "length": "0:27"
+     },
+      {
+      "id": "MtMz11wKcUQ",
+      "title": "Mariah Carey Makes History With Double Diamond",
+      "short": true,
+      "length": "0:26"
+     },
+      {
+      "id": "wc6Wwd_ozmc",
+      "title": "Rest in Peace, Tragedy Khadafi",
+      "short": true,
+      "length": "0:31"
+     },
+      {
+      "id": "PpMnj_C_tbQ",
+      "title": "Black Women Face the Longest Job Searches",
+      "short": true,
+      "length": "0:33"
+     },
       {
       "id": "jf3jEVsEGQ0",
       "title": "The Daily Plate, Ep 18: Nike Drops Kevin Durant, an HBCU Leader Makes History, No Frank Ocean Movie",
