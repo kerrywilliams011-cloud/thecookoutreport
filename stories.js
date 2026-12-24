@@ -175,9 +175,51 @@ window.TCR = {
     }
   ],
   "episode": {
-    "story": "50-cent-shyne-pardoned-hochul",
-    "note": "The Daily Plate, Ep 19: 50 Cent and Shyne pardoned, LeBron and Nike, Mariah makes history and more, with six Shorts. Then Monday's Ep 18, the weekend's Ep 17 and earlier videos. Every source is named in the stories below.",
+    "story": "flock-cameras-black-americans-54-percent",
+    "note": "The Daily Plate, Ep 20: Erykah Badu and Jermaine Dupri named Black Music Icons, Flock cameras near Black Americans, MacKenzie Scott's $9.25 million and more, with six Shorts. Then Tuesday's Ep 19, Monday's Ep 18 and earlier videos. Every source is named in the stories below.",
     "videos": [
+      {
+      "id": "AFvsFILhRcw",
+      "title": "The Daily Plate, Ep 20: Badu and JD Named Icons, Flock Cameras, MacKenzie Scott's Millions",
+      "length": "4:00",
+      "label": "Wednesday's episode · The Daily Plate"
+     },
+      {
+      "id": "L9qNrTUJe7s",
+      "title": "Erykah Badu and Jermaine Dupri Named Black Music Icons",
+      "short": true,
+      "length": "0:39"
+     },
+      {
+      "id": "B2TlxgrKSX8",
+      "title": "Black Americans Live Near 54% More Flock Cameras",
+      "short": true,
+      "length": "0:39"
+     },
+      {
+      "id": "nGa11qvkZfI",
+      "title": "MacKenzie Scott Sends $9.25 Million to the Lowcountry",
+      "short": true,
+      "length": "0:30"
+     },
+      {
+      "id": "aZAjZ_ARej0",
+      "title": "FAMU's Veronica Wiggins Enters the Hall of Fame",
+      "short": true,
+      "length": "0:22"
+     },
+      {
+      "id": "Bhowy1Uu7ZQ",
+      "title": "Harry Edwards Gives Every HBCU His Last Lectures, Free",
+      "short": true,
+      "length": "0:28"
+     },
+      {
+      "id": "hVd6CPhvKKQ",
+      "title": "Las Vegas Gets the NBA's 31st Team",
+      "short": true,
+      "length": "0:26"
+     },
       {
       "id": "2f18vdOxks0",
       "title": "The Daily Plate, Ep 19: 50 Cent and Shyne Pardoned, LeBron and Nike, Mariah Makes History",
