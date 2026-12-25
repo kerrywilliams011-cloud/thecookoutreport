@@ -175,9 +175,63 @@ window.TCR = {
     }
   ],
   "episode": {
-    "story": "flock-cameras-black-americans-54-percent",
-    "note": "The Daily Plate, Ep 20: Erykah Badu and Jermaine Dupri named Black Music Icons, Flock cameras near Black Americans, MacKenzie Scott's $9.25 million and more, with six Shorts. Then Tuesday's Ep 19, Monday's Ep 18 and earlier videos. Every source is named in the stories below.",
+    "story": "mariah-carey-only-christmas-duet-late-mother",
+    "note": "The Daily Plate, Ep 21, our Christmas Eve special: Mariah Carey honors her late mother, the biggest Congressional Black Caucus ever, $223 million in HBCU debt relief, Kwanzaa at 60 and more, with eight Shorts. Then Wednesday's Ep 20, Tuesday's Ep 19 and earlier videos. Every source is named in the stories below.",
     "videos": [
+      {
+        "id": "4Jjqi5JNAg8",
+        "title": "The Daily Plate, Ep 21 (Christmas Eve): Mariah Honors Her Mom, the Biggest CBC Ever, $223M for HBCUs",
+        "length": "3:31",
+        "label": "Christmas Eve episode · The Daily Plate"
+      },
+      {
+        "id": "ZNzBDrWY7Uw",
+        "title": "Mariah Carey Honors Her Late Mother With Their Only Duet",
+        "short": true,
+        "length": "0:34"
+      },
+      {
+        "id": "eZ7B0GgBYFk",
+        "title": "Why \"All I Want for Christmas Is You\" Keeps Winning",
+        "short": true,
+        "length": "0:27"
+      },
+      {
+        "id": "HZxSRMMeImM",
+        "title": "The Biggest Congressional Black Caucus Ever: 68 Members",
+        "short": true,
+        "length": "0:30"
+      },
+      {
+        "id": "t8rDyz4RWaw",
+        "title": "Congress Passes $223 Million in HBCU Debt Relief",
+        "short": true,
+        "length": "0:32"
+      },
+      {
+        "id": "SITg-swg9Cg",
+        "title": "Kwanzaa Turns 60 This Weekend",
+        "short": true,
+        "length": "0:24"
+      },
+      {
+        "id": "atiViW-Hvas",
+        "title": "Christmas Day: Wemby at the Garden, LeBron Back in L.A.",
+        "short": true,
+        "length": "0:22"
+      },
+      {
+        "id": "_WWlxWfQq5A",
+        "title": "Kevin Durant: \"My Heart Is With Nike\"",
+        "short": true,
+        "length": "0:20"
+      },
+      {
+        "id": "Fu5xeB9KYLA",
+        "title": "Solange Gives Her Anniversary Royalties to Autoimmune Causes",
+        "short": true,
+        "length": "0:25"
+      },
       {
         "id": "AFvsFILhRcw",
         "title": "The Daily Plate, Ep 20: Badu and JD Named Icons, Flock Cameras, MacKenzie Scott's Millions",
