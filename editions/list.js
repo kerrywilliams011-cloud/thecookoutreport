@@ -4,6 +4,7 @@
 // New day: add its line at the TOP. Same-day updates: no new line; just save the copy again.
 // The archive starts with Dec 2, 2026. The Dec 1 edition was replaced before the archive existed.
 window.TCR_EDITIONS = [
+  { "date": "2026-12-26", "label": "Saturday, December 26, 2026", "short": "Sat, Dec 26" },
   { "date": "2026-12-24", "label": "Thursday, December 24, 2026", "short": "Thu, Dec 24" },
   { "date": "2026-12-23", "label": "Wednesday, December 23, 2026", "short": "Wed, Dec 23" },
   { "date": "2026-12-22", "label": "Tuesday, December 22, 2026", "short": "Tue, Dec 22" },
