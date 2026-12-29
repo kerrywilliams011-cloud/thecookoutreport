@@ -175,9 +175,63 @@ window.TCR = {
     }
   ],
   "episode": {
-    "story": "mariah-carey-only-christmas-duet-late-mother",
-    "note": "The Daily Plate, Ep 21, our Christmas Eve special: Mariah Carey honors her late mother, the biggest Congressional Black Caucus ever, $223 million in HBCU debt relief, Kwanzaa at 60 and more, with eight Shorts. Then Wednesday's Ep 20, Tuesday's Ep 19 and earlier videos. Every source is named in the stories below.",
+    "story": "lebron-bronny-first-father-son-opponents",
+    "note": "The Daily Plate, Ep 22: LeBron and Bronny make NBA history, Wemby's 41, Karl-Anthony Towns' $220 million, Christmas giving from Tiffany Haddish and LaRussell, Kwanzaa at 60 and more, with eight Shorts. Then our Christmas Eve special, Ep 21, and earlier videos. Every source is named in the stories below.",
     "videos": [
+      {
+        "id": "DLwGQ-stVu4",
+        "title": "The Daily Plate, Ep 22: LeBron vs. Bronny, Wemby's 41, Tiffany Haddish Gives Back",
+        "length": "3:41",
+        "label": "Saturday's episode · The Daily Plate"
+      },
+      {
+        "id": "IinNpFT5L5E",
+        "title": "LeBron vs. Bronny: The First Father-Son Matchup in NBA History",
+        "short": true,
+        "length": "0:29"
+      },
+      {
+        "id": "TK9F9opPThs",
+        "title": "Wemby Drops 41 on the Knicks on Two Bad Ankles",
+        "short": true,
+        "length": "0:26"
+      },
+      {
+        "id": "uZHdS8vv2z0",
+        "title": "Karl-Anthony Towns Signs $220 Million Knicks Extension",
+        "short": true,
+        "length": "0:25"
+      },
+      {
+        "id": "Q5wkZ-1cT94",
+        "title": "Tiffany Haddish Serves the Christmas Feast That Once Fed Her",
+        "short": true,
+        "length": "0:26"
+      },
+      {
+        "id": "JQh7nfwPLBk",
+        "title": "LaRussell's Christmas Drive Hits $82,000 for 351 Families",
+        "short": true,
+        "length": "0:25"
+      },
+      {
+        "id": "wPKoPPuB27E",
+        "title": "Happy Kwanzaa: Day One Is Umoja, Unity",
+        "short": true,
+        "length": "0:22"
+      },
+      {
+        "id": "SjW6tnta_fk",
+        "title": "DOGE Canceled Their Civil Rights Grant. They Got It Back.",
+        "short": true,
+        "length": "0:32"
+      },
+      {
+        "id": "M7mUNJz_rN0",
+        "title": "Bozoma Saint John Is Home for Christmas",
+        "short": true,
+        "length": "0:22"
+      },
       {
         "id": "4Jjqi5JNAg8",
         "title": "The Daily Plate, Ep 21 (Christmas Eve): Mariah Honors Her Mom, the Biggest CBC Ever, $223M for HBCUs",
