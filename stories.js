@@ -71,32 +71,32 @@ window.TCR = {
   "sponsors": {},
   "paidLinks": false,
   "edition": "Friday, January 1, 2027",
-  "updated": "Jan 1, 2027 · 3:45 PM PT",
+  "updated": "Jan 1, 2027 · 4:10 PM PT",
   "status": "Every story names its source",
   "slides": [
     "druski-steve-da-stoner-rockin-eve-chicago",
+    "stephen-a-smith-dallas-salon-black-women",
+    "jay-z-joins-jeezy-las-vegas-residency",
+    "lebron-defends-savannah-family-post",
+    "novelette-yancy-1982-syracuse-dna-suspect",
+    "mearah-oneal-27-points-kentucky-14-0",
     "druski-nick-cannon-skit",
-    "greenwood-black-wall-street-national-monument-law",
-    "glorilla-indicted-forsyth-county-marijuana",
-    "draymond-green-anthony-davis-trade-reported",
-    "scott-colom-appropriations-black-democrats-finance",
-    "the-wire-cast-harlem-photoshoot-police-call",
-    "john-legend-father-ronald-stephens-dies"
+    "greenwood-black-wall-street-national-monument-law"
   ],
   "ticker": [
+    "stephen-a-smith-dallas-salon-black-women",
+    "jay-z-joins-jeezy-las-vegas-residency",
+    "novelette-yancy-1982-syracuse-dna-suspect",
+    "mearah-oneal-27-points-kentucky-14-0",
     "druski-steve-da-stoner-rockin-eve-chicago",
-    "charleston-white-2023-stage-attack-clip-resurfaces",
-    "lil-wayne-hollywood-walk-of-fame-star",
-    "at-the-vanguard-smithsonian-hbcu-show-houston",
-    "byron-donalds-famu-president-residence",
-    "senate-passes-hbcu-research-capacity-act"
+    "charleston-white-2023-stage-attack-clip-resurfaces"
   ],
   "top5": [
     "druski-steve-da-stoner-rockin-eve-chicago",
-    "greenwood-black-wall-street-national-monument-law",
-    "charleston-white-new-years-eve-club-no-jumper",
-    "druski-nick-cannon-skit",
-    "glorilla-indicted-forsyth-county-marijuana"
+    "stephen-a-smith-dallas-salon-black-women",
+    "jay-z-joins-jeezy-las-vegas-residency",
+    "novelette-yancy-1982-syracuse-dna-suspect",
+    "lebron-defends-savannah-family-post"
   ],
   "movieNight": {
     "sub": "Independent films by Black American filmmakers, all made in the last five years, and where to watch each one.",
@@ -780,6 +780,86 @@ window.TCR = {
       "source": "Chicago Sun-Times, Dec 30; also ABC7 Chicago",
       "url": "https://chicago.suntimes.com/arts-and-culture/2026/12/30/druski-chicago-new-years-eve",
       "short": "Druski and Steve Da Stoner ring in 2027"
+    },
+    {
+      "id": "stephen-a-smith-dallas-salon-black-women",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/ESPN_First_Take_001.jpg/330px-ESPN_First_Take_001.jpg",
+      "alt": "Stephen A. Smith on ESPN's First Take at Virginia State University",
+      "credit": "Chris Waugaman / Wikimedia Commons · CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:ESPN_First_Take_001.jpg",
+      "pos": "40% 30%",
+      "section": "The Tea",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "Stephen A. Smith sits down with Black women at a Dallas salon, and they tell him what they think",
+      "dek": "Stephen A. Smith spent 84 minutes talking with Black women at Diva Styles Salon in Dallas in a video posted to his YouTube channel on Dec. 29, theGrio reports. The women pressed him on his remarks about Rep. Jasmine Crockett and Angel Reese and on his view of President Trump. When a stylist said he had called Crockett \"ghetto,\" he answered, \"That is a lie,\" and he also denied saying anything like that about Reese. One woman told him his delivery \"comes across as calling us out on a public platform.\" Of Trump, he said, \"He's about making money.\" The talk followed his Nov. 12 White House meeting with Trump, which drew criticism from D.L. Hughley and others.",
+      "source": "theGrio, Dec 31",
+      "url": "https://thegrio.com/2026/12/31/stephen-a-smith-dallas-salon-black-women-trump-2/",
+      "short": "Stephen A. at the salon"
+    },
+    {
+      "id": "jay-z-joins-jeezy-las-vegas-residency",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Young_Jeezy_%28cropped%29.jpg/330px-Young_Jeezy_%28cropped%29.jpg",
+      "alt": "Jeezy performing",
+      "credit": "J Blues / Wikimedia Commons · CC BY 2.5",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Young_Jeezy_(cropped).jpg",
+      "pos": "50% 25%",
+      "section": "The Culture",
+      "size": "card",
+      "label": "Reported · theGrio, REVOLT",
+      "headline": "JAY-Z surprises the crowd at Jeezy's Las Vegas residency with \"Go Crazy (Remix)\"",
+      "dek": "JAY-Z joined Jeezy on stage on Dec. 30 at Jeezy's \"Legend of the Snowman\" residency in Las Vegas, and the two performed \"Go Crazy (Remix),\" theGrio reports, one night before the residency's final show. REVOLT reports the run also brought out Ludacris, Ne-Yo and Boosie Badazz. Jeezy had joined JAY-Z at his Yankee Stadium concerts in July. JAY-Z headlines the Super Bowl halftime show on Feb. 14 at SoFi Stadium in Inglewood, Calif.",
+      "source": "theGrio, Jan 1; also REVOLT",
+      "url": "https://thegrio.com/2027/01/01/jay-z-surprises-jeezy-las-vegas-residency/",
+      "short": "JAY-Z pulls up on Jeezy"
+    },
+    {
+      "id": "lebron-defends-savannah-family-post",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/LeBron_James%2C_Paris_2024_%28cropped%29.jpg/330px-LeBron_James%2C_Paris_2024_%28cropped%29.jpg",
+      "alt": "LeBron James at the Paris 2024 Olympic Games",
+      "credit": "Clément Bardot / Wikimedia Commons · CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:LeBron_James,_Paris_2024_(cropped).jpg",
+      "pos": "50% 20%",
+      "section": "The Tea",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "LeBron James defends Savannah and the family: \"No one outside this family gets to decide who we are\"",
+      "dek": "LeBron James posted a photo of his wife, Savannah, and their children Bronny, Bryce and Zhuri on Instagram on Dec. 29, writing, \"No one outside this family gets to decide who we are,\" theGrio reports. He did not name anyone. The post came after clips from Savannah's August podcast appearance resurfaced and Jason Whitlock claimed on his Dec. 28 show that she was unhappy as a wife and mother; Jemele Hill defended her. The couple have been together since high school and married in 2013, and there is no confirmed report of a separation.",
+      "source": "theGrio, Dec 31",
+      "url": "https://thegrio.com/2026/12/31/lebron-james-defends-family-savannah/",
+      "short": "LeBron defends his family"
+    },
+    {
+      "id": "novelette-yancy-1982-syracuse-dna-suspect",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Syracuse_City_Hall.jpg/330px-Syracuse_City_Hall.jpg",
+      "alt": "Syracuse City Hall",
+      "credit": "ZeWrestler / Wikimedia Commons · Public domain",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Syracuse_City_Hall.jpg",
+      "pos": "50% 40%",
+      "section": "The Culture",
+      "size": "card",
+      "label": "Reported · theGrio",
+      "headline": "DNA names a suspect in the 1982 killing of Syracuse mother Novelette Yancy, 44 years later",
+      "dek": "Syracuse police said Dec. 29 that DNA has identified Steven Oliver as the suspect in the 1982 killing of Novelette Yancy, 21, who was found dead in her apartment on Sept. 16, 1982, theGrio reports. DNA from under her fingernails matched a profile taken from Oliver's body, which was exhumed from Fort Hill Cemetery in Auburn, N.Y., on Dec. 2. Oliver died in 2015 and was never charged, so he cannot be prosecuted, District Attorney William Fitzpatrick said. Yancy's 3-year-old daughter was in the home when she was killed.",
+      "source": "theGrio, Dec 31",
+      "url": "https://thegrio.com/2026/12/31/novelette-yancy-murder-dna-suspect-identified/",
+      "short": "1982 Syracuse cold case solved"
+    },
+    {
+      "id": "mearah-oneal-27-points-kentucky-14-0",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Rupp_Arena.jpg/330px-Rupp_Arena.jpg",
+      "alt": "Rupp Arena in Lexington, Ky.",
+      "credit": "Triple Tri / Wikimedia Commons · CC BY 2.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Rupp_Arena.jpg",
+      "pos": "50% 50%",
+      "section": "The Game",
+      "size": "card",
+      "label": "Reported · theGrio, AP",
+      "headline": "Me'Arah O'Neal scores a career-high 27 as No. 5 Kentucky women stay perfect at 14-0",
+      "dek": "Me'Arah O'Neal, Shaquille O'Neal's daughter, scored a career-high 27 points on Dec. 28 as No. 5 Kentucky beat Kent State 81-42, theGrio reports. She shot 9 of 13, including 4 of 7 from three, with her father watching from the stands. \"It's always great to have him here,\" she said. The 14-0 start is the best in the Kentucky women's program's history, citing the Associated Press and Kentucky Athletics. She transferred to Kentucky after two seasons at Florida. Southeastern Conference play is next.",
+      "source": "theGrio, Jan 1, citing AP",
+      "url": "https://thegrio.com/2027/01/01/mearah-oneal-career-high-27-points-kentucky/",
+      "short": "Me'Arah O'Neal drops 27"
     },
     {
       "id": "druski-nick-cannon-skit",
@@ -1677,7 +1757,8 @@ window.TCR = {
       "dek": "Don Coleman, the advertising pioneer who built GlobalHue into one of the country's largest Black-owned agencies, has died at 74, his family confirmed to Rolling Out, theGrio reports. Born in Toledo, he played football at the University of Michigan and was drafted by the New Orleans Saints in 1974 before knee injuries ended his career. He opened his own agency on his 36th birthday in 1988 as its only employee, won Chrysler's African American account in 1994, and formed GlobalHue in 2002.",
       "source": "theGrio, Dec 26",
       "url": "https://thegrio.com/2026/12/26/don-coleman-globalhue-founder-dies-at-74/",
-      "short": "Ad pioneer Don Coleman dies at 74"
+      "short": "Ad pioneer Don Coleman dies at 74",
+      "removed": true
     },
     {
       "id": "glynn-turman-james-pickens-four-four-boots",
@@ -1710,7 +1791,8 @@ window.TCR = {
       "dek": "The Movement History Initiative, which teaches the history of the Student Nonviolent Coordinating Committee with six HBCUs and six museums, has received the rest of its $350,000 federal grant, Mississippi Today reports, via theGrio. The National Endowment for the Humanities grant was canceled in April 2025 among more than 1,400 DOGE targeted. On May 7, 2026, U.S. District Judge Colleen McMahon ruled the cancellations unconstitutional and ordered the grants reinstated. \"They canceled the grant, but they didn't cancel us, and we finished the project,\" civil rights veteran Judy Richardson said.",
       "source": "theGrio, Dec 26, citing Mississippi Today",
       "url": "https://thegrio.com/2026/12/26/civil-rights-history-project-doge-grant-restored/",
-      "short": "SNCC history project gets its grant back"
+      "short": "SNCC history project gets its grant back",
+      "removed": true
     },
     {
       "id": "kentucky-state-cleared-accreditation-sanctions",
@@ -1726,7 +1808,8 @@ window.TCR = {
       "dek": "Kentucky State University is back in good standing with its accreditor, the Commission on Colleges and Universities, which voted to remove all sanctions with no further reports required, the Journal of Blacks in Higher Education reports. The HBCU was placed on probation in 2023 over its finances and governance but never lost accreditation. The university says it has since strengthened its finances and governance and grown enrollment.",
       "source": "JBHE, Dec 26",
       "url": "https://jbhe.com/2026/12/kentucky-state-university-cleared-of-all-accreditation-sanctions/",
-      "short": "Kentucky State is off probation"
+      "short": "Kentucky State is off probation",
+      "removed": true
     },
     {
       "id": "georgia-hbcus-womens-flag-football",
@@ -1776,7 +1859,8 @@ window.TCR = {
       "dek": "Howard University senior Dikshya Upadhyaya presented alone to six United Airlines executives and took first place with teammate Michelle Lesesne at the second United Airlines Business Case Competition, HBCU Buzz reports. Teams had to plan special flights for the NFL's championship game within a $5 million budget. The prize was $3,500 plus a round-trip U.S. ticket each. She called the win \"exhilarating.\"",
       "source": "HBCU Buzz, Dec 26",
       "url": "https://hbcubuzz.com/108314/dikshya-upadhyaya/",
-      "short": "A Howard senior pitched United alone and won"
+      "short": "A Howard senior pitched United alone and won",
+      "removed": true
     },
     {
       "id": "willow-white-delaware-state-upsets-no-1",
@@ -2387,7 +2471,8 @@ window.TCR = {
       "dek": "The bipartisan 2026 Farm Bill restored major SNAP funding but left out a moratorium on farmland foreclosures that Black farmers wanted, theGrio reports. \"We really didn't get anything in the Farm Bill that helped farmers,\" National Black Farmers Association president John Boyd told theGrio. \"We have such an enormous problem with the foreclosures.\" theGrio, citing The Atlantic, notes an estimated 98% of Black farmers lost their land between 1920 and 1997. Boyd says he is reaching out to congressional offices before the new Congress begins Jan. 3.",
       "source": "theGrio, Dec 23",
       "url": "https://thegrio.com/2026/12/23/2026-farm-bill-black-farmers-foreclosure-relief/",
-      "short": "Black farmers left out of the Farm Bill"
+      "short": "Black farmers left out of the Farm Bill",
+      "removed": true
     },
     {
       "id": "juilliard-shea-scruggs-preparatory-dean",
