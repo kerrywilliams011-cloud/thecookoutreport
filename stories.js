@@ -70,32 +70,33 @@ window.TCR = {
   },
   "sponsors": {},
   "paidLinks": false,
-  "edition": "Thursday, December 31, 2026",
-  "updated": "Dec 31, 2026 · 4:08 PM PT",
+  "edition": "Friday, January 1, 2027",
+  "updated": "Jan 1, 2027 · 3:45 PM PT",
   "status": "Every story names its source",
   "slides": [
+    "druski-steve-da-stoner-rockin-eve-chicago",
+    "druski-nick-cannon-skit",
     "greenwood-black-wall-street-national-monument-law",
     "glorilla-indicted-forsyth-county-marijuana",
     "draymond-green-anthony-davis-trade-reported",
     "scott-colom-appropriations-black-democrats-finance",
     "the-wire-cast-harlem-photoshoot-police-call",
-    "john-legend-father-ronald-stephens-dies",
-    "lil-wayne-hollywood-walk-of-fame-star",
-    "jaxon-smith-njigba-calvin-johnson-record-chase"
+    "john-legend-father-ronald-stephens-dies"
   ],
   "ticker": [
+    "druski-steve-da-stoner-rockin-eve-chicago",
+    "charleston-white-2023-stage-attack-clip-resurfaces",
     "lil-wayne-hollywood-walk-of-fame-star",
     "at-the-vanguard-smithsonian-hbcu-show-houston",
     "byron-donalds-famu-president-residence",
-    "senate-passes-hbcu-research-capacity-act",
-    "uf-cuts-ties-black-alumni-association"
+    "senate-passes-hbcu-research-capacity-act"
   ],
   "top5": [
+    "druski-steve-da-stoner-rockin-eve-chicago",
     "greenwood-black-wall-street-national-monument-law",
-    "cuba-strikes-americans-stranded-polls",
-    "scott-colom-appropriations-black-democrats-finance",
-    "glorilla-indicted-forsyth-county-marijuana",
-    "draymond-green-anthony-davis-trade-reported"
+    "charleston-white-new-years-eve-club-no-jumper",
+    "druski-nick-cannon-skit",
+    "glorilla-indicted-forsyth-county-marijuana"
   ],
   "movieNight": {
     "sub": "Independent films by Black American filmmakers, all made in the last five years, and where to watch each one.",
@@ -175,9 +176,70 @@ window.TCR = {
     }
   ],
   "episode": {
-    "story": "lebron-bronny-first-father-son-opponents",
-    "note": "The Daily Plate, Ep 22: LeBron and Bronny make NBA history, Wemby's 41, Karl-Anthony Towns' $220 million, Christmas giving from Tiffany Haddish and LaRussell, Kwanzaa at 60 and more, with eight Shorts. Then our Christmas Eve special, Ep 21, and earlier videos. Every source is named in the stories below.",
+    "story": "druski-steve-da-stoner-rockin-eve-chicago",
+    "note": "New Year's Day Shorts: Druski and Steve Da Stoner ring in 2027, Druski as Nick Cannon, two Charleston White clips and the viral Wack 100 club video, then Thursday's Shorts and The Daily Plate, Ep 22. Every source is named in the stories below.",
     "videos": [
+      {
+        "id": "-TsuOJ4v3aM",
+        "title": "Druski & Steve Da Stoner Bring In 2027 on Rockin' Eve",
+        "short": true,
+        "length": "0:39",
+        "label": "New Year's Day · Shorts"
+      },
+      {
+        "id": "cD2eRBBKTAw",
+        "title": "Druski Plays Nick Cannon in His New Skit",
+        "short": true,
+        "length": "0:50"
+      },
+      {
+        "id": "Fx-uFjJER_8",
+        "title": "Charleston White Escorted Out of a Club on New Year's Eve?",
+        "short": true,
+        "length": "0:33"
+      },
+      {
+        "id": "O2-BZfioy2o",
+        "title": "Charleston White Jumped on His Own Stage (Dec 2023 Clip)",
+        "short": true,
+        "length": "0:33"
+      },
+      {
+        "id": "anOslyv1Mow",
+        "title": "Wack 100 Viral Club Clip: Real or Rumor?",
+        "short": true,
+        "length": "0:30"
+      },
+      {
+        "id": "ZXCM82KBhWk",
+        "title": "Black Wall Street Is Becoming a National Monument",
+        "short": true,
+        "length": "0:46"
+      },
+      {
+        "id": "fWBp_DSbPkw",
+        "title": "Draymond Green Traded for Anthony Davis? What We Know",
+        "short": true,
+        "length": "0:36"
+      },
+      {
+        "id": "hIr_miEx14E",
+        "title": "Police Called on The Wire Cast in Harlem",
+        "short": true,
+        "length": "0:38"
+      },
+      {
+        "id": "E0zfz5_Rk7M",
+        "title": "Scott Colom Makes Senate Committee History",
+        "short": true,
+        "length": "0:42"
+      },
+      {
+        "id": "REyb89lVrkg",
+        "title": "Florida's Next Governor Is Moving Into FAMU's House",
+        "short": true,
+        "length": "0:39"
+      },
       {
         "id": "DLwGQ-stVu4",
         "title": "The Daily Plate, Ep 22: LeBron vs. Bronny, Wemby's 41, Tiffany Haddish Gives Back",
@@ -704,6 +766,70 @@ window.TCR = {
   },
   "stories": [
     {
+      "id": "druski-steve-da-stoner-rockin-eve-chicago",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Druski_at_Essence_Festival_of_Culture_2025_02.jpg/330px-Druski_at_Essence_Festival_of_Culture_2025_02.jpg",
+      "alt": "Druski at the Essence Festival of Culture, 2025",
+      "credit": "Gabriel Brooks / Wikimedia Commons · CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Druski_at_Essence_Festival_of_Culture_2025_02.jpg",
+      "pos": "50% 25%",
+      "section": "The Culture",
+      "size": "lead",
+      "label": "Reported · Chicago Sun-Times, ABC7 Chicago",
+      "headline": "Druski hosts the Chicago countdown on New Year's Rockin' Eve, and Steve Da Stoner pulls up to dance",
+      "dek": "Comedian Druski hosted the Chicago countdown from Navy Pier on Dick Clark's New Year's Rockin' Eve on ABC, the Chicago Sun-Times and ABC7 Chicago report. Clips from the night show comedian Steve Da Stoner dancing alongside him in front of the crowd, in footage from the ABC broadcast and from Steve Da Stoner's own phone, as the two brought in 2027. Happy New Year from The Cookout Report. Our reaction video is in the Watch box above.",
+      "source": "Chicago Sun-Times, Dec 30; also ABC7 Chicago",
+      "url": "https://chicago.suntimes.com/arts-and-culture/2026/12/30/druski-chicago-new-years-eve",
+      "short": "Druski and Steve Da Stoner ring in 2027"
+    },
+    {
+      "id": "druski-nick-cannon-skit",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Druski_Essence_Festival_of_Culture_2025_%28cropped%29.jpg/330px-Druski_Essence_Festival_of_Culture_2025_%28cropped%29.jpg",
+      "alt": "Druski at the Essence Festival of Culture, 2025",
+      "credit": "Gabriel Brooks / Wikimedia Commons · CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Druski_Essence_Festival_of_Culture_2025_(cropped).jpg",
+      "pos": "50% 25%",
+      "section": "The Stream",
+      "size": "card",
+      "label": "Confirmed · Druski on Instagram",
+      "headline": "Druski plays Nick Cannon in his new skit, running between every house in the family",
+      "dek": "Druski posted a new skit on Instagram in which he plays Nick Cannon, opening on a giant family Christmas photo (\"Everybody say the Cannons!\") and then bouncing from one household to the next, from a Valentine's dinner to a Wild 'N Out joke about his \"35th season.\" The post's caption says Nick Cannon is \"EXHAUSTED.\" Our reaction video is in the Watch box above.",
+      "source": "Druski (@druski) on Instagram, Jan 1",
+      "url": "https://www.instagram.com/druski/",
+      "short": "Druski plays Nick Cannon"
+    },
+    {
+      "id": "charleston-white-new-years-eve-club-no-jumper",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Club_Tigerheat_on_the_Dance_Floor_with_Laser_Lights.jpg/330px-Club_Tigerheat_on_the_Dance_Floor_with_Laser_Lights.jpg",
+      "alt": "A crowded nightclub dance floor under laser lights (not the club in the video)",
+      "credit": "Lanisha Cole / Wikimedia Commons · CC BY-SA 4.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Club_Tigerheat_on_the_Dance_Floor_with_Laser_Lights.jpg",
+      "pos": "50% 50%",
+      "section": "The Tea",
+      "size": "card",
+      "label": "Reported · No Jumper",
+      "headline": "Charleston White roughed up and walked out of a club on New Year's Eve, No Jumper reports",
+      "dek": "No Jumper posted video on X that it says shows Charleston White being roughed up and escorted out of a club on New Year's Eve; the clip, credited to streetaddictz.net, is dark and shaky. Fans online are saying Lil Baby's crew was involved, but no outlet has confirmed that, and the club and city have not been reported. No arrests or charges have been reported. Photo: a nightclub, not the one in the video.",
+      "source": "No Jumper on X, Jan 1; video via streetaddictz.net",
+      "url": "https://x.com/nojumper",
+      "short": "Charleston White's New Year's Eve"
+    },
+    {
+      "id": "charleston-white-2023-stage-attack-clip-resurfaces",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/HoustonCountyCourtHouse1.JPG/330px-HoustonCountyCourtHouse1.JPG",
+      "alt": "The Houston County Courthouse in Crockett, Texas",
+      "credit": "Renelibrary / Wikimedia Commons · CC BY-SA 3.0",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:HoustonCountyCourtHouse1.JPG",
+      "pos": "50% 50%",
+      "section": "The Tea",
+      "size": "card",
+      "label": "Reported · Complex, Daily Caller",
+      "headline": "That Charleston White stage-attack clip going around? It's from 2023",
+      "dek": "A video of Charleston White being jumped on stage is making the rounds again, but it is from his December 2023 show in Crockett, Texas, as Complex and the Daily Caller reported at the time. Reports said it started with an exchange with a heckler near the front, before a man rushed the stage and others joined in. Afterward, White said on Instagram Live that he left paid and without a scratch, Hollywood Unlocked reported. Photo: Crockett's courthouse, not the venue.",
+      "source": "Complex and Daily Caller, Dec 2023; also Hollywood Unlocked",
+      "url": "https://www.complex.com/pop-culture/a/alex-ocho/video-shows-charleston-white-getting-jumped-onstage",
+      "short": "Old Charleston White clip resurfaces"
+    },
+    {
       "id": "greenwood-black-wall-street-national-monument-law",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Greenwood_District_sign_Tulsa_OK_2024-02-29_15-03-44.jpg/330px-Greenwood_District_sign_Tulsa_OK_2024-02-29_15-03-44.jpg",
       "alt": "Historic Greenwood District sign in Tulsa",
@@ -711,7 +837,7 @@ window.TCR = {
       "creditUrl": "https://commons.wikimedia.org/wiki/File:Greenwood_District_sign_Tulsa_OK_2024-02-29_15-03-44.jpg",
       "pos": "50% 50%",
       "section": "The Culture",
-      "size": "lead",
+      "size": "card",
       "label": "Reported · News On 6",
       "headline": "Trump signs the law that puts Tulsa's Black Wall Street on the path to a national monument",
       "dek": "President Trump signed Senate Bill 1051, the Historic Greenwood District-Black Wall Street National Monument Establishment Act, on Dec. 29, News On 6 reports. The law sets up a framework for Oklahoma's first national monument, preserving the history of Tulsa's Greenwood district and the 1921 Tulsa Race Massacre, with the National Park Service in charge. The monument does not exist yet: the Secretary of the Interior must first decide that enough land has been acquired to make a manageable park unit. The law also creates an 11-member advisory commission, with seven seats for descendants of people who lived or worked in Greenwood in 1921. The bill was introduced in December 2023, and Greenwood groups thanked Sens. James Lankford of Oklahoma and Cory Booker of New Jersey. \"Greenwood's history is an essential part of our nation's history,\" said Sam Combs, board chair of Greenwood Rising.",
@@ -1567,7 +1693,8 @@ window.TCR = {
       "dek": "Actors Glynn Turman and James Pickens Jr. have launched Four Four Boot Company, a handcrafted boot brand honoring Black cowboys, theGrio reports. Its first line, the Bloodline Collection, has six men's and six women's styles priced from $350 to $550 on the company's site. The name comes from the nickname of Acres Homes, a historically Black community near Houston. Both men are on the Bill Pickett Invitational Rodeo's advisory board, and Pickens is a team roper.",
       "source": "theGrio, Dec 25",
       "url": "https://thegrio.com/2026/12/25/four-four-boot-company-black-cowboy-heritage/",
-      "short": "Glynn Turman and James Pickens Jr. launch a boot brand"
+      "short": "Glynn Turman and James Pickens Jr. launch a boot brand",
+      "removed": true
     },
     {
       "id": "sncc-civil-rights-project-grant-restored",
@@ -1615,7 +1742,8 @@ window.TCR = {
       "dek": "Savannah State, Albany State and Fort Valley State, Georgia's three public HBCUs, are launching women's club flag football programs with startup funding from the Arthur M. Blank Family Foundation, the Atlanta Falcons and the NFL, HBCU Gameday reports. \"This is a historic moment for Georgia's public HBCUs,\" the presidents said in a joint statement on Dec. 18. The SIAC approved women's flag football as a varsity conference sport starting in 2026-27.",
       "source": "HBCU Gameday, Dec 26",
       "url": "https://hbcugameday.com/2026/12/26/georgia-hbcu-womens-flag-football-siac/",
-      "short": "Georgia's public HBCUs add women's flag football"
+      "short": "Georgia's public HBCUs add women's flag football",
+      "removed": true
     },
     {
       "id": "eight-hbcus-14-million-research-grants",
@@ -1631,7 +1759,8 @@ window.TCR = {
       "dek": "Eight HBCUs have landed about $14 million in grants announced from late November to mid-December, HBCU Buzz reports, from a Journal of Blacks in Higher Education roundup. The largest is $10 million over five years from the Department of Defense to Delaware State University for faculty research. Morgan State gets up to $2.97 million from the Department of Transportation to train rail engineers, and Howard professor Anqi Ji has $550,000 from the National Science Foundation.",
       "source": "HBCU Buzz, Dec 25",
       "url": "https://hbcubuzz.com/108296/hbcu-grants/",
-      "short": "Eight HBCUs share about $14 million"
+      "short": "Eight HBCUs share about $14 million",
+      "removed": true
     },
     {
       "id": "howard-senior-wins-united-airlines-case",
@@ -1663,7 +1792,8 @@ window.TCR = {
       "dek": "Delaware State freshman Willow White trailed with under 20 seconds left, then scored a four-point move to beat Lehigh's Aubre Krazer, ranked No. 1 nationally at 131 pounds, 6-2 at 138 pounds on Dec. 18, HBCU Buzz reports. Lehigh won the team match 25-19, but the upset was a big moment for a Delaware State program in only its second season.",
       "source": "HBCU Buzz, Dec 25",
       "url": "https://hbcubuzz.com/108306/willow-white/",
-      "short": "Delaware State freshman upsets the No. 1 wrestler"
+      "short": "Delaware State freshman upsets the No. 1 wrestler",
+      "removed": true
     },
     {
       "id": "texas-southern-beats-rice-overtime",
